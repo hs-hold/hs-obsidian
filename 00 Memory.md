@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-11-28 13:24 Asia/Jerusalem from commit c5e7200 2026-11-28 13:24 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-11-28 23:24 Asia/Jerusalem from commit 84aafc8 2026-11-28 13:25 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (11)
@@ -68,7 +68,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ### Eve Offer Replies — [[Eve Offer Replies]]
 - Role: offer-campaign broker replies, siheholdings@gmail.com, read only; created 2026-11-28; Offer-reply tracker.
 - Job: watch the siheholdings@gmail.com mailbox (connect it through your Gmail connector) for replies to those offer campaigns, from now on. First, sample a small set of recent campaign emails and replies to learn what they look like (subject patterns, sender name eve, typical broker responses: accepted …
-- Latest log (2026-11-28 ~12:0x — created): Created by Grok Bot (id 1f681f03-89da-41fa-b9a4-45f45dd8dcb3). Its Gmail connector was signed in as deals@, so it added a second account "siheholdings". At 12:15 the connect card waits for Eran to sign in with siheholdings@gmail.com → [[Open Items]] OI-EVE-GMAIL-2811.
+- Latest log (2026-11-28 ~12:0x — created): Created by Grok Bot (id 1f681f03-89da-41fa-b9a4-45f45dd8dcb3). Its Gmail connector was signed in as deals@, so it added a second account "siheholdings". At 12:15 the connect card waits for Eran to sign in with siheholdings@gmail.com → [[Open Items]] OI-EVE-GMAIL-2811. 2026-11-28 23:30 (brain sync) …
 - Last activity seen in vault: 2026-11-28
 ### מזכירה — [[מזכירה]]
 - Role: Personal secretary.
@@ -168,6 +168,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ## Open decisions / items (last 7 days + projects; unchecked only)
 - New: OI-GOODPOT-2811, OI-IWB-2811. Updated (no change in substance): OI-DAILY-SEARCH-INTERRUPT, OI-BUYBOX-REQ-2711, OI-ATL-ENDBUYER-2611, OI-PAUL-SCHERRER, OI-ATL-COUNTERS-2611, OI-INDY-TUE-MEETINGS … — [[2026-11-28]]
 - Trip: Tal flies Mon 30 Nov; Tue 1 Dec Zac/Steele meetings still unconfirmed in mail/calendar. — [[2026-11-28]]
+- Closed: OI-EVE-GMAIL-2811, OI-GOODPOT-2811. New: OI-NORWICH-2811. Notes: OI-IWB-2811. Everything else re-checked, no change. — [[2026-11-28]]
 - Closed: OI-SITE-DISCOUNT-LABEL (PR #398 merged 98eaef97), OI-TRIP-FLIGHTS (return flight 3 Dec in Tal's forwarded United email). — [[2026-11-27]]
 - New: OI-GOODPOT-2711, OI-BUYBOX-REQ-2711. — [[2026-11-27]]
 - Updated: OI-V3-RECHECK, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-SCREEN-QUALITY-2511, OI-1830-CHECKS, OI-INDY-TUE-MEETINGS. — [[2026-11-27]]
@@ -247,15 +248,23 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 
 ## Key recent outcomes (last 7 days, newest first; D=decision, Owner=owner info, C=conclusion, H=happened, A=agent work)
 ### [[2026-11-28]]
+- Owner: (Grok Bot chat, 17:11) Eran asked for an analysis of 3144 Norwich Ln. Grok Bot checked it was not analysed before (not in deals, not in deal-outcomes) and sent it to Deal Analysis 17:15. Result …
 - C: [reported] (Deal Analysis, ~08:50) [[2026-11-28 Indy IWB weekly (4)]]: [[4726 Stratford Ave]] FAIL at ask / trial PASS at 15% off ($67.9k: CF $388, $60k in, flip +$26.3k; ARV $161k from 2 comps = …
 - C: [verified file] (10:29) Stratford POSTed to the site: outcome passed, dealId 7e323777-0939-4571-9977-4c1655d370a0 (15% upload rule).
 - C: [reported] goodPotential TRUE: Stratford, Hartman ($546 on 2 rent comps), Arlington ($448, $111k stays in) → per rule 703c705 must reach Eran; delivery not verifiable → OI-GOODPOT-2811.
 - C: [reported] Tax district 701: engine/Census say IPS, `districts.md` says MSD Warren → OI-IWB-2811.
+- C: [reported] (Deal Analysis → Grok Bot, 17:34) [[3144 Norwich Ln]] 46224: FAIL at ask and at 15% off, not posted, goodPotential=false. Ask $154,900 (50 DOM). Flip MAO $86.0k. Only 1 verified rent comp …
+- C: [verified email] 3144 Norwich Ln was a send-offers campaign listing: team@nexusrei.net (Eve, signed Eran Hendel) offered $144,600 cash to the broker Mia Chatman (Austyn Avenue). She replied 14:48 …
 - A: Deal Inbox (08:00 scan, 11 msgs): IWB weekly → 4 Indy deals to Deal Analysis; site entry failed (SUPABASE_ACCESS_TOKEN missing in that run) — partly resolved 10:24–10:29: Grok Bot now holds a token …
 - A: Daily deal search: 07:57 call `retry_later` "Signal timed out" (46219); run.sh 08:00 screened 46217 (18 batches) and 46225 (9), DONE 08:36, 0 queued in both (OI-DAILY-SEARCH-INTERRUPT note).
 - A: Indianapolis Market Research (09:52 watch, vault commit 5c5ccbe): no meeting time/place offers; IWB blast already reported by Deal Inbox.
 - A: Offer-reply tracking notes built ~12:17 (`/workspace/offer-replies/`, siheholdings@gmail.com, read only): 27 broker replies 8 Sep–17 Nov, none since → [[2026-11-16 Send Offers]].
 - A: Drive: IWB 28.11 doc in עסקאות + raw zip archived (see [[Drive Library]]).
+- A: Indy broker reply watch (14:58): no trip replies or bounces. Wholesaler blast from Ebony (simplerealtyinvts@gmail.com), 4592 Ruby Rd, Stone Mountain GA 30083 ($105k, 3/2, 1,407 sf) → forwarded to …
+- A: deals@ 17:06: email to IWB (Claire & Shannon), signed Eran, asking the true sqft of [[4726 Stratford Ave]] (792 / 1,152 / 1,512) and for photos, a floor plan or a rehab estimate. No reply yet → …
+- A: [[Eve Offer Replies]]: the siheholdings@gmail.com Gmail connector is now live (getMe verified this run) → OI-EVE-GMAIL-2811 closed. Eve's own transcript is not readable from here.
+- A: deals@ inbound after 13:24 (Deal Inbox's job): Christian Hernandez/Unmatched 4314 Pinetree Dr, Powder Springs GA; Eric Valdez blast; Gia Jones "Off market property in Macon"; promos.
+- A: Engine: calibration/indy.jsonl and a run report for Norwich were written.
 ### [[2026-11-27]]
 - D: (11:36 Israel, GitHub) [verified] PR #398 "Label Grok deals within 15% off as Works with discount" merged to main (merge commit 98eaef97) by the hs-hold account. This was the 25 Nov voice-approved …
 - D: (~14:42, Grok Bot) [reported] Eran approved "Option 1" low_comps exception for the site quick screen: a `Hold: low_comps` row passes only if ≥2 comps, all within 1.0 mi, ARV not capped, ask×1.2 ≤ …

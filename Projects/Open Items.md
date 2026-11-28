@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-11-28 23:30 Israel (evening brain sync; Grok Bot main chat since 13:24 read; the 8 teammate transcripts refused again ("Only your own transcript is readable here"), fallback vault commits + /home/box/shared): closed OI-EVE-GMAIL-2811 (siheholdings@gmail.com connector live, getMe verified 23:2x) and OI-GOODPOT-2811 (all three flags reported to Eran in the Grok Bot chat 08:51); staled none; new OI-NORWICH-2811; note added to OI-IWB-2811 (sqft email sent to IWB 17:06). All other open items re-checked against Decisions Log, Eran Decisions by Topic (unchanged since 24 Nov), PRs (no merges since #398; #399 open), deals@ Gmail since 13:24, deals calendar (no events 28 Nov–8 Dec), shared files (Norwich analysis, broker log): no closing evidence; left open. OI-BIGGERPOCKETS untouched.
+
 Verification 2026-11-28 13:24 Israel (follow-up; Grok Bot main chat since 27 Nov 23:19 read by the parent run; the 8 teammate transcripts refused "Only your own transcript is readable here", fallback vault commits + /home/box/shared): closed none; staled none; new OI-RAPIDAPI-COUNT-2811, OI-DEALINBOX-SITE-2811, OI-EVE-GMAIL-2811; notes added to OI-DAILY-SEARCH-INTERRUPT, OI-IWB-2811, OI-GOODPOT-2811. Correction to the 13:30 line: the midday commit was 13:22, and its "no transcript tool" wording is superseded by this line. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-11-28 13:30 Israel (midday brain sync): closed none; staled none; new OI-GOODPOT-2811, OI-IWB-2811; notes added to OI-DAILY-SEARCH-INTERRUPT (28 Nov run finished 08:36 after a 07:57 timeout; who ran it unclear), OI-BUYBOX-REQ-2711 (Joel sent 5 preforeclosure auctions 05:23, nothing sent), OI-ATL-ENDBUYER-2611, OI-PAUL-SCHERRER, OI-ATL-COUNTERS-2611, OI-INDY-TUE-MEETINGS, OI-FRANKLIN-60K, OI-GOODPOT-2711, OI-SCREEN-QUALITY-2511 (all: no new reply/merge). All other open items re-checked against Decisions Log, Eran Decisions by Topic (unchanged since 24 Nov), PRs (no merges since #398; #399 open), deals@ Gmail since 27 Nov 23:19 incl. spam, deals calendar (empty 27 Nov–8 Dec), shared files (IWB funnel 28 Nov, handoffs, broker log 09:52): no closing evidence; left open. Transcript search failed this run (no transcript tool exposed to the executor; own + 8 teammate transcripts unread). OI-BIGGERPOCKETS untouched.
@@ -295,23 +297,15 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes
 - Source: Grok Bot chat transcript 27 Nov 12:25 (read by the parent run); live Supabase site state
 
-### OI-GOODPOT-2811 — Good-potential flags from 28 Nov IWB funnel: confirm Eran was told
-- Owner agent: Grok Bot
-- Status: open
-- Updated: 2026-11-28 13:30
-- Next action: per rule 703c705 report immediately: [[4726 Stratford Ave]] (trial PASS at 15% off, CF $292 at ask / $388 at 15% off; posted to site 10:29 as passed, deal 7e323777), [[3457 N Hartman Dr]] ($546 at ask on 2 rent comps, FAIL), [[2116 N Arlington Ave]] ($448 at ask but $110.8k stays in, FAIL). Deal Analysis reported to its parent, not to Grok Bot directly. Close with the chat/message time once delivery is confirmed.
-- Needs owner approval: no (it is a report)
-- Source: `/home/box/shared/deal-outcomes/analyses/2026-11-28/funnel-iwb/SUMMARY.md`; [[2026-11-28 Indy IWB weekly (4)]]
-- 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Stratford was discussed with Eran 10:13–10:29 (site problem, deal created, caveats). Whether the goodPotential flags for Hartman and Arlington were reported to Eran is not seen in the chat. Left open for those two.
-
 ### OI-IWB-2811 — Owner decisions on 28 Nov IWB deals (Stratford conditions, Fleming, tax district 701)
 - Owner agent: Deal Analysis (owner decides)
 - Status: waiting-owner
-- Updated: 2026-11-28 13:30
+- Updated: 2026-11-28 23:30
 - Next action: (1) [[4726 Stratford Ave]]: rehab tier (kitchen_30 at 792 sf), ARV > 2× ask engine block, GLA basis 792 vs 1,152 — before any offer (IWB: walkthrough TBD, COE 9 Dec). (2) [[3457 N Hartman Dr]]: accept $1,795 rent on 2 comps? (walkthrough 2 Dec, deadline 3 Dec). (3) [[332 N Fleming St]]: approve wider hand-pulled comp search + I2/DA zoning check, or drop. (4) Tax district 701: IPS (engine, Census) vs MSD Warren (`districts.md`) — which is canonical. Nothing sent to IWB.
 - Needs owner approval: yes
 - Source: SUMMARY.md "Needs the parent / owner"; [[2026-11-28 Indy IWB weekly (4)]]
 - 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Deal Analysis called the Stratford 15%-off PASS uncertain (fails at 1,152 sqft; ARV >2× ask guard flagged; sqft sources 792 / 1,152 / 1,512). Stratford is on the site (created by Grok Bot ~10:24–10:29, analysis posted with caveats visible). A Deal Inbox draft email to IWB asking the true sqft of 4726 Stratford **awaits Eran's approval** (nothing sent). Left open.
+- 2026-11-28 23:30 sync: [verified email] deals@ (signed Eran) emailed IWB (sales@investwithben.com) 17:06 Israel asking the actual sqft of 4726 Stratford (792 / 1,152 / 1,512) and for photos, a floor plan or a rehab estimate. No reply yet. Other points (Hartman rent, Fleming, district 701) still open.
 
 ### OI-RAPIDAPI-COUNT-2811 — RapidAPI counter (11) vs ~90 calls in 24h
 - Owner agent: Grok Bot
@@ -329,15 +323,35 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes
 - Source: Grok Bot chat 28 Nov 10:13–10:29; Deal Inbox inbox-scan 28 Nov
 
+### OI-NORWICH-2811 — Campaign offer on 3144 Norwich Ln ($144.6k) vs Deal Analysis FAIL (flip MAO $86k)
+- Owner agent: Grok Bot / [[Eve Offer Replies]] (owner decides)
+- Status: waiting-owner
+- Updated: 2026-11-28 23:30
+- Next action: [[3144 Norwich Ln]]: the send-offers campaign offered $144,600 cash; the broker Mia Chatman asked for POF 14:48 and H.S HOLDINGS sent POF 22:05 and asked her to call Tal. Deal Analysis (17:34) says FAIL at ask and at 15% off, flip MAO $86.0k, ARV from 1 comp (very low confidence). Eran / Tal should decide whether to pull back or re-price before the call. Whether Eran connected the campaign offer to the DA result is not seen in the chat.
+- Needs owner approval: yes
+- Source: siheholdings@gmail.com thread "Re: listing: 3144 Norwich Ln" (28 Nov); Grok Bot chat 17:11–17:34; /home/box/shared/deal-outcomes/analyses/2026-11-28/3144-norwich-ln/
+
+## History (closed, keep)
+### OI-GOODPOT-2811 — Good-potential flags from 28 Nov IWB funnel: confirm Eran was told
+- Owner agent: Grok Bot
+- Status: closed
+- Updated: 2026-11-28 23:30
+- Next action: per rule 703c705 report immediately: [[4726 Stratford Ave]] (trial PASS at 15% off, CF $292 at ask / $388 at 15% off; posted to site 10:29 as passed, deal 7e323777), [[3457 N Hartman Dr]] ($546 at ask on 2 rent comps, FAIL), [[2116 N Arlington Ave]] ($448 at ask but $110.8k stays in, FAIL). Deal Analysis reported to its parent, not to Grok Bot directly. Close with the chat/message time once delivery is confirmed.
+- Needs owner approval: no (it is a report)
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-11-28/funnel-iwb/SUMMARY.md`; [[2026-11-28 Indy IWB weekly (4)]]
+- 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Stratford was discussed with Eran 10:13–10:29 (site problem, deal created, caveats). Whether the goodPotential flags for Hartman and Arlington were reported to Eran is not seen in the chat. Left open for those two.
+- 2026-11-28 23:30 sync: [verified, Grok Bot chat] closed. Evidence: Grok Bot SendToUser 28 Nov 08:51 listed Stratford, Hartman and Arlington as good potential (CF above $100) to Eran.
+
 ### OI-EVE-GMAIL-2811 — Connect siheholdings Gmail for Eve Offer Replies
 - Owner agent: [[Eve Offer Replies]] (owner action)
-- Status: waiting-owner
-- Updated: 2026-11-28 13:24
+- Status: closed
+- Updated: 2026-11-28 23:30
 - Next action: [reported, Grok Bot chat] the new Eve Offer Replies agent (created ~12:0x) found its Gmail connector signed in as deals@ and added a second account "siheholdings". At 12:15 a connect card waits for Eran to sign in with siheholdings@gmail.com in Eve's chat. Until then Eve cannot read the offer-reply mailbox.
 - Needs owner approval: yes (owner sign-in)
 - Source: Grok Bot chat 28 Nov ~12:0x–12:15
 
-## History (closed, keep)
+- 2026-11-28 23:30 sync: [verified] closed. Evidence: the user-gmail-siheholdings connector answers getMe as siheholdings@gmail.com this run, and its inbox shows campaign threads (e.g. Re: listing: 3144 Norwich Ln, 28 Nov).
+
 ### OI-TRIP-FLIGHTS — Tal's exact flight dates
 - Owner agent: Grok Bot
 - Status: closed
