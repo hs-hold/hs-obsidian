@@ -2,10 +2,12 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [project, tracker]
 ---
 # Open Items
+
+Update 2026-11-29 08:00 Israel (מזכירה, owner voice call): closed OI-M10 — evening sync is 23:00, settled by Eran.
 
 Verification 2026-11-28 23:30 Israel (evening brain sync; Grok Bot main chat since 13:24 read; the 8 teammate transcripts refused again ("Only your own transcript is readable here"), fallback vault commits + /home/box/shared): closed OI-EVE-GMAIL-2811 (siheholdings@gmail.com connector live, getMe verified 23:2x) and OI-GOODPOT-2811 (all three flags reported to Eran in the Grok Bot chat 08:51); staled none; new OI-NORWICH-2811; note added to OI-IWB-2811 (sqft email sent to IWB 17:06). All other open items re-checked against Decisions Log, Eran Decisions by Topic (unchanged since 24 Nov), PRs (no merges since #398; #399 open), deals@ Gmail since 13:24, deals calendar (no events 28 Nov–8 Dec), shared files (Norwich analysis, broker log): no closing evidence; left open. OI-BIGGERPOCKETS untouched.
 
@@ -34,16 +36,6 @@ Single tracker for open decisions and tasks. Fields: id, topic, owner agent, sta
 Status values: open, waiting-owner, waiting-verification, prepared, blocked, closed.
 
 ## Open
-
-### OI-M10 — Sync time 23:00 vs 23:30
-- Owner agent: Grok Bot
-- Status: waiting-owner
-- Updated: 2026-11-25
-- Next action: owner decides whether documentation and/or the evening routine should be 23:00 or 23:30
-- Needs owner approval: yes
-- Source: [[00 Profile]] (writes 13:00 and 23:30, original request 17 Nov); running brain-sync routine and `_system/scripts/README.md` use 13:00 and 23:00; last successful midday sync 2026-11-23 13:20 IST
-- Notes: [verified] The 23 Nov upgrade must not change this decision. The running 23:00 routine was left untouched, and docs were not aligned to 23:00.
-- Notes: raised in 25 Nov review, no answer yet.
 
 ### OI-C-WATCH — Widen and verify the Indy broker reply watch
 - Owner agent: Grok Bot
@@ -332,6 +324,13 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: siheholdings@gmail.com thread "Re: listing: 3144 Norwich Ln" (28 Nov); Grok Bot chat 17:11–17:34; /home/box/shared/deal-outcomes/analyses/2026-11-28/3144-norwich-ln/
 
 ## History (closed, keep)
+### OI-M10 — Sync time 23:00 vs 23:30
+- Owner agent: Grok Bot
+- Status: closed
+- Updated: 2026-11-29 08:00
+- Resolution: [owner decision, voice call 29 Nov 08:00, via מזכירה] evening sync is **23:00** Israel, not 23:30. Settled; owner repeated this daily — never re-raise. Docs (00 Profile) aligned to 23:00.
+- Source: owner voice call 2026-11-29; [[Decisions Log]]
+
 ### OI-GOODPOT-2811 — Good-potential flags from 28 Nov IWB funnel: confirm Eran was told
 - Owner agent: Grok Bot
 - Status: closed

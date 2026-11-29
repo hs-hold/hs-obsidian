@@ -121,3 +121,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-11-28 13:24 (brain sync follow-up) Correction to the 13:30 midday sync (commit 3efe342 at 13:22, which logged no entry here): the Grok Bot main chat since 27 Nov 23:19 WAS read (by the parent run); the 8 teammate transcripts were refused ("Only your own transcript is readable here"). Source: Grok Bot chat.
 - 2026-11-28 10:24–10:29 IST [verified per chat] (owner action) Eran created a new Supabase personal access token and gave it to Grok Bot; Grok Bot verified access and created the 4726 Stratford Ave deal on the site. The token is held only by Grok Bot (value not recorded). Whether Deal Inbox gets access is NOT decided (OI-DEALINBOX-SITE-2811). Source: Grok Bot chat.
 - 2026-11-28 ~12:0x IST [reported] New agent Eve Offer Replies (id 1f681f03-89da-41fa-b9a4-45f45dd8dcb3) created: read-only tracking of broker replies to offer campaigns in siheholdings@gmail.com, Hebrew reports, draft cards only in US Eastern hours. Pending Eran's siheholdings Gmail sign-in (OI-EVE-GMAIL-2811). Source: Grok Bot chat.
+
+## 2026-11-29
+- 2026-11-29 08:00 IST (owner decision, voice call via מזכירה) Evening brain sync time is 23:00 Israel, not 23:30. Settled — do not list as an open question again. Closes OI-M10; 00 Profile aligned. Source: owner voice call.
