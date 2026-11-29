@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Inbox"
 created: 2026-11-11
-updated: 2026-11-24
+updated: 2026-11-29
 tags: [agent]
 ---
 # Deal Inbox — work log
@@ -46,3 +46,7 @@ Gmail connected at deals@hs-hold.com. Stage 1 buy-box intake; hands buy-box deal
 ### 2026-11-28 (sync 13:30; from inbox-scan + handoff + Gmail)
 - 08:00 scan (11 msgs): IWB weekly → 4 Indy buy-box deals to Deal Analysis (handoff `deal-analysis-handoff-2026-11-28.md`). **Site entry failed: `insert_deal.py` could not run (SUPABASE_ACCESS_TOKEN missing in the environment)**; JSONs left in `/workspace/inbox-2026-11-28/`. Lilac Ln 2nd wholesaler (Josiah Reed $160k) FYI, no reply. Outside box: rest of IWB, Unmatched Offers Fairburn 30213 / Moores Mill 30327. Joel Armstrong 5 preforeclosure auctions → short draft proposed, nothing sent.
 - 13:24 follow-up [verified per Grok Bot chat]: the SUPABASE_ACCESS_TOKEN gap is partly resolved — Eran gave a new Supabase personal access token to Grok Bot only (10:24–10:29) and Grok Bot created the Stratford deal. Deal Inbox still cannot create site deals itself → OI-DEALINBOX-SITE-2811 (owner decision). Deal Inbox draft to IWB asking the true sqft of 4726 Stratford awaits Eran's approval (OI-IWB-2811).
+
+### 2026-11-29 (evening sync 23:17)
+- No skill assigned (rules file is its recipe). One-time skills message 21:31 confirmed.
+- [verified email] New non-trip lead in deals@ 22:54 IST: One Up Investments (Carlton), off-market 2626 Ashley Cir, Jonesboro GA 30236, $162,000, walkthrough Dec 2 (msg 1a22916d4af5fd25) — for the 08:00 scan.

@@ -14,3 +14,9 @@ Durable facts from this period were written into the shared vault (daily notes, 
 
 
 Zip notes for all 21 Atlanta buy-box zips and 17 Indianapolis buy-box zips are in `Markets/Atlanta/` and `Markets/Indianapolis/` (copied from `/home/box/shared/zip-intel/`).
+
+### 2026-11-29 (evening sync 23:17; from Grok Bot chat + /home/box/shared/zip-intel)
+- Skill: **zip-intel-research** installed ~21:31 (update recipe: read first, never overwrite, date and source every entry, one file per zip).
+- [decision ~21:35] **Never open new zips.** Work only on zips in the approved daily-search list or a property's zip/comp area already in analysis. Never propose new target zips or change which zips the daily search pulls without Eran's approval. Skill updated, Zip Intel told.
+- [verified files] 21:37–21:39 updates to existing files 46107, 46214, 46229 (Marion/Warren vs Hancock/Mt. Vernon split), 46239 — all pre-existing, no new zip created.
+- 21:31 confirmed the one-time skills message.

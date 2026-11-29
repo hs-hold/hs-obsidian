@@ -14,3 +14,6 @@ Durable facts from this period were written into the shared vault (daily notes, 
 
 
 Intro only in the Nov 1–17 window. The owner checklist at `/home/box/shared/agent-rules/contract-checklist.md` was still empty. No contracts were reviewed in the transcripts we could read.
+
+### 2026-11-29 (evening sync 23:17)
+- Skill: **purchase-contract-protections-review** (library; recs approved 21:27). One-time skills message 21:31.

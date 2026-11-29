@@ -40,3 +40,7 @@ Market: [[Indianapolis]] · Category: [[Indy Contractors]]
 
 
 Research only — nobody was contacted by us. See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
+
+## Activity
+- 2026-11-29: in the 13-contractor outreach from deals@ ("Looking for a reliable GC in Indianapolis", ~14:02 ET, owner-approved 21:02 IST).
+- [verified email] 2026-11-29 22:13 IST Jonathan Morgan (jon@morganremodel.com, office 317-859-8269) replied (msg 1a228f1703207a58, thread 1a228b16251f3126): open to discussing; available for a quick call 2–5 pm "tomorrow" (Mon 30 Nov, Indy time). Tracked in OI-OUTREACH-2911.

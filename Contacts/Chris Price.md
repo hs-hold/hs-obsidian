@@ -49,3 +49,7 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]]
 See [[Avoid]] and [[Indy Brokers]].
 
 Research only — nobody was contacted by us. See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
+
+## Activity
+- 2026-11-29: listing agent for [[2202 Woodlawn Ave]] (Keller Williams Indy Metro Partners; office (317) 271-5959, mobile (317) 225-5507). deals@ emailed him about the house (msg 1a22874b881ac35f). Source: `/home/box/shared/indy-trip/listing-agents-4-deals-2026-11-29.md`.
+- Note (sync 2026-11-29 23:2x): he is on the [[Avoid]] list (removed from recommended brokers 17 Nov for minor team reviews), but here he is the seller's listing agent, so contact about this listing is unavoidable. Flagged so nobody adds him back as our own broker.

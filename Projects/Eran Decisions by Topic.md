@@ -2,6 +2,7 @@
 Method (since 2026-11-24): every answer Eran gives, in any chat or call, is recorded here by topic before moving on. Before asking Eran anything, check this file first; never re-ask a settled item. Close one topic at a time: state → answer → confirm recorded → next. Open and Settled are kept separate. Settled items are append-only; a change supersedes with date.
 
 ## OPEN (awaiting Eran)
+- Drive layout (2026-11-29 21:23, Grok Bot chat): Eran finds the Drive structure too complex; Grok Bot to propose a simpler layout (few folders + one index sheet); nothing moved without approval. (OI-DRIVE-SIMPLIFY-2911)
 ### Screening / ARV build (work plan: /workspace/exports/arv-fixes-work-plan.txt, proposal: build-and-test-proposal.txt)
 - (none: all decisions collected 2026-11-24 12:53; data items below still missing)
 - (added by brain sync 13:20, from the 13:09 status) Proposal items 15 and 17–21 not yet discussed; presented to Eran 13:09. Item 15 (no screen change before the 25–27 Nov monitor ends) conflicts with the 18:30 build target — needs Eran's decision.
@@ -95,3 +96,24 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 
 ### Drive library (2026-11-29)
 - SETTLED (2026-11-29 21:20, Grok Bot chat t962u): Nov 29 2026: Drive root renamed shared for all agents; each agent stores in its own subfolder, creates if missing. Root id unchanged (`1LCduQCgprfikz1znRJBnyjY3mQuG6UYB`), new name [HS Holdings – סוכנים (משותף)](https://drive.google.com/drive/folders/1LCduQCgprfikz1znRJBnyjY3mQuG6UYB). Existing folders and files stay in place.
+
+### Agents and skills (2026-11-29 evening)
+- SETTLED (21:20): Skill hunting = standalone agent [[Skill Hunter]]; [[Content Insights]] no longer owns it.
+- SETTLED (21:24): [[Accountant]] agent created (bookkeeping, US-LLC / Israeli-partners tax direction; not a CPA; never files or pays). 21:32: its 3 skills approved.
+- SETTLED (21:27): all Skill Hunter recommendations approved, incl. deleting 4 superseded drafts.
+- SETTLED (21:29): every new agent → Skill Hunter searches skills for it at once and proposes them.
+- SETTLED (21:31): no weekly automated skill-usage audit (one-time message to each agent instead). Do not propose it again.
+- SETTLED (~21:35): zip research never opens new zips; Zip Intel only on approved search-list zips or a property's zip in analysis.
+
+### Tokens and sync (2026-11-29)
+- SETTLED (18:25): new GitHub token entered; Obsidian sync back on (13:00 / 23:00).
+
+### Indy trip and outreach (2026-11-29)
+- SETTLED (20:56): Tal is in Indy Dec 1–2.
+- SETTLED (21:02–21:03): 32 outreach emails approved and sent (19 brokers + 13 contractors); reply follow-up 4×/day for 2 days (until end of Dec 1).
+- SETTLED (18:33): don't check the areas of the 7 north/suburb brokers.
+
+### Funnel and site (2026-11-29)
+- SETTLED (21:23 / 21:28): daily-run instructions updated; PR #400 (60s → 180s) merged and deployed.
+- SETTLED (21:16): broad 5-zip search stays separate from the daily 2-zip run.
+- SETTLED (21:53): upload the 3 flip-only 46203 passes (exception to the 18:11 upload pause).

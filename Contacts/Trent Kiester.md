@@ -46,3 +46,6 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]]
 
 Research only — nobody was contacted by us. See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
 
+
+## Activity
+- 2026-11-29: listing agent for [[607 E 50th St]] (office (317) 489-3441). deals@ emailed him 12:58 ET (thread 1a228750b8755771); he replied 20:10 and 20:33 IST: asked what our questions are; house is vacant and needs a new sewer line; sewer quote attached. Logged in `/home/box/shared/indy-trip/broker-replies-log.md`.

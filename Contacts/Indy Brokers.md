@@ -143,3 +143,7 @@ Reserve (passed vetting, lower score): Amber Byrd, Ashley Wright, Sandy Ginn, De
 File: `/home/box/shared/indy-trip/brokers-new-20-2026-11-29.md` (name, brokerage, phone, email, a source for each, vetting note).
 Order, investor fit first: Jessica Rogers (Indy at Home), Ryan Benroth, Kristina Guerrero Neace (Neace Property Services), Trent Wood (Nucleus/eXp), Jeff Sheets (Circle RE), Charles Lemons (Highgarden), Liz Ewbank (Highgarden), Frank Tinsley (Tinsley Realty/Highgarden), Kelly Burns (BHHS), Robbin Edwards (Encore Sotheby's), Heather Schaller (eXp), Deborah Argenta (KW), Mark Perrine (Green Pocket), Linda Tatum (Tucker), Tina Snodgrass (Homeward Bound), Zach Williams (eXp), Ann Williams Erickson (Compass), Angela Delise (KW), René Hauck (RE/MAX Advanced), Alicia McAvene (Highgarden).
 Dropped for negative reviews: Lora Reynolds, Fred Krawczyk, Mitch Rolsky, Reggie Jackson, Jeannie Grant, Harpreet Singh.
+
+## Outreach sent 2026-11-29 (owner-approved 21:02 IST)
+- 19 of the 20 new brokers above emailed from deals@ ~14:02 ET ("Coming to Indy, and we're buying", trip dates Dec 1–2); Jessica Rogers got the old-dates version at 13:51 ET (Nov 30–Dec 1). Recipients and message ids: `/home/box/shared/indy-trip/broker-replies-log.md`. Replies watched 4×/day until end of Dec 1 (OI-OUTREACH-2911).
+- 2026-11-29 18:33: Eran said not to check the areas of the 7 north/suburb brokers.

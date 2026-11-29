@@ -33,3 +33,8 @@ Watched/transcribed Course 9 lesson 10-1 (Oren Sofrin, off-market part 1, 22:53)
 
 ### 2026-11-29 — Skill-hunter role
 - [decision] Eran approved (voice, ~13:13) automatic skill hunting as an added Content Insights role; its description now includes it. First task (from Grok Bot 13:17): recommend at most 3 skills per agent (the 4 library skills or new drafts), drafts only in /home/box/shared/skills-proposed/, install or change nothing; one recipe per skill.
+
+### 2026-11-29 evening (sync 23:17; from Grok Bot chat)
+- 13:21 delivered the first skill recommendations (`/home/box/shared/content-insights/skill-recommendations-2026-11-29.md`).
+- [decision 21:20] **Skill hunting removed from Content Insights**: it is now the standalone [[Skill Hunter]] agent; drafts handed over. Content Insights is back to content-to-action briefs only. [stale 2026-11-29 21:20] the 13:13 "skill-hunter role" entry above.
+- 21:31 got the one-time skills message and confirmed it was saved (no skill assigned; Skill Hunter recommended none).

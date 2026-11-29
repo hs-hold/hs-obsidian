@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Analysis"
 created: 2026-11-09
-updated: 2026-11-24
+updated: 2026-11-29
 tags: [agent]
 ---
 # Deal Analysis — work log
@@ -64,3 +64,7 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - IWB weekly funnel: [[2026-11-28 Indy IWB weekly (4)]] — [[4726 Stratford Ave]] FAIL at ask / trial PASS at 15% off (posted 10:29, passed, 7e323777; owner decisions on rehab tier, ARV>2× block, GLA), [[3457 N Hartman Dr]] FAIL, [[2116 N Arlington Ave]] FAIL, [[332 N Fleming St]] INCOMPLETE (0 comps). goodPotential TRUE on Stratford, Hartman, Arlington (OI-GOODPOT-2811).
 - Applied the owner's 27 Nov comp complaints: hard zip boundaries as geometry, wider-GLA tier off (local patch only), fallback only on zero strict survivors, road-class check for subject and comps. Calibration rows added (not committed). Tax district 701 IPS vs MSD Warren conflict raised (OI-IWB-2811).
 - 13:24 follow-up [reported, Grok Bot chat]: Deal Analysis told the chain the Stratford 15%-off PASS is uncertain (fails at 1,152 sqft; ARV >2× ask guard; sqft 792 / 1,152 / 1,512). After Grok Bot created the deal on the site (~10:24–10:29), Deal Analysis posted the analysis with caveats visible.
+
+### 2026-11-29 evening (sync 23:17; from Grok Bot chat + /home/box/shared/deal-outcomes)
+- Skill: **offer-and-mao-calculation** (library, assigned by [[Skill Hunter]] recs approved 21:27); 21:31 one-time skills message confirmed.
+- Broad Indy search analyses: 46241 → [[2821 S Fleming St]] FAIL + goodPotential (19:36); 1035 Westbrook and 2947 S Taft dropped. 46219 → 7752 Wysong Dr, 1953 Bridgton Ct FAIL (21:04). 46203 → 8 FAIL; goodPotential [[1713 Nelson Ave]]; flip-only passes [[1606 Ringgold Ave]], [[1527 Lexington Ave]], [[1412 Lawton Ave]] uploaded 22:01 (HTTP 200, owner-approved 21:53). No ARV (0 comps): 1626 E Palmer, 1641 Iowa. Files: `/home/box/shared/deal-outcomes/analyses/2026-11-29/evening-*`.

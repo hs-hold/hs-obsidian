@@ -11,7 +11,7 @@ rehab: 52300
 rent: 1197
 source: "Daily funnel 27 Nov (zips 46208+46218); site deal 8def41f6-e4b2-4c21-ac4a-2ba18ecf43e1"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-29
 tags: [deal]
 ---
 # 3350 N Gladstone Ave, Indianapolis, IN 46218
@@ -29,3 +29,5 @@ Market: [[Indianapolis]] · Zip: [[46218]] · Batch: [[2026-11-27 Indy funnel 46
   - Full analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-27/funnel-46208-46218/SUMMARY.md`
 - [verified] 2026-11-27 12:25 Israel (live Supabase, via Grok Bot chat): after PR #398 (15% rule) this deal is one of 7 **relevant** on the site: works at 12% off ($48.2K), CF +$337, ARV from 2 comps. Presented to Eran in the Grok Bot chat at 12:25 and 12:36.
   - **CONFLICT (unresolved, no pick):** the analysis file above (`SUMMARY.md`, Deal Analysis ~10:13) says **trial PASS at the $54,900 ask**. The site/engine summary at 12:25 says **works with 12% discount (MAO $48.2K)**, which matches the old-method BRRRR MAO. **The site's computed label is "works with 12% discount".** Both kept with their sources.
+- 2026-11-29 18:40 (Grok Bot chat, owner) Eran picked this house to pursue (one of 4; [[Eran Notes - Seller Questions 2026-11-29]]). Listing agent Scott White (Apex Realty, (317) 828-1542, scottwhite3253@yahoo.com); $54,900 Active, MLS #22137786 listed 24 Nov — research 18:44: `/home/box/shared/indy-trip/listing-agents-4-deals-2026-11-29.md`.
+- [verified email] 2026-11-29 deals@ emailed the listing agent (msg 1a22874f0c93d5e1), apparently by Tal. No reply seen by 23:2x. Tracked in OI-SPANN-ETC-2911.

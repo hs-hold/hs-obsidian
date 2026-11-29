@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Indianapolis Market Research"
 created: 2026-11-09
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [agent]
 ---
 # Indianapolis Market Research — work log
@@ -66,3 +66,7 @@ First metro ranking 2026-11-09. Territory research and `/home/box/shared/indy-ar
 - 20 מתווכים עברו את כל הסינונים. לכל אחד יש טלפון ומייל מאומתים עם קישור למקור. אף אחד מהם לא מופיע ברשימות הקודמות. תיקי משמעת IREC: אין רישום לאף אחד. לא נמצאו ביקורות שליליות.
 - נפסלו: 6 בגלל ביקורות שליליות (Lora Reynolds, Fred Krawczyk, Mitch Rolsky, Reggie Jackson, Jeannie Grant, Harpreet Singh), 17 מ-Carpenter (תביעות נגד המשרד), ו-18 מ-Scheetz (לפי הכלל לא להציף את המשרד). 131 כבר היו ברשימות שלנו לפי שם או טלפון.
 - פירוט ב-[[Indy Brokers]].
+
+### 2026-11-29 (evening sync 23:17)
+- Skills installed ~21:31 (Skill Hunter recs approved 21:27): **market-zip-screening** and **local-rehab-cost-research**. One-time skills message 21:31.
+- 18:26 delivered 20 new brokers (`/home/box/shared/indy-trip/brokers-new-20-2026-11-29.md`; vault commits 2180d27/5fde216); 20:52 found 13 of 15 contractor emails. 19 + 13 were emailed by Grok Bot 21:02 (owner-approved).

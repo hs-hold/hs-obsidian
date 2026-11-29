@@ -17,3 +17,7 @@ First metro ranking 2026-11-09 (modeled estimates). Later sanity-checked Deal An
 
 ### 2026-11-25 (sync 13:20; from files)
 - Delivered Atlanta cosmetic rehab research by component (S20, dispatched in the 25 Nov list review) 11:14–11:15: Tier A $18.9/sf, Tier B $26.1/sf mid → [[Atlanta Rehab Costs]]; files `/home/box/shared/atl-rehab-costs/`. OI-ATL-REHAB-RESEARCH closed.
+
+### 2026-11-29 (evening sync 23:17)
+- Skills installed ~21:31 (Skill Hunter recs approved 21:27): **market-zip-screening** and **local-rehab-cost-research**. One-time skills message 21:31.
+- Atlanta is paused; skills are ready for a refresh when the owner asks.

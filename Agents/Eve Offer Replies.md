@@ -3,7 +3,7 @@ type: agent-log
 agent: "Eve Offer Replies"
 agent_id: 1f681f03-89da-41fa-b9a4-45f45dd8dcb3
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [agent]
 ---
 # Eve Offer Replies — work log
@@ -19,3 +19,6 @@ Append-only. Each session-close adds a dated "###" entry (learned / decisions / 
 - Created by Grok Bot (id 1f681f03-89da-41fa-b9a4-45f45dd8dcb3).
 - Its Gmail connector was signed in as deals@, so it added a second account "siheholdings". At 12:15 the connect card waits for Eran to sign in with siheholdings@gmail.com → [[Open Items]] OI-EVE-GMAIL-2811.
 - 2026-11-28 23:30 (brain sync) [verified] siheholdings@gmail.com Gmail connector is live (OI-EVE-GMAIL-2811 closed). Live campaign thread seen: [[3144 Norwich Ln]] (broker asked POF 14:48; POF sent 22:05).
+
+### 2026-11-29 (evening sync 23:17)
+- Skill: **eve-campaign-reply-processing** installed ~21:31 (classify campaign replies, keep the running log, draft-only responses). One-time skills message 21:31 confirmed.

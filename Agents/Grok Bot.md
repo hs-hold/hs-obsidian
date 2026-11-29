@@ -110,3 +110,12 @@ Durable facts from this period were written into the shared vault (daily notes, 
 ### 2026-11-29 — Central coordinator method
 - [decision] Profile now states the coordinator role: route each request to the owning agent with full context, track it, return the result; do short or uncovered tasks itself; checklist owner / memory search once / save at once / one task at a time with a queue (routines exempt) / approval. 4 library skills installed 13:17.
 - Blocker: GITHUB_OBSIDIAN_TOKEN and SUPABASE_ACCESS_TOKEN missing since 28-29 Nov (OI-TOKENS-2911).
+
+### 2026-11-29 evening (sync 23:17)
+- Central coordinator (approved ~13:13): routes requests to the owning agent, tracks, returns results; does short tasks itself.
+- 18:25 new GitHub token → 8 pending vault commits pushed; **Obsidian brain sync resumed** (13:00 / 23:00; it had been paused by the 13:17 run after repeated auth failures). SUPABASE_ACCESS_TOKEN present and working at 23:2x (Supabase API HTTP 200) → OI-TOKENS-2911 closed. Backups in `_secrets/tokens-backup.env` (never committed).
+- Routines: daily deal search 08:00; Indy broker reply watch; **Indy outreach replies watch (until Dec 1)** at 9/12/15/18 Indy time (16/19/22/01 IST) covering 33 contacts, self-deletes end of Dec 1 (21:55 run: no replies); weekly metrics Sunday 09:30; brain sync 13:00 / 23:00.
+- 21:02 sent 32 owner-approved outreach emails (19 brokers + 13 contractors). 18:44 listing-agent research for 4 deals. Broad Indy search 5 zips (306 props) with [[Deal Analysis]].
+- 21:20–21:38 created/coordinated [[Skill Hunter]] and [[Accountant]]; rule: notify Skill Hunter whenever a new agent is created. Skill: weekly-offers-and-pipeline-metrics.
+- 21:17–21:23 Drive root shared for all agents with per-agent subfolders; Eran finds it complex → simpler layout proposal pending (OI-DRIVE-SIMPLIFY-2911).
+- 21:39 PR #400 deployed (funnel v12, 180s).

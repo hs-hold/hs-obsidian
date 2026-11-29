@@ -1,1 +1,1 @@
-2026-11-29 13:17 IST (Asia/Jerusalem) — midday brain sync (Grok Bot main chat since 28 Nov 23:30; teammate transcripts refused). Push blocked: GITHUB_OBSIDIAN_TOKEN missing.
+2026-11-29 23:27 IST (Asia/Jerusalem) — evening brain sync (Grok Bot main chat since 13:17; teammate transcripts refused; vault commits + /home/box/shared + deals@/calendar/GitHub read only). Closed OI-TOKENS-2911, OI-SKILLS; new OI-DRIVE-SIMPLIFY/OUTREACH/SPANN-ETC/PR400-2911.

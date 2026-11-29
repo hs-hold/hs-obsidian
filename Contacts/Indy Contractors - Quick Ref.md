@@ -77,3 +77,6 @@ Totals: 50 clean (ranked 1–50, all have phone, 7 have public email) + 1 drip a
 | Little Enterprises | — | Avoid list: GC license inactive per BuildZoom (Jul 2025) — verify on indy.gov |
 
 Known gap: no GC with proven $150–300k suburban flip finishes and investor pricing was confirmed.
+
+## Outreach sent 2026-11-29 (owner-approved 21:02 IST)
+- 13 of the top 15 (verified emails found 20:52: `/home/box/shared/indy-trip/contractors-emails-2026-11-29.md`) emailed from deals@ ~14:02 ET, "Looking for a reliable GC in Indianapolis" (Tal's text: `/home/box/shared/indy-trip/contractor-email-template-tal-2026-11-29.md`). First reply: [[Morgan Remodel LLC]] 22:13 IST (call 2–5 pm Mon). Tracked in OI-OUTREACH-2911.
