@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Grok Bot"
 created: 2026-11-16
-updated: 2026-11-24
+updated: 2026-11-29
 tags: [agent]
 ---
 # Grok Bot — work log
@@ -106,3 +106,7 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - 2026-11-27 evening: 14:42 low_comps exception build prompt (owner-approved Option 1) → cloud agent PR #399 (open, site only). 20:05 final 3-day screening-quality report (8 passes never queued; $550 holding hypothesis; questions a/b to Eran) and 20:36 queue-gap root-cause investigation (5-per-run cap + wrong dedupe on 3423 N Sherman Dr; options A/B/C, C recommended). Screening monitor routine ended/deleted. 21:05 broker-reply watch. 23:19 brain sync: transcript tools not exposed to the executor (own + 8 teammate transcripts unread); harvested from box files, Gmail, calendar, GitHub; filed final quality report to Drive.
 - 2026-11-28 13:30 brain sync: transcript tools not exposed to the executor (own + 8 teammate transcripts unread); harvested IWB funnel 28 Nov (Stratford posted as passed 10:29), Deal Inbox scan, daily search log (07:57 timeout, run finished 08:36, 0 queued), Joel auctions, new offer-reply tracking notes (`/workspace/offer-replies/`, siheholdings@gmail.com SendOffers/Eve replies, 27 rows Sep 8–Nov 17, read only). Filed IWB doc to Drive.
 - 2026-11-28 13:24 follow-up (Grok Bot main chat since 27 Nov 23:19 read by the parent run; 8 teammate transcripts refused "Only your own transcript is readable here"): correction to the 13:30 entry above — the main chat was readable. ~08:37 daily search report (46217/46225 none passed; 46219 skipped on timeout, not pulled since 9 Nov). ~08:5x RapidAPI 11/6,000 vs ~90 calls/24h mismatch (OI-RAPIDAPI-COUNT-2811). 10:13–10:29 site problem on Stratford: Eran gave Grok Bot a new Supabase personal access token (held only by Grok Bot; value never written down); Grok Bot verified access and created the Stratford deal. ~12:0x created agent [[Eve Offer Replies]] (siheholdings Gmail connect pending, OI-EVE-GMAIL-2811). 12:10 Eran asked for the zip list; zips table check in progress.
+
+### 2026-11-29 — Central coordinator method
+- [decision] Profile now states the coordinator role: route each request to the owning agent with full context, track it, return the result; do short or uncovered tasks itself; checklist owner / memory search once / save at once / one task at a time with a queue (routines exempt) / approval. 4 library skills installed 13:17.
+- Blocker: GITHUB_OBSIDIAN_TOKEN and SUPABASE_ACCESS_TOKEN missing since 28-29 Nov (OI-TOKENS-2911).

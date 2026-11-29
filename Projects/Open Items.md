@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-11-29 13:17 Israel (midday brain sync; Grok Bot main chat since 28 Nov 23:30 read; the 8 teammate transcripts refused again, fallback vault commits + /home/box/shared + deals@/siheholdings@ read only): closed none; staled none; new OI-TOKENS-2911; notes added to OI-SKILLS (4 of 7 installed 13:17), OI-DAILY-SEARCH-INTERRUPT (29 Nov run reported 08:46), OI-OFFERS (still unknown in 09:38 weekly metrics), OI-DEALINBOX-SITE-2811 (Supabase token gone again). Other open items: no new evidence.
+
 Update 2026-11-29 08:00 Israel (מזכירה, owner voice call): closed OI-M10 — evening sync is 23:00, settled by Eran.
 
 Verification 2026-11-28 23:30 Israel (evening brain sync; Grok Bot main chat since 13:24 read; the 8 teammate transcripts refused again ("Only your own transcript is readable here"), fallback vault commits + /home/box/shared): closed OI-EVE-GMAIL-2811 (siheholdings@gmail.com connector live, getMe verified 23:2x) and OI-GOODPOT-2811 (all three flags reported to Eran in the Grok Bot chat 08:51); staled none; new OI-NORWICH-2811; note added to OI-IWB-2811 (sqft email sent to IWB 17:06). All other open items re-checked against Decisions Log, Eran Decisions by Topic (unchanged since 24 Nov), PRs (no merges since #398; #399 open), deals@ Gmail since 13:24, deals calendar (no events 28 Nov–8 Dec), shared files (Norwich analysis, broker log): no closing evidence; left open. OI-BIGGERPOCKETS untouched.
@@ -79,22 +81,22 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-OFFERS — Offers submitted this week
 - Owner agent: Grok Bot / מזכירה
 - Status: waiting-owner
-- Updated: 2026-11-26
+- Updated: 2026-11-29 13:17
 - Next action: owner to state how many offers were submitted (asked in weekly metrics)
 - Needs owner approval: yes (the number comes from the owner)
 - Source: [[Metrics]]
 - Notes: raised in 25 Nov review, no answer yet.
 - 2026-11-26 13:20 sync: [verified email] 26 Nov 09:18 Israel deals@ sent Briana (IWB) "the number that works for us is around ~$60k" on 303 N Franklin Rd (see OI-FRANKLIN-60K). Unclear whether the owner counts this as an offer; owner number still needed.
-
+- 2026-11-29 13:17 sync: weekly metrics 22-28 Nov (Grok Bot 09:38, [[Metrics]]) record offers as unknown; no partner gave a count. Left open.
 ### OI-SKILLS — Seven skill proposals
 - Owner agent: Grok Bot / Content Insights
 - Status: waiting-owner
-- Updated: 2026-11-25
+- Updated: 2026-11-29 13:17
 - Next action: owner approves, drops, or revises each proposal. Summary: `_system/reports/2026-11-23-skill-proposals-summary.md`. Do not implement any skill without approval. Proposal 3 (call scripts) was already dropped for Tal's trip.
 - Needs owner approval: yes
 - Source: `/home/box/shared/skills-proposed/`
 - Notes: raised in 25 Nov review, no answer yet.
-
+- 2026-11-29 13:17 sync: [verified per chat] Eran approved on the 13:13 voice call; proposals 1, 4, 6, 7 saved as library skills (offer-and-mao-calculation, purchase-contract-protections-review, property-manager-vetting-and-oversight, weekly-offers-and-pipeline-metrics). Proposal 3 dropped earlier. Still open: proposals 2 and 5, the 5 vault skills never registered, and Content Insights' per-agent recommendations (asked 13:17). Install nothing without Eran.
 ### OI-OFFMARKET — Off-market lead scope
 - Owner agent: Grok Bot
 - Status: waiting-owner
@@ -274,13 +276,13 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-DAILY-SEARCH-INTERRUPT — 'Daily deal search 8:00' routine interrupted 2 days running
 - Owner agent: Grok Bot
 - Status: open
-- Updated: 2026-11-28 13:30
+- Updated: 2026-11-29 13:17
 - Next action: [verified] the 'Daily deal search 8:00' routine was interrupted on 26 Nov and again ~08:00 on 27 Nov. Both times an executor finished the search by hand. Find the cause (timeout/length/box rollback?) and fix it so the routine completes on its own. Watch the 28 Nov run.
 - Needs owner approval: no (fixing the routine itself); yes if the fix changes search scope
 - Source: Grok Bot chat transcript 27 Nov ~08:00 (read by the parent run); [[2026-11-27]]
 - 2026-11-28 13:30 sync: [verified file] 28 Nov: first call 07:57 got `retry_later` "Signal timed out" on 46219 (`/workspace/daily-deal-search/log-20261128.txt`); a `run.sh` created 08:00 then completed 46217 (18 batches) and 46225 (9 batches), DONE 08:36, 0 queued in both (`log-20261128b.txt`). Unclear whether the routine itself or an executor by hand ran run.sh. Left open.
 - 2026-11-28 13:24 follow-up: [reported, Grok Bot chat ~08:37] report to Eran: 46217 (~450 listings) + 46225 (~225) scanned, none passed the quick screen, nothing sent to analysis. **46219 failed on timeout and was skipped — not pulled since 9 Nov.** Bot offered to investigate; no owner answer seen. Same issue as this item (timeouts in the 8:00 routine); scope now includes getting 46219 pulled again. Left open.
-
+- 2026-11-29 13:17 sync: [reported, Grok Bot chat 08:46] 29 Nov daily search finished (46224, 46231; 1 analysis, 3285 Macarthur Ln FAIL). Whether the routine finished on its own is not shown; 46219 not mentioned. Left open.
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
 - Status: waiting-owner
@@ -310,11 +312,11 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-DEALINBOX-SITE-2811 — Let Deal Inbox create deals on the site (token access)
 - Owner agent: Grok Bot (owner decides)
 - Status: waiting-owner
-- Updated: 2026-11-28 13:24
+- Updated: 2026-11-29 13:17
 - Next action: [verified per chat] 28 Nov Deal Inbox could not create site deals (`insert_deal.py`: SUPABASE_ACCESS_TOKEN missing). Partly resolved 10:24–10:29: Eran created a new Supabase personal access token and gave it to Grok Bot only; Grok Bot verified access and created the Stratford deal. Deal Inbox still cannot create deals on its own. Ask Eran how Deal Inbox should get access (share the token with Deal Inbox, or route Deal Inbox deal creation through Grok Bot). Never write the token value into the vault or shared files.
 - Needs owner approval: yes
 - Source: Grok Bot chat 28 Nov 10:13–10:29; Deal Inbox inbox-scan 28 Nov
-
+- 2026-11-29 13:17 sync: [verified per chat 09:00] the Supabase token from 28 Nov is gone from the box; Grok Bot can no longer create deals either. New token card sent to Eran. See OI-TOKENS-2911.
 ### OI-NORWICH-2811 — Campaign offer on 3144 Norwich Ln ($144.6k) vs Deal Analysis FAIL (flip MAO $86k)
 - Owner agent: Grok Bot / [[Eve Offer Replies]] (owner decides)
 - Status: waiting-owner
@@ -322,6 +324,14 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: [[3144 Norwich Ln]]: the send-offers campaign offered $144,600 cash; the broker Mia Chatman asked for POF 14:48 and H.S HOLDINGS sent POF 22:05 and asked her to call Tal. Deal Analysis (17:34) says FAIL at ask and at 15% off, flip MAO $86.0k, ARV from 1 comp (very low confidence). Eran / Tal should decide whether to pull back or re-price before the call. Whether Eran connected the campaign offer to the DA result is not seen in the chat.
 - Needs owner approval: yes
 - Source: siheholdings@gmail.com thread "Re: listing: 3144 Norwich Ln" (28 Nov); Grok Bot chat 17:11–17:34; /home/box/shared/deal-outcomes/analyses/2026-11-28/3144-norwich-ln/
+
+### OI-TOKENS-2911 — GitHub vault token and Supabase token missing on the box
+- Owner agent: Grok Bot (owner action)
+- Status: waiting-owner
+- Updated: 2026-11-29 13:17
+- Next action: Eran enters GITHUB_OBSIDIAN_TOKEN (card open since 28 Nov 23:25) and a new SUPABASE_ACCESS_TOKEN (card 29 Nov 09:00). Until then vault syncs commit locally only (main ahead of origin) and site deal creation / RapidAPI checks fail. Then push the local commits.
+- Needs owner approval: yes (secrets come from the owner)
+- Source: Grok Bot chat 28 Nov 23:25, 29 Nov 09:00; git status 29 Nov 13:17
 
 ## History (closed, keep)
 ### OI-M10 — Sync time 23:00 vs 23:30

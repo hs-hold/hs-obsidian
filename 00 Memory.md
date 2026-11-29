@@ -4,20 +4,20 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-11-28 23:24 Asia/Jerusalem from commit 84aafc8 2026-11-28 13:25 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-11-29 13:20 Asia/Jerusalem from commit 5ecccce 2026-11-29 13:14 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (11)
 ### Grok Bot — [[Grok Bot]]
 - Role: main coordinator; coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rule: Content Insights studies content in depth and sends action plans to Grok Bot, which proposes to the owner; video study only with approval (owner, 2026-11-17).
-- Latest log (2026-11-25 (sync 13:20)): 00:25 secretary-list reconciliation approved (d2ef5b0). ~10:56–11:15 voice list review with Eran: good-potential rule (703c705), Franklin closed, criteria clarification, triage of 26 items ([[List Review 2026-11-25]], 7bfd361). Site label cloud agent → PR #398 (open, 11:24). Read-only Gmail audit …
+- Latest log (2026-11-29 — Central coordinator method): Blocker: GITHUB_OBSIDIAN_TOKEN and SUPABASE_ACCESS_TOKEN missing since 28-29 Nov (OI-TOKENS-2911).
 - Open: Register the 5 grok-trestle skills with all bots
 - Open: Owner: connect Obsidian desktop/mobile via Obsidian Git (guide section 4)
 - Open: Get the owner's answer on the 7 skill proposals and the two Avon queue items.
 - Recent ([[2026-11-23]]): (Grok Bot helper, 14:00–) P0 backups under `/home/box/shared/backups/2026-11-23/` (chmod 700/600, not in Drive, no secrets included). Vault tag `pre-upgrade-2026-11-23` on `ee15cae`, pushed to origin. Restore test …
 - Recent ([[2026-11-23]]): (Grok Bot, 12:16) [[Steele Kruzel]] reply (deals@ inbox, 01:36 Israel) was missed by the Indy broker reply watch because it only checks the group round "Coming to Indy, and we're buying"; his outreach was a separate …
-- Last activity seen in vault: 2026-11-25
+- Last activity seen in vault: 2026-11-29
 ### Deal Analysis — [[Deal Analysis]]
 - Role: Deal analysis bot.
 - Job: Staged flow for each property: (1) ARV from closed comps, last 6 months, within half a mile, same type, filtered by condition, MEDIAN of adjusted prices, with adjustments for corner or noisy lots, busy roads (small, noted), lot size, exterior condition, garage vs street parking, school and park …
@@ -54,10 +54,10 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ### Content Insights — [[Content Insights]]
 - Role: Content-to-action analyst.
 - Job: consume it fully, understand it, write the conclusions down, and propose how to apply them inside our business.
-- Rules/data: `/home/box/shared/content-insights`, `/home/box/shared/skills-proposed`
+- Rules/data: `/home/box/shared/content-insights`, `/home/box/shared/skills-proposed/<slug>.md`, `/home/box/shared/skills-proposed`
 - Rule: Content Insights studies content in depth and sends action plans to Grok Bot, which proposes to the owner; video study only with approval (owner, 2026-11-17).
-- Latest log (2026-11-24 (sync 13:20; from vault commit 09:49)): Research: sources for building an AI ARV / rehab-cost system — [[ARV AI Sources 2026-11-24]] (top pick PrthD/comps-agent: deterministic Python engine, LLM only explains). Research only.
-- Last activity seen in vault: 2026-11-24
+- Latest log (2026-11-29 — Skill-hunter role): - [decision] Eran approved (voice, ~13:13) automatic skill hunting as an added Content Insights role; its description now includes it. First task (from Grok Bot 13:17): recommend at most 3 skills per agent (the 4 library skills or new drafts), drafts only in /home/box/shared/skills-proposed/ …
+- Last activity seen in vault: 2026-11-29
 ### Deal Inbox — [[Deal Inbox]]
 - Role: Email deal intake.
 - Job: Reads the Gmail inbox where wholesalers send off-market deals, extracts every deal, enters it on the DealFlow site as a Grok deal, hands it to the Deal Analysis bot, and prepares replies to wholesalers (answers, requests for missing info, counteroffers). It NEVER sends email itself: every reply is …
@@ -73,10 +73,9 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ### מזכירה — [[מזכירה]]
 - Role: Personal secretary.
 - Job: keep the owner's notes and things-to-remember (e.g. where information is stored, such as: the Send Offers website data is saved on the owner's own computer), set time-based reminders via routines, track to-dos and follow-ups, and remind the owner when asked. Save every note to durable memory so it …
-- Latest log (2026-11-23 — מזכירה (from sync 13:20)): Received (non-urgent) the owner's new US send-hours rule (Atlanta/Indy Eastern business hours only; state local time when proposing a send). See [[00 Profile]].
-- Recent ([[2026-11-22]]): (מזכירה, evening) To-do reminder: watch BiggerPockets podcasts; still holding on an unanswered clarifying question.
+- Latest log (2026-11-29 — מזכירה): Owner (voice call 08:00) settled the evening sync time: 23:00 (on the call Eran first said 23:30, then: "לא משנה מה מהם, העיקר שזה יהיה שמור" — either is fine, just keep it settled; kept at the running routine's 23:00). Closed OI-M10 in [[Open Items]], logged in [[Decisions Log]], aligned [[00 …
 - Recent ([[2026-11-23]]): (מזכירה, morning) To-do: watch BiggerPockets podcasts; still holding on an unanswered clarifying question.
-- Last activity seen in vault: 2026-11-23
+- Last activity seen in vault: 2026-11-29
 ### Deal Analysis - שיטת ניתוח — [[Deal Analysis - שיטת ניתוח]]
 - Role: coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rules/data: `/home/box/shared/agent-rules`
@@ -141,7 +140,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - The social media / Meta ads marketing pipeline idea was cancelled on 2026-11-09; never build it or bring it up again.
 - Send Offers site data is saved on the owner's own computer. See [[2026-11-16 Send Offers]].
 - Indianapolis broker / contact searches use the saved prompt in [[broker-search-prompt]].
-- Shared Obsidian vault (this repo, `hs-hold/hs-obsidian`, clone at `/home/box/shared/obsidian-vault`) is the team "brain". Twice-daily harvest at 13:00 and 23:30 Asia/Jerusalem. Also write immediately when something is decided or the owner says "remember this" …
+- Shared Obsidian vault (this repo, `hs-hold/hs-obsidian`, clone at `/home/box/shared/obsidian-vault`) is the team "brain". Twice-daily harvest at 13:00 and 23:00 Asia/Jerusalem. Also write immediately when something is decided or the owner says "remember this" …
 - Open tasks and pending owner decisions: [[Open Items]]. Canonical sources: [[Canonical Sources]]. Append-only decisions: [[Decisions Log]]. Memory tags and stale-marking: [[conventions]].
 - Contractor talk → remind the contract checklist: milestone payments (never upfront), changes in writing, lien waiver with each payment, one-year warranty, no work before closing (owner, 2026-11-17).
 - Important docs and outputs go to the Google Drive library; bots stay strictly inside it (see [[Drive Library]]) (owner, 2026-11-17).
@@ -166,6 +165,8 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - 2026-11-17: A reminder was set for 20:00 Asia/Jerusalem to connect the bots; do not start the skill rollout until he confirms. ([[Obsidian Vault]])
 
 ## Open decisions / items (last 7 days + projects; unchecked only)
+- OI-TOKENS-2911 (new): GitHub vault token + Supabase token missing; vault push blocked. — [[2026-11-29]]
+- OI-SKILLS narrowed (4 of 7 installed); waiting on Content Insights' recommendations. — [[2026-11-29]]
 - New: OI-GOODPOT-2811, OI-IWB-2811. Updated (no change in substance): OI-DAILY-SEARCH-INTERRUPT, OI-BUYBOX-REQ-2711, OI-ATL-ENDBUYER-2611, OI-PAUL-SCHERRER, OI-ATL-COUNTERS-2611, OI-INDY-TUE-MEETINGS … — [[2026-11-28]]
 - Trip: Tal flies Mon 30 Nov; Tue 1 Dec Zac/Steele meetings still unconfirmed in mail/calendar. — [[2026-11-28]]
 - Closed: OI-EVE-GMAIL-2811, OI-GOODPOT-2811. New: OI-NORWICH-2811. Notes: OI-IWB-2811. Everything else re-checked, no change. — [[2026-11-28]]
@@ -199,13 +200,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - OI-M10: owner decides 23:00 vs 23:30. — [[2026-11-23]]
 - Widened reply watch to be applied and verified on all threads before C-4 messages. — [[2026-11-23]]
 - New: OI-EDWIN-1621, OI-INDY-TUE-MEETINGS, OI-HOLD-RULES, OI-SITE-DISCOUNT-LABEL, OI-V3-RECHECK, OI-REPO-TEMPLATES, OI-46168-QUEUE. Closed: OI-STEEL-EMAIL, OI-SITE-UPLOAD, OI-MERGE-BATCH. Updated … — [[2026-11-23]]
-- Owner: number of offers submitted Nov 15–21 → add to [[Metrics]]. — [[2026-11-22]]
-- Investigate the RapidAPI spike (155 calls/24h, zillow-search for-sale) and stop unscheduled pulls. — [[2026-11-22]]
-- Check whether the pre-screen is too strict vs trial criteria (0 passed several runs in a row). — [[2026-11-22]]
-- Fix funnel-run-next-zip timeout zip-skip; re-pull 46143 + 46168 (next single merge batch). — [[2026-11-22]]
-- Owner decision on off-market lead source (scope / runner / budget). — [[2026-11-22]]
-- Tal calls [[Nolan Lamkin]] Mon Nov 23 18:00 Israel / 11:00 ET at (317) 696-9545; watch for invite acceptance. — [[2026-11-22]]
-- Investigate RapidAPI spike; check pre-screen strictness; fix zip-skip timeout and re-pull 46143 + 46168. — [[2026-11-22]]
 - Known gap: needs_comps and held are dead ends in practice: 85% of screened Indy listings (879 of 1,040) never get a decision. — [[Deal Pipeline - How It Works]]
 - Known gap: The screening ARV uses total sqft including basements, so ARV is inflated in basement zips. — [[Deal Pipeline - How It Works]]
 - Known gap: The SAFMR table is missing 18 of the 34 Indy zips, so those listings land in "held". — [[Deal Pipeline - How It Works]]
@@ -247,6 +241,17 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Confirm the twice-daily harvest routine is actually scheduled after this backfill — [[Obsidian Vault]]
 
 ## Key recent outcomes (last 7 days, newest first; D=decision, Owner=owner info, C=conclusion, H=happened, A=agent work)
+### [[2026-11-29]]
+- D: ~13:12-13:13 (Grok Bot, voice) [decision] Eran approved the agent-team method: skill creation, automatic skill hunting (role given to [[Content Insights]]), one recurring task per skill, and the …
+- D: 08:00 (מזכירה, voice) [decision] Evening brain sync is 23:00 Israel; settled (closes OI-M10). Already in [[Decisions Log]].
+- Owner: 09:48 (Grok Bot, voice) Eran's seller-question notes on 4 houses (1446 Spann, 2202 Woodlawn, 3350 N Gladstone, 607 E 50th St) saved as [[Eran Notes - Seller Questions 2026-11-29]] with broker …
+- C: 08:46 (Grok Bot) [verified per chat] Daily search 29.11 covered 46224 and 46231; one house reached analysis, 3285 Macarthur Ln (46224): FAIL, ask $169.9k vs flip MAO $68k. Blind spot: the 46224 quick …
+- C: 13:08 (Grok Bot, read-only audit) [verified file] The 23 Nov "8 checklist messages to specialists" probably never arrived (0 matches in 7 agents' chats). Reports …
+- A: 09:00 (Grok Bot) [verified] SUPABASE_ACCESS_TOKEN and GITHUB_OBSIDIAN_TOKEN missing on the box; RapidAPI check failed; token cards sent to Eran. Vault pushes blocked (local commits only).
+- A: 09:38 (Grok Bot) Weekly metrics 22-28 Nov written to [[Metrics]] (offers count still unknown).
+- A: 12:52 (Grok Bot, voice) [[Indy Contractors - Quick Ref]] created (also /home/box/shared/indy-trip/contractors-quick-ref.md): top 15, 35 more, Gary Brackett, 5-name do-not-contact list. Nothing sent …
+- A: 13:17 (Grok Bot) 4 skills saved to the shared library: offer-and-mao-calculation, purchase-contract-protections-review, property-manager-vetting-and-oversight, weekly-offers-and-pipeline-metrics. …
+- A: siheholdings@ (read only): new broker replies 28-29 Nov (2699 Lantern Trl, Patricia Hunter; Harvel Dr follow-up); tracked by [[Eve Offer Replies]].
 ### [[2026-11-28]]
 - Owner: (Grok Bot chat, 17:11) Eran asked for an analysis of 3144 Norwich Ln. Grok Bot checked it was not analysed before (not in deals, not in deal-outcomes) and sent it to Deal Analysis 17:15. Result …
 - C: [reported] (Deal Analysis, ~08:50) [[2026-11-28 Indy IWB weekly (4)]]: [[4726 Stratford Ave]] FAIL at ask / trial PASS at 15% off ($67.9k: CF $388, $60k in, flip +$26.3k; ARV $161k from 2 comps = …
@@ -417,22 +422,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - A: Indianapolis Market Research (vault commits 21:46, 22:27): 50 vetted Indy brokers ([[Indy Brokers 50 for Dec meetings]]); with owner approval sent 32 intro emails from deals@ (signed Tal, non-Scheetz …
 - A: Deal Analysis: blind analyses for the 5- and 20-property audits; posts 20:56; v3 research re-run (files).
 - A: Deal Inbox: preparing reply draft to Edwin (1621 E 46th St), nothing sent.
-### [[2026-11-22]]
-- D: (Owner → Grok Bot, 19:24–19:29) Nolan's proposed call time (Mon Nov 23, 11:00 Eastern = 18:00 Israel) works for Tal. Owner approved sending the confirmation email and a calendar invite from …
-- Owner: (19:24) Nolan replied asking to schedule a call; the time suits Tal.
-- C: (Grok Bot daily deal search, 08:01) Zips 46214 and 46220 pulled OK (runs af7988b8, 6dc57b61): 190 listings checked (42 + 148), 0 passed the pre-screen, nothing sent to Deal Analysis. Health OK. …
-- C: (RapidAPI usage watch, 08:56) Alert: 2,117 / 6,000 used, 3,883 left (64.7%), resets Nov 27 17:52 Israel time; pace 57.3/day; 155 calls in the last 24h (threshold 75), mostly zillow-search / for-sale …
-- C: (Weekly usage check, 08:57) Grok weekly limit 6.6% used (resets Sat Nov 28 14:29). Shares vs baseline: coordinator 49% (47), deal analysis 31% (32), other 8% (<1), market research 6% (5) …
-- C: (Weekly business metrics, 09:34) Week Nov 15–21: 14 zips pulled, ~1,800 listings scanned (vs 4 zips / 403 the week before); 34 full analyses, none passed trial or old BRRRR target at ask; only [[1375 …
-- A: (Grok Bot, 08:01–09:34) Relayed the daily search result, RapidAPI alert and weekly metrics to the owner in Hebrew.
-- A: (Grok Bot, 10:05) Delivered the off-market outreach reminder (free Indy city lists + assessor owner address, Driving for Dollars on Tal's trip, QR-consent mail; calls/SMS only with documented …
-- A: (מזכירה, 08:xx) Morning to-do: watch BiggerPockets podcasts; still holding on an unanswered clarifying question to the owner.
-- A: (Indy broker reply watch, 08:58) No new replies.
-- A: (Grok Bot, 19:24) Gmail for deals@hs-hold.com had disconnected on the provider side; owner reconnected it (19:25).
-- A: (Grok Bot, 19:27–19:28) Connected a new Google Calendar connector for deals@hs-hold.com ("Google Calendar (deals)"), verified primary calendar deals@hs-hold.com.
-- A: (Grok Bot, 19:29) Sent confirmation to [[Nolan Lamkin]] in his thread from deals@hs-hold.com, signed Tal Hait: "Monday at 11am Eastern works great. I'll give you a call then at (317) 696-9545." …
-- A: (Indy broker reply watch, 20:57) Reported Nolan's Nov 22 16:12 reply (already handled); Grok Bot added it to /home/box/shared/indy-trip/broker-replies-log.md so it won't be re-reported.
-- A: (מזכירה, evening) To-do reminder: watch BiggerPockets podcasts; still holding on an unanswered clarifying question.
 
 ## Where to look (folder map)
 [[00 Profile]] rules/criteria · [[Open Items]] tracker · [[Canonical Sources]] · [[Decisions Log]] · [[conventions]] · Agents/ bot logs · Projects/ project notes (pipeline: [[Deal Pipeline - How It Works]], criteria differences: [[Criteria Map]]) · Notes/Daily/ daily notes · Deals/ one note per property · Markets/ Atlanta + Indianapolis zip notes · Contacts/ · Meetings/ · Learning/ course notes · 00 Inbox/ · _system/ tooling. Box-only rules: `/home/box/shared/agent-rules/`. Outreach replies: `/home/box/shared/indy-trip/broker-replies-log.md`.

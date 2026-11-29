@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Content Insights"
 created: 2026-11-09
-updated: 2026-11-24
+updated: 2026-11-29
 tags: [agent]
 ---
 # Content Insights — work log
@@ -30,3 +30,6 @@ Watched/transcribed Course 9 lesson 10-1 (Oren Sofrin, off-market part 1, 22:53)
 
 ### 2026-11-24 (sync 13:20; from vault commit 09:49)
 - Research: sources for building an AI ARV / rehab-cost system — [[ARV AI Sources 2026-11-24]] (top pick PrthD/comps-agent: deterministic Python engine, LLM only explains). Research only.
+
+### 2026-11-29 — Skill-hunter role
+- [decision] Eran approved (voice, ~13:13) automatic skill hunting as an added Content Insights role; its description now includes it. First task (from Grok Bot 13:17): recommend at most 3 skills per agent (the 4 library skills or new drafts), drafts only in /home/box/shared/skills-proposed/, install or change nothing; one recipe per skill.
