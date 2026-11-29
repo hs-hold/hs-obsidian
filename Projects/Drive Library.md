@@ -4,16 +4,27 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-11-28
+updated: 2026-11-29
 tags: [project, drive]
 ---
 # Drive Library
 
 ## Goal
-ספריית Google Drive לכל תוצר חשוב של הבוטים. הבעלים פותח תיקייה נקייה לפי נושא; הבוטים שומרים גלם וגרסאות ישנות בארכיון, ומחפשים שם לפי בקשה. **כל הבוטים ניגשים רק לתיקיית השורש הזו — לא לשאר דרייב.**
+ספריית Google Drive משותפת לכל הסוכנים של H.S HOLDINGS, לכל תוצר חשוב. כל סוכן שומר רק בתיקייה שלו בתוך השורש; אם אין לו תיקייה — הוא פותח אחת בשמו. חומר קיים (כולל תיקיות הבעלים, הארכיון, והחומר הישן של Content Insights) נשאר במקומו ולא מועבר. הבעלים פותח תיקייה נקייה לפי נושא תחת `📂 למסמכים שלי`; גלם וגרסאות ישנות נשמרים בארכיון. **כל הבוטים ניגשים רק לתיקיית השורש הזו — לא לשאר דרייב.**
 
 ## Key facts (verified only — add source)
-- Root folder (created earlier by Content Insights, reused 2026-11-17): [Content Insights](https://drive.google.com/drive/folders/1LCduQCgprfikz1znRJBnyjY3mQuG6UYB) — id `1LCduQCgprfikz1znRJBnyjY3mQuG6UYB`
+- Root folder (id unchanged; renamed 2026-11-29 from Content Insights): [HS Holdings – סוכנים (משותף)](https://drive.google.com/drive/folders/1LCduQCgprfikz1znRJBnyjY3mQuG6UYB) — id `1LCduQCgprfikz1znRJBnyjY3mQuG6UYB`
+- Per-agent folders (created 2026-11-29 under the root; nothing existing was moved into them):
+  - [Grok Bot](https://drive.google.com/drive/folders/1aNK9GyGf4qSCV01OmBgunrbTvRHL9tbm) — id `1aNK9GyGf4qSCV01OmBgunrbTvRHL9tbm`
+  - [Eve Offer Replies](https://drive.google.com/drive/folders/1uEzqVs47OxBd_SLNDjGJQOWDePEHweb0) — id `1uEzqVs47OxBd_SLNDjGJQOWDePEHweb0`
+  - [Deal Analysis](https://drive.google.com/drive/folders/1I3QeslWb5sAyEkolGw6yMadczqdb6lLN) — id `1I3QeslWb5sAyEkolGw6yMadczqdb6lLN`
+  - [Atlanta Market Research](https://drive.google.com/drive/folders/1jnvpuHDCEJJvSG2mO4PAAhI1Po1k5Nnt) — id `1jnvpuHDCEJJvSG2mO4PAAhI1Po1k5Nnt`
+  - [Contract Desk](https://drive.google.com/drive/folders/1jyHIQ0QxsmQjjWD090i5RVfk-uDS4mRx) — id `1jyHIQ0QxsmQjjWD090i5RVfk-uDS4mRx`
+  - [Zip Intel](https://drive.google.com/drive/folders/1Uvls-AvGH3uWWvlsMamsMmkDOWtrzlwL) — id `1Uvls-AvGH3uWWvlsMamsMmkDOWtrzlwL`
+  - [מזכירה](https://drive.google.com/drive/folders/1RLM1SVpwpMX_GDLzKsstxwKi7qwOcEd8) — id `1RLM1SVpwpMX_GDLzKsstxwKi7qwOcEd8`
+  - [Content Insights](https://drive.google.com/drive/folders/1GqBot6arPX4PGXWE90kVwzEXDKR3Qw3u) — id `1GqBot6arPX4PGXWE90kVwzEXDKR3Qw3u` (new agent folder; older Content Insights material stays in its existing root subfolders and was not moved here)
+  - [Indianapolis Market Research](https://drive.google.com/drive/folders/1iujd4X2VcLBhKkcSBL-p8aAeG1apaA39) — id `1iujd4X2VcLBhKkcSBL-p8aAeG1apaA39`
+  - [Deal Inbox](https://drive.google.com/drive/folders/1k3dQyPUmK7bT-02O0nYdrBJSzRgYn8il) — id `1k3dQyPUmK7bT-02O0nYdrBJSzRgYn8il`
 - Owner folder: [📂 למסמכים שלי](https://drive.google.com/drive/folders/13wHRhbwc8lFbCefS7wTMcFcgtAKtdWFc) — id `13wHRhbwc8lFbCefS7wTMcFcgtAKtdWFc`
 - Archive: [_ארכיון (לבוט)](https://drive.google.com/drive/folders/1_-XnoF7Bd_E0cHpFdKtKzJhcBA5Z-hvp) — id `1_-XnoF7Bd_E0cHpFdKtKzJhcBA5Z-hvp`
 - Index: [אינדקס - מה יש איפה](https://docs.google.com/document/d/1j9oKh3ZwRDGckPfLzC4LLdlzLSqN9Nu3iEQm9hhgNyc/edit?usp=drivesdk)
@@ -43,13 +54,15 @@ Archive (`_ארכיון (לבוט)`):
 - 2026-11-17: Owner-facing folder holds only the latest human-readable version of each document (PDF / Excel / Google Doc / HTML for phone lists). Raw, older, JSON, CSV, and Markdown dumps go to the archive as zip files.
 - 2026-11-17: Secrets, tokens, passwords, `.env`, and anything under `/home/box/shared/secrets` are never uploaded. Pages are linked from the index, not copied.
 - 2026-11-17 (owner): Bots must stay strictly inside this library folder and not browse the rest of Drive. Folder IDs belong in shared memory so bots do not need to ask for permission each time.
+- 2026-11-29 (owner, t962u): The root was renamed to **HS Holdings – סוכנים (משותף)** and is shared by all agents. Each agent stores files in its own subfolder and creates that folder if it is missing. Existing folders and files were not deleted or moved.
 
 ## Rule for new outputs
-When a bot produces something the owner may want to open later:
-1. Put the latest clean file in the matching topic folder under `📂 למסמכים שלי`.
-2. If it replaces an older version, move the previous file into `_ארכיון (לבוט)` (do not delete it) or add it to that topic's archive zip.
-3. Update [[Drive Library]] and the Drive index doc with a one-line Hebrew description and the link.
-4. Raw working files (JSON, payloads, drafts) go only to the archive, or stay on the box if they are huge datasets — see the leftover-files note in מקורות-מחקר.
+When a bot produces something to store in Drive:
+1. Store it in that agent's own subfolder under [HS Holdings – סוכנים (משותף)](https://drive.google.com/drive/folders/1LCduQCgprfikz1znRJBnyjY3mQuG6UYB). If the subfolder does not exist, create it (named for the agent) and then store the file there. Do not put files in another agent's folder.
+2. If the owner should also have a clean, openable copy, put the latest human-readable version in the matching topic folder under `📂 למסמכים שלי` (same as before).
+3. If it replaces an older version in `📂 למסמכים שלי`, move the previous file into `_ארכיון (לבוט)` (do not delete it) or add it to that topic's archive zip. Do not move or delete existing folders or files that were already in the root.
+4. Update [[Drive Library]] and the Drive index doc with a one-line Hebrew description and the link.
+5. Raw working files (JSON, payloads, drafts) go only to the archive, or stay on the box if they are huge datasets — see the leftover-files note in מקורות-מחקר. Secrets, tokens, and passwords are never uploaded.
 
 ## Open tasks
 - [x] Drive step is part of the twice-daily brain sync routine (from 2026-11-17)
@@ -91,3 +104,4 @@ When a bot produces something the owner may want to open later:
 - 2026-11-28 13:30 sync: filed in עסקאות (Google Doc) [אינדי IWB — 4 נכסים (28.11.2026)](https://docs.google.com/document/d/1YSxzb5-sy2BxBg5uX00RosY9vDO1uE9A0IMN6YSV8T0/edit); archived `analyses-2026-11-28-raw.zip` (md/json/py + 2 handoffs; no images/HTML/large GIS files; file 1ASKchYytUjoN105DR4Dlu6Dm5SJpSvPo) in ניתוחי-עסקאות. Added 1 index line. Nothing replaced.
 - 2026-11-28 23:30 (brain sync): [ניתוח עסקה - 3144 Norwich Ln 46224 (28.11.2026)](https://docs.google.com/document/d/1w-0TawuqA10LTEuQKSVr7tIO0bpI25ZXVzNpe3JpfVQ/edit?usp=drivesdk) → עסקאות; index line added.
 - 2026-11-29 13:17 sync: filed [קבלני אינדי — גישה מהירה (29.11.2026)](https://docs.google.com/document/d/1FqBL6fCvBl2Hb_Pq8RA0-XSbkUK-maRxHYyZmSav5ps/edit) (Google Doc) in טיול אינדי (טל) and added an index line. Nothing archived.
+- 2026-11-29 21:20: Root renamed from Content Insights to [HS Holdings – סוכנים (משותף)](https://drive.google.com/drive/folders/1LCduQCgprfikz1znRJBnyjY3mQuG6UYB) (id unchanged). Created one empty subfolder per agent (Grok Bot, Eve Offer Replies, Deal Analysis, Atlanta Market Research, Contract Desk, Zip Intel, מזכירה, Content Insights, Indianapolis Market Research, Deal Inbox). No existing folders or files were moved or deleted. Uploaded to Grok Bot: [Indy outreach — brokers and contractors (29.11.2026)](https://docs.google.com/spreadsheets/d/1DTaxtt27OPATGLLk22DPYQzPhrNwhh_c1LXpRtPwSBQ/edit?usp=drivesdk) (20 brokers emailed; Jessica sent with old dates Nov 30–Dec 1; 13 contractors emailed; Basic Construction and Spivey Remodeling not contacted — contact form only).
