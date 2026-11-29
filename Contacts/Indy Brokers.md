@@ -138,3 +138,8 @@ Reserve (passed vetting, lower score): Amber Byrd, Ashley Wright, Sandy Ginn, De
 - 2026-11-25 16:28 Israel [verified sent]: Century 21 Scheetz staggered intro send continued — Brittany A. Faulkner (bfaulkner@c21scheetz.com, thread 1a2131ba9888d929) and Jenny Laughner (jenny@c21scheetz.com, thread 1a2131baea9ae608), subject "Coming to Indy, and we're buying". Tracked in broker-replies-log.md.
 - 2026-11-26 16:36 Israel [verified sent]: C21 Scheetz staggered intros continued — Patricia Moura (pmoura@c21scheetz.com, thread 1a2184988cf6d1b9) and Jennie Deckert (jdeckert@c21scheetz.com, thread 1a21849614a8d4d7).
 - 2026-11-26 19:25 Israel [verified sent]: Tal followed up Zac Canull asking for a quick call "ahead of our meeting on Tuesday" (msg 1a218e3f6bf51187). No reply yet.
+
+## 20 new recommended (2026-11-29), research only, nobody contacted
+File: `/home/box/shared/indy-trip/brokers-new-20-2026-11-29.md` (name, brokerage, phone, email, a source for each, vetting note).
+Order, investor fit first: Jessica Rogers (Indy at Home), Ryan Benroth, Kristina Guerrero Neace (Neace Property Services), Trent Wood (Nucleus/eXp), Jeff Sheets (Circle RE), Charles Lemons (Highgarden), Liz Ewbank (Highgarden), Frank Tinsley (Tinsley Realty/Highgarden), Kelly Burns (BHHS), Robbin Edwards (Encore Sotheby's), Heather Schaller (eXp), Deborah Argenta (KW), Mark Perrine (Green Pocket), Linda Tatum (Tucker), Tina Snodgrass (Homeward Bound), Zach Williams (eXp), Ann Williams Erickson (Compass), Angela Delise (KW), René Hauck (RE/MAX Advanced), Alicia McAvene (Highgarden).
+Dropped for negative reviews: Lora Reynolds, Fred Krawczyk, Mitch Rolsky, Reggie Jackson, Jeannie Grant, Harpreet Singh.
