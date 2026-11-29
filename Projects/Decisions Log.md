@@ -132,4 +132,5 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 - 2026-11-29 18:05 (voice, Eran): asked again for a token reminder. The existing reminder was moved to 18:35 Asia/Jerusalem. GitHub token: fully missing; Supabase token: missing, a separate open item. 8+ vault commits wait to be pushed. Reminder only; nothing changed.
 
+- 2026-11-29 18:09 (voice, Eran): broad Indy search in 4-5 top zips, results to DA, passes to site; cap about 10-15% weekly usage; no emails.
 - 2026-11-29 18:11 (voice, Eran): no site uploads until the Supabase token is back. Deals analyzed in the Nov 29 Indy search go to the persistent local queue /home/box/shared/deal-outcomes/site-upload-queue-2026-11-29.md and are uploaded only after the tokens arrive and with the owner's approval. Reminder at 18:26 to bring the Supabase and GitHub tokens (he thinks Supabase is sorted, but wants it done properly).
