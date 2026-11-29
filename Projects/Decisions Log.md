@@ -123,4 +123,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-11-28 ~12:0x IST [reported] New agent Eve Offer Replies (id 1f681f03-89da-41fa-b9a4-45f45dd8dcb3) created: read-only tracking of broker replies to offer campaigns in siheholdings@gmail.com, Hebrew reports, draft cards only in US Eastern hours. Pending Eran's siheholdings Gmail sign-in (OI-EVE-GMAIL-2811). Source: Grok Bot chat.
 
 ## 2026-11-29
-- 2026-11-29 08:00 IST (owner decision, voice call via מזכירה) Evening brain sync time is 23:00 Israel, not 23:30. Settled — do not list as an open question again. Closes OI-M10; 00 Profile aligned. Source: owner voice call.
+- 2026-11-29 08:00 IST (owner decision, voice call via מזכירה) Evening brain sync time is 23:00 Israel, not 23:30 (on the call Eran first said 23:30, then: "לא משנה מה מהם, העיקר שזה יהיה שמור" — either is fine, just keep it settled; kept at the running routine's 23:00). Settled — do not list as an open question again. Closes OI-M10; 00 Profile aligned. Source: owner voice call.

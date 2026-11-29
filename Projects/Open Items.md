@@ -328,7 +328,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Owner agent: Grok Bot
 - Status: closed
 - Updated: 2026-11-29 08:00
-- Resolution: [owner decision, voice call 29 Nov 08:00, via מזכירה] evening sync is **23:00** Israel, not 23:30. Settled; owner repeated this daily — never re-raise. Docs (00 Profile) aligned to 23:00.
+- Resolution: [owner decision, voice call 29 Nov 08:00, via מזכירה] evening sync is **23:00** Israel, not 23:30 (on the call Eran first said 23:30, then: "לא משנה מה מהם, העיקר שזה יהיה שמור" — either is fine, just keep it settled; kept at the running routine's 23:00). Settled; owner repeated this daily — never re-raise. Docs (00 Profile) aligned to 23:00.
 - Source: owner voice call 2026-11-29; [[Decisions Log]]
 
 ### OI-GOODPOT-2811 — Good-potential flags from 28 Nov IWB funnel: confirm Eran was told
