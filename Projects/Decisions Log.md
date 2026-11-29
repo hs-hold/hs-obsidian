@@ -129,3 +129,5 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-11-29 13:17 (brain sync) No owner decisions beyond the two already logged today (sync time 23:00; agent-team method). Teammate transcripts refused this run; Grok Bot chat read. Source: Grok Bot chat.
 
 - 2026-11-29 13:34 (voice, Eran): GITHUB_OBSIDIAN_TOKEN and SUPABASE_ACCESS_TOKEN are both missing from the box (verified), with a separate card for each. Eran found a Supabase token himself. 8 local commits wait to be pushed: the evening sync 28.11, the midday sync 29.11, the weekly metrics, the seller-question notes, the Indy contractors quick ref, the agent-method decision, and 2 secretary updates on the evening sync time. Nothing was changed or uploaded without approval. Reminder set for 18:30 Asia/Jerusalem.
+
+- 2026-11-29 18:05 (voice, Eran): asked again for a token reminder. The existing reminder was moved to 18:35 Asia/Jerusalem. GitHub token: fully missing; Supabase token: missing, a separate open item. 8+ vault commits wait to be pushed. Reminder only; nothing changed.
