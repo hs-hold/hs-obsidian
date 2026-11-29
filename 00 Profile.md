@@ -118,6 +118,8 @@ updated: 2026-11-17
 - [[Deal Inbox]]
 - [[Eve Offer Replies]] (offer-campaign broker replies, siheholdings@gmail.com, read only; created 2026-11-28)
 - [[מזכירה]] (secretary)
+- [[Skill Hunter]] (finds and builds skills for every agent; starts searching the moment a new agent is created; created 2026-11-29)
+- [[Accountant]] (bookkeeping, deal actuals and cost basis, US/Israel tax flags for the CPA; created 2026-11-29)
 
 ## Active projects
 - [[Indy Trip Nov 2026]]
