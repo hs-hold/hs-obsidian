@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Grok Bot"
 created: 2026-11-16
-updated: 2026-11-29
+updated: 2026-11-30
 tags: [agent]
 ---
 # Grok Bot — work log
@@ -124,3 +124,8 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - 09:22 ran the daily funnel by hand after the 08:00 routine was marked failed: 46234 clean, 46226 stalled at 2/7 so fallback was used, 46237 pull timed out. 2 sent to Deal Analysis.
 - 09:25–09:30 voice with Eran: contractor ranking clarified; ranks 16–30 outreach approved (draft cards, US business hours). Logged in Decisions Log.
 - PRs #401/#402 (Grok time filters) and #403 (Analyzed status) merged this morning.
+
+### 2026-11-30 evening (sync 23:20)
+- Site work merged (hs-hold/hsdeals-claude-code, site only): #404 one Grok Deals list with search/Today/rating sort (9d046005, 19:59), #407 labels Grok Deals vs legacy Hot Deals (f0f33ef7, 20:43), #406 Urgent Indy Deals page for owner-requested addresses (981ddeba, 20:53; #405 closed unmerged), #408 Urgent Indy call bottom line (d2a3b9bb, 21:09), #409 site recalculated verdict on edit (813eb3ef, 22:55).
+- Created site row for 402 E Southport Rd. 21:00 broker-reply watch logged batch-2 and Steele/Zac replies.
+- Rules added today: Urgent Indy Deals (20:11), keep both deal UIs (20:30), site recalculation on edit (21:54). See [[Decisions Log]].

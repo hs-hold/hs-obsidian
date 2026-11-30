@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Analysis"
 created: 2026-11-09
-updated: 2026-11-29
+updated: 2026-11-30
 tags: [agent]
 ---
 # Deal Analysis — work log
@@ -72,3 +72,7 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 ### 2026-11-30 (midday sync 13:25; from /home/box/shared/deal-outcomes)
 - Daily handoff 46226 (09:22): [[4452 N Campbell Ave]] and [[3642 Tiffany Dr]] both REJECTED, both with a weak goodPotential flag (OI-GOODPOT-3011). Verdict basis: old BRRRR method; the trial-extension status conflicts and is noted in OI-CRITERIA. Tiffany GLA corrected 1,776 → 888 sf from the PRC. Nothing posted (uploads paused). `analyses/2026-11-30/BATCH-SUMMARY.md`.
 - PR #403 (merged 09:39) adds deal status `analyzed`, which the bot writes on insert/update once its migration and function deploy are run (OI-PR403-3011).
+
+### 2026-11-30 evening (sync 23:20; from /home/box/shared/deal-outcomes)
+- Owner-requested Indy analyses, all uploaded to the site with owner approval (19:41 / 22:04) and shown on "Urgent Indy Deals": [[4726 Stratford Ave]] (update; FAIL at ask, trial PASS at 12.3% off, goodPotential), [[5694 N College Ave]] (FAIL, new site row), [[1536 N Chester Ave]] (FAIL; goodPotential on CF only, $75.7k left in), [[402 E Southport Rd]] (FAIL, single comp). Ingest validation lessons: rehabPackage must be paint_only|refresh_25|kitchen_30; outcome passed|rejected|incomplete; omit null fields (arvOverAsk.flag, sameSchools, superComp.address, monthsOfSupply). Queue: `site-upload-queue-2026-11-30.md`.
+- Trial-criteria status still unconfirmed in write-ups ("rules file says through Dec 8, Grok Bot says not extended") → OI-CRITERIA.

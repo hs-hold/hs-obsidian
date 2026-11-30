@@ -4,18 +4,19 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-11-30 13:21 Asia/Jerusalem from commit 0246163 2026-11-30 13:20 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-11-30 23:24 Asia/Jerusalem from commit 7a5f488 2026-11-30 13:21 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
-## Bots (13)
+## Bots (14)
 ### Grok Bot — [[Grok Bot]]
 - Role: main coordinator; coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rule: Content Insights studies content in depth and sends action plans to Grok Bot, which proposes to the owner; video study only with approval (owner, 2026-11-17).
 - Schedule: 21:27 (Grok Bot) [decision] All Skill Hunter recommendations approved, including deleting 4 superseded drafts; 21:29 rule: every new agent → Skill Hunter searches skills for it at once; 21:31 no …
-- Latest log (2026-11-30 (midday sync 13:25)): 09:22 ran the daily funnel by hand after the 08:00 routine was marked failed: 46234 clean, 46226 stalled at 2/7 so fallback was used, 46237 pull timed out. 2 sent to Deal Analysis. 09:25–09:30 voice with Eran: contractor ranking clarified; ranks 16–30 outreach approved (draft cards, US business …
+- Latest log (2026-11-30 evening (sync 23:20)): Site work merged (hs-hold/hsdeals-claude-code, site only): #404 one Grok Deals list with search/Today/rating sort (9d046005, 19:59), #407 labels Grok Deals vs legacy Hot Deals (f0f33ef7, 20:43), #406 Urgent Indy Deals page for owner-requested addresses (981ddeba, 20:53; #405 closed unmerged), #408 …
 - Open: Register the 5 grok-trestle skills with all bots
 - Open: Owner: connect Obsidian desktop/mobile via Obsidian Git (guide section 4)
 - Open: Get the owner's answer on the 7 skill proposals and the two Avon queue items.
+- Recent ([[2026-11-30]]): (Grok Bot, 21:00 watch) replies: [[Zac Canull]] meeting Wed 2 Dec 9:00 ET, Hubbard & Cravens, 4930 N Pennsylvania St; Gulliver Lache ([[Grace Renovations (Gulliver Lache)]]) call 4:30 PM ET agreed; Kelly Glogoza / Glenn …
 - Last activity seen in vault: 2026-11-30
 ### Deal Analysis — [[Deal Analysis]]
 - Role: Deal analysis bot.
@@ -24,7 +25,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rule: Tell the owner whenever Deal Analysis data is not fully certain or is hard to obtain, so he can compromise and still get the data (owner, 2026-11-13).
 - Rule: Deep micro-location check (owner, 2026-11-17): when a deal shows high potential, [[Deal Analysis]] investigates the micro-area in depth before the verdict: which side of the highway or creek it is on, comps from the …
 - Rule: Grok Deals shows only deals Deal Analysis has reviewed, at high quality: comps with notes, rehab breakdown, verdict, each comp's real time-to-sell, and whether it crosses a highway (owner, 2026-11-11).
-- Latest log (2026-11-30 (midday sync 13:25; from …): Daily handoff 46226 (09:22): [[4452 N Campbell Ave]] and [[3642 Tiffany Dr]] both REJECTED, both with a weak goodPotential flag (OI-GOODPOT-3011). Verdict basis: old BRRRR method; the trial-extension status conflicts and is noted in OI-CRITERIA. Tiffany GLA corrected 1,776 → 888 sf from the PRC. …
+- Latest log (2026-11-30 evening (sync 23:20; from …): Owner-requested Indy analyses, all uploaded to the site with owner approval (19:41 / 22:04) and shown on "Urgent Indy Deals": [[4726 Stratford Ave]] (update; FAIL at ask, trial PASS at 12.3% off, goodPotential), [[5694 N College Ave]] (FAIL, new site row), [[1536 N Chester Ave]] (FAIL …
 - Last activity seen in vault: 2026-11-30
 ### Atlanta Market Research — [[Atlanta Market Research]]
 - Role: Market research analyst.
@@ -38,6 +39,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rules/data: `/home/box/shared/indy-arv-adjustments.md`, `/home/box/shared/indy-trip/investor-agents.md`, `/home/box/shared/indy-trip/email-draft-tal-he.md`, `/home/box/shared/indy-trip/brokers-50.md`
 - Latest log (2026-11-30 ~09:54 — מעקב תשובות יומי (10:00 שעון ישראל)): אין הצעות פגישה חדשות מקבוצות א' ו-ב'. לא נשלחה ולא הוכנה טיוטת תשובה מכאן, ולא נשלחה הודעה נוספת בצ'אט הזה. שתי תשובות של Trent Kiester על 607 E 50th St (אתמול 20:10 ו-20:33 שעון ישראל) כבר היו ביומן המרכזי מדווחות לבעלים (Grok Bot ו-Deal Inbox). מייל שיווק מ-Invest With Ben על 5694 N College Ave …
 - Recent ([[2026-11-30]]): (Indianapolis Market Research) Researched emails for contractor ranks 16–30: 12/15 verified, and 3 have contact forms only (Blair Windows & Doors, Mr. Handyman of Avon/Brownsburg/Plainfield, Designer Remodeling and …
+- Recent ([[2026-11-30]]): (Indianapolis Market Research / deals@) contractor ranks 16–30 still not sent (no deals@ sent mail to those addresses; batch 2 excluded them as already-listed).
 - Last activity seen in vault: 2026-11-30
 ### Contract Desk — [[Contract Desk]]
 - Role: Contract review assistant.
@@ -60,12 +62,12 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Latest log (2026-11-29 evening (sync 23:17; from Grok Bot chat)): 13:21 delivered the first skill recommendations (`/home/box/shared/content-insights/skill-recommendations-2026-11-29.md`). 21:31 got the one-time skills message and confirmed it was saved (no skill assigned; Skill Hunter recommended none).
 - Last activity seen in vault: 2026-11-29
 ### Deal Inbox — [[Deal Inbox]]
-- Role: Email deal intake.
-- Job: Reads the Gmail inbox where wholesalers send off-market deals, extracts every deal, enters it on the DealFlow site as a Grok deal, hands it to the Deal Analysis bot, and prepares replies to wholesalers (answers, requests for missing info, counteroffers). It NEVER sends email itself: every reply is …
-- Rules/data: `/home/box/shared/agent-rules/deal-inbox.md`, `/home/box/shared/tools/insert_deal.py`, `/home/box/shared/zip-intel`, `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-11-24.md`
+- Role: coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
+- Rules/data: `/home/box/shared/agent-rules/deal-inbox.md`, `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-11-24.md`, `/home/box/shared/indy-trip/contacts-2026-11-30-batch2`
 - Rule: Deal Inbox does Stage 1 (buy box) only; Deal Analysis does ARV, rehab, max offer, and go/no-go.
-- Latest log (2026-11-29 (evening sync 23:17)): No skill assigned (rules file is its recipe). One-time skills message 21:31 confirmed.
-- Last activity seen in vault: 2026-11-29
+- Latest log (2026-11-30 evening (sync 23:20)): 18:25–19:45 built batch 2 contacts (100 agents, 50 contractors, 19 wholesalers; IREC-checked, deduped against all earlier lists and deals@ sent mail): `/home/box/shared/indy-trip/contacts-2026-11-30-batch2.{md,csv}`. 19:29 wording adjusted (templates v13 / contractor 2026-11-30-v2). 19:34 Eran …
+- Recent ([[2026-11-30]]): (Deal Inbox) batch 2: 169 intro emails sent 19:34–19:42 (100 agents / 50 contractors / 19 wholesalers), 14 hard bounces, 1 OOO. Contacts sheet in Drive.
+- Last activity seen in vault: 2026-11-30
 ### Eve Offer Replies — [[Eve Offer Replies]]
 - Role: offer-campaign broker replies, siheholdings@gmail.com, read only; created 2026-11-28; Offer-reply tracker.
 - Job: watch the siheholdings@gmail.com mailbox (connect it through your Gmail connector) for replies to those offer campaigns, from now on. First, sample a small set of recent campaign emails and replies to learn what they look like (subject patterns, sender name eve, typical broker responses: accepted …
@@ -92,6 +94,11 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Role: coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rules/data: `/home/box/shared/agent-rules`
 - Latest log (נקודות פתוחות (פרק 8 במסמך)): אחוז הרזרבות (12% בפועל לעומת 18% בקובץ), דמי ניהול, חלון הקומפס, חציון משוקלל או רגיל, הגדרה ל-Plans A/B/C, ו-deal-search.md שלא עודכן. ראה גם: [[Deal Analysis]]
+- Last activity seen in vault: unknown
+### Deal Inbox & Outreach — (no Agents/ note)
+- Role: Email deal intake and outreach.
+- Job: (1) Intake: reads the Gmail inbox where wholesalers send off-market deals, extracts every deal, enters it on the DealFlow site as a Grok deal, hands it to the Deal Analysis bot, and prepares replies to wholesalers (answers, requests for missing info, counteroffers). (2) Outreach (added by owner …
+- Rules/data: `/home/box/shared/agent-rules/deal-inbox.md`, `/home/box/shared/tools/insert_deal.py`, `/home/box/shared/zip-intel`
 - Last activity seen in vault: unknown
 
 ## Owner rules & active criteria (from [[00 Profile]] + project decisions)
@@ -181,6 +188,8 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - New: OI-CONTRACTORS-1630-3011, OI-GOODPOT-3011, OI-PR403-3011. Closed: OI-PR400-2911. Notes added to OI-DAILY-SEARCH-INTERRUPT, OI-OUTREACH-2911, OI-INDY-TUE-MEETINGS, OI-SCREEN-QUALITY-2511 … — [[2026-11-30]]
 - Today, Mon 30 Nov: Tal flies to Indy (lands 23:30 ET). Tue 1 Dec: Zac 9:00 / Steele 10:00 ET, still unconfirmed. — [[2026-11-30]]
 - Drive (13:3x sync): the 46226 deals doc and the contractor ranks 16–30 doc were added to the owner folder and the index. See [[Drive Library]]. — [[2026-11-30]]
+- Closed: OI-PR403-3011. New: OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011. Notes: OI-INDY-TUE-MEETINGS, OI-CONTRACTORS-1630-3011, OI-OUTREACH-2911, OI-IWB-2811, OI-SPANN-ETC-2911, OI-CRITERIA … — [[2026-11-30]]
+- Drive: [אינדי דחוף — 4 נכסים](https://docs.google.com/document/d/1T5k3gr0cq_jlj8FA_XZk3xFo_mqPBUDSWwcGxXLWc1I/edit) (עסקאות) and [אנשי קשר מנה … — [[2026-11-30]]
 - OI-TOKENS-2911 (new): GitHub vault token + Supabase token missing; vault push blocked. — [[2026-11-29]]
 - OI-SKILLS narrowed (4 of 7 installed); waiting on Content Insights' recommendations. — [[2026-11-29]]
 - New: OI-DRIVE-SIMPLIFY-2911, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-PR400-2911; OI-GOODPOT-2911 logged and closed (both flags reported in chat 19:36 / 21:52). — [[2026-11-29]]
@@ -251,15 +260,31 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ### [[2026-11-30]]
 - D: 09:25–09:27 (Grok Bot, Eran voice) [decision] The 15 contractors picked for GC outreach are the top ones. Corrected 09:30: ranks 16–50 passed the same negative-info check and just scored lower; the 5 …
 - D: 09:27 (Grok Bot, Eran voice) [decision] Send Sunday's contractor email to ranks 16–30 only, as draft cards during US Eastern business hours → OI-CONTRACTORS-1630-3011.
+- D: 19:11 (Grok Bot, Eran) Deal Inbox renamed "Deal Inbox & Outreach"; outreach from deals@ with skill indy-contact-outreach-emails; every email needs Eran's approval.
+- D: 19:29 / 19:34 (Deal Inbox, Eran) batch-2 wording adjusted, then approved "send to everyone, in sequence; don't mix categories".
+- D: 19:39 (Grok Bot, Eran) until Tal leaves Indy: only Indy contacts + 4 active deals — [[1536 N Chester Ave]], [[5694 N College Ave]], [[4726 Stratford Ave]], [[1606 Ringgold Ave]].
+- D: 19:41 / 22:04 (Eran) upload the urgent Indy deals to the site; 19:54 PR #404 approved on one-list condition.
+- D: 20:11 (Eran) owner-requested addresses → "Urgent Indy Deals" with full analysis incl. failing; auto-arrived deals never.
+- D: 20:30 (Eran) keep Grok Deals + Claude's Hot Deals, clearly labeled.
+- D: 21:54 (Eran) edited deals: site recalculated verdict next to unchanged Deal Analysis verdict.
 - Owner: 09:25 (Grok Bot, voice) Reply count for the 29 Nov outreach: contractors 1/13 (Jonathan Morgan, [[Morgan Remodel LLC]]), brokers 0/20. [[Trent Kiester]] on [[607 E 50th St]]: vacant, needs a new …
+- Owner: See decisions above (all from Eran's chat messages today).
 - C: 09:22 (Grok Bot, daily funnel handoff) [verified file] 46234: 86 listings, 0 screen passes, screen finished 11/11 batches cleanly → OI-PR400-2911 closed. 46226: 138 listings, official screen stalled …
 - C: ([[Deal Analysis]]) [verified files] [[4452 N Campbell Ave]] REJECTED (ask $124.9k; ARV $196.5k, 2 comps, low confidence; BRRRR MAO $92.1k). [[3642 Tiffany Dr]] REJECTED (ask $104.9k; real GLA 888 …
 - C: [verified GitHub] PRs merged this morning: #401 time filter for Grok Deals (3430bbb4, 08:30), #402 time filter for Grok analyses (0d41bde7, 09:38), #403 new deal status `analyzed` (7c09d373, 09:39). …
+- C: ([[Deal Analysis]]) all 4 urgent deals FAIL at ask: Stratford passes only at 12.3% off on trial criteria (goodPotential); College FAIL (walk away); Chester FAIL (CF $205 but $75.7k left in; offer …
+- C: [verified GitHub] merged: #404 9d046005, #407 f0f33ef7, #406 981ddeba, #408 d2a3b9bb, #409 813eb3ef (#405 closed unmerged). Site-only.
+- C: [verified file] PR #403 is live: rows posted 20:02/22:11 show status `analyzed` → OI-PR403-3011 closed.
 - A: 09:22 (Grok Bot) Ran the daily funnel handoff by hand after the 08:00 routine was marked failed (see Conclusions).
 - A: (Indianapolis Market Research) Researched emails for contractor ranks 16–30: 12/15 verified, and 3 have contact forms only (Blair Windows & Doors, Mr. Handyman of Avon/Brownsburg/Plainfield, Designer …
 - A: 09:54 (Indianapolis Market Research) Reply watch: no meeting offers. Logged the IWB blast for 5694 N College Ave (46220, ask $229.9k, outside the buy box; Deal Inbox had already reported it) in …
 - A: [verified email] 22:32 IST 29 Nov: Tal confirmed the Morgan Remodel call for 2:00 PM EST Mon 30 Nov (21:00 IST).
 - A: [verified email] 00:28/00:29 IST: Sydney (supastarhomes@gmail.com) sent the "Still buying? update your buy box" mass mail twice. Wholesaler list, so this belongs to [[Deal Inbox]]. No action taken …
+- A: (Deal Inbox) batch 2: 169 intro emails sent 19:34–19:42 (100 agents / 50 contractors / 19 wholesalers), 14 hard bounces, 1 OOO. Contacts sheet in Drive.
+- A: (Grok Bot, 21:00 watch) replies: [[Zac Canull]] meeting Wed 2 Dec 9:00 ET, Hubbard & Cravens, 4930 N Pennsylvania St; Gulliver Lache ([[Grace Renovations (Gulliver Lache)]]) call 4:30 PM ET agreed …
+- A: [verified email] replies after the 21:00 watch, not yet in broker-replies-log: Josh Martin (movingwithmartin@gmail.com, looped Jake Purichia, 21:20, msg 1a22de6cb8130d8e); DeVonte Harris (Harris …
+- A: [verified email] deals@ to Steele 22:40–22:58 (College questions, Chester take).
+- A: (Indianapolis Market Research / deals@) contractor ranks 16–30 still not sent (no deals@ sent mail to those addresses; batch 2 excluded them as already-listed).
 ### [[2026-11-29]]
 - D: ~13:12-13:13 (Grok Bot, voice) [decision] Eran approved the agent-team method: skill creation, automatic skill hunting (role given to [[Content Insights]]), one recurring task per skill, and the …
 - D: 08:00 (מזכירה, voice) [decision] Evening brain sync is 23:00 Israel; settled (closes OI-M10). Already in [[Decisions Log]].
@@ -433,4 +458,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 [[00 Profile]] rules/criteria · [[Open Items]] tracker · [[Canonical Sources]] · [[Decisions Log]] · [[conventions]] · Agents/ bot logs · Projects/ project notes (pipeline: [[Deal Pipeline - How It Works]], criteria differences: [[Criteria Map]]) · Notes/Daily/ daily notes · Deals/ one note per property · Markets/ Atlanta + Indianapolis zip notes · Contacts/ · Meetings/ · Learning/ course notes · 00 Inbox/ · _system/ tooling. Box-only rules: `/home/box/shared/agent-rules/`. Outreach replies: `/home/box/shared/indy-trip/broker-replies-log.md`.
 
 ## Gaps in sources
+- bot 'Deal Inbox' has no readable profile.json
 - bot 'Deal Analysis - שיטת ניתוח' has no readable profile.json
+- bot 'Deal Inbox & Outreach' has no Agents/ note

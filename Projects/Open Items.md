@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-11-30 23:20 Israel (evening brain sync; no transcript-reading tool exposed to this run, so Grok Bot and the 9 teammate transcripts were not searched; fallback vault (incl. Grok Bot's uncommitted Decisions Log 19:11/19:39/19:54) + /home/box/shared since 13:20 + deals@ Gmail / deals calendar / GitHub read only + owner decisions passed in by the parent): closed OI-PR403-3011 (rows posted 20:02/22:11 show status analyzed); staled none; new OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011; notes added to OI-INDY-TUE-MEETINGS (Zac → Wed 2 Dec 9:00 ET), OI-CONTRACTORS-1630-3011 (still unsent), OI-OUTREACH-2911, OI-IWB-2811, OI-SPANN-ETC-2911 (on hold per 19:39), OI-CRITERIA, OI-DEALINBOX-SITE-2811. Merged PRs since 13:25: #404 9d046005, #407 f0f33ef7, #406 981ddeba, #408 d2a3b9bb, #409 813eb3ef (#405 closed unmerged). Deals calendar 30 Nov–8 Dec: empty. Other open items: no new evidence. OI-BIGGERPOCKETS untouched.
+
 Verification 2026-11-30 13:25 Israel (midday brain sync; no transcript-reading tool (memory.readTranscript / searchTranscripts) is exposed to this sync run, so neither the Grok Bot main chat nor the 9 teammate transcripts could be searched; fallback vault commits since 29 Nov 23:27 + /home/box/shared + deals@ Gmail / deals calendar / GitHub read only): closed OI-PR400-2911 (30 Nov 08:00 run: 46234 finished 11/11 batches under the new timeout, handoff 09:22); staled none; new OI-CONTRACTORS-1630-3011, OI-GOODPOT-3011, OI-PR403-3011; notes added to OI-DAILY-SEARCH-INTERRUPT (46226 stalled at 2/7, 46237 pull timed out), OI-OUTREACH-2911, OI-INDY-TUE-MEETINGS, OI-SCREEN-QUALITY-2511 (PR #399 still open), OI-SPANN-ETC-2911, OI-CRITERIA (trial-extension conflict). Merged PRs since last sync: #401 3430bbb4, #402 0d41bde7, #403 7c09d373. deals@ since 23:27: only IWB blast (5694 N College), 2 Sydney/supastarhomes buy-box mass mails, promos. deals calendar 29 Nov–8 Dec: empty. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-11-29 23:25 Israel (evening brain sync; Grok Bot main chat since 13:17 read by the parent run; the 8 teammate transcripts refused again ("Only your own transcript is readable here"), fallback vault commits since 13:17 + /home/box/shared + deals@ Gmail / deals calendar / GitHub read only): closed OI-TOKENS-2911 (GitHub token 18:25 + pushes work; SUPABASE_ACCESS_TOKEN present, Supabase API HTTP 200) and OI-SKILLS (all Skill Hunter recs approved 21:27; 11 library skills); staled none; new OI-DRIVE-SIMPLIFY-2911, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-PR400-2911, plus OI-GOODPOT-2911 logged and closed (both flags reported 19:36 / 21:52); notes added to OI-C-WATCH, OI-INDY-TUE-MEETINGS (Tal in Indy Dec 1–2), OI-DAILY-SEARCH-INTERRUPT (PR #400 merged ebb39b92), OI-SCREEN-QUALITY-2511 (PR #399 still open), OI-DEALINBOX-SITE-2811, OI-DAILY-FUNNEL-ROUTINE, OI-PAUL-SCHERRER, OI-OFFERS, OI-GOODPOT-2711, OI-OFFMARKET. All other open items re-checked against Decisions Log, Eran Decisions by Topic, PRs (only #400 merged since #398), deals@ (since 29 Nov: Trent ×2, Morgan Remodel, One Up Investments lead, GitHub notices), deals calendar (empty 29 Nov–8 Dec): no change.
@@ -83,6 +85,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: [[00 Profile]] trial block 18–24 Nov; [[Criteria Map]]; [[Eran Decisions by Topic]]
 - Notes: raised in 25 Nov review; $250 / >$100 clarification logged, method choice (trial / old / combine) still pending.
 - 2026-11-30 13:25 sync: [reported file] Deal Analysis 30 Nov write-ups note a conflict: "Grok Bot says trial not extended, owner memory says extended to Dec 8"; verdicts used the old BRRRR method per the 09:22 handoff. Still waiting on Eran. Left open.
+- 2026-11-30 23:20 evening sync: [verified file] 30 Nov DA write-ups (Stratford, Chester, Southport) still say trial status unconfirmed (rules file: through Dec 8; Grok Bot: not extended). Still waiting on Eran.
 
 ### OI-OFFERS — Offers submitted this week
 - Owner agent: Grok Bot / מזכירה
@@ -146,6 +149,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-28 13:30 sync: no reply from Zac or Steele in deals@ since 26 Nov 19:25; deals calendar empty 27 Nov–8 Dec; trip starts Mon 30 Nov. Indy Market Research 09:52 watch: no meeting time/place offers. Left open.
 - 2026-11-29 23:17 evening sync: [decision 20:56] Tal is in Indy Dec 1–2 (fits Tue 1 Dec meetings; flight arrives Mon 30 Nov 23:30 ET). deals@ since 29 Nov: no reply from Zac or Steele; deals calendar empty 29 Nov–8 Dec. Left open (no confirmed time/place).
 - 2026-11-30 13:25 sync: no reply from Zac or Steele in deals@ since 29 Nov; deals calendar empty 29 Nov–8 Dec; Indy Research 09:54 watch: no meeting time/place offers. Left open.
+- 2026-11-30 23:20 evening sync: [verified email] Zac Canull, after a call with Tal, set **Wed 2 Dec 9:00 ET at Hubbard & Cravens, 4930 N Pennsylvania St** (msg 1a22d79c7f028e9d, 19:21 Israel) — replaces the Tue coffee. Steele: no Tue 10:00 confirmation; his 30 Nov mails are deal forwards. Frank Pyle (Nexa Lending) asks for a 10-min Zoom (msg 1a22e529a3b4b3c8, 23:18). Deals calendar still empty 30 Nov–8 Dec. Left open (Steele unconfirmed).
 
 ### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
 - Owner agent: Deal Analysis
@@ -311,6 +315,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: SUMMARY.md "Needs the parent / owner"; [[2026-11-28 Indy IWB weekly (4)]]
 - 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Deal Analysis called the Stratford 15%-off PASS uncertain (fails at 1,152 sqft; ARV >2× ask guard flagged; sqft sources 792 / 1,152 / 1,512). Stratford is on the site (created by Grok Bot ~10:24–10:29, analysis posted with caveats visible). A Deal Inbox draft email to IWB asking the true sqft of 4726 Stratford **awaits Eran's approval** (nothing sent). Left open.
 - 2026-11-28 23:30 sync: [verified email] deals@ (signed Eran) emailed IWB (sales@investwithben.com) 17:06 Israel asking the actual sqft of 4726 Stratford (792 / 1,152 / 1,512) and for photos, a floor plan or a rehab estimate. No reply yet. Other points (Hartman rent, Fleming, district 701) still open.
+- 2026-11-30 23:20 evening sync: [verified file] point (1) Stratford re-analyzed and site updated 19:45 (trial MAO $70.1k, kitchen_30 package, low confidence). Eran 19:39: only at a big discount, deadline passed. IWB sqft reply not seen in deals@. Points (2)–(4) unchanged. Left open.
 
 ### OI-RAPIDAPI-COUNT-2811 — RapidAPI counter (11) vs ~90 calls in 24h
 - Owner agent: Grok Bot
@@ -329,6 +334,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: Grok Bot chat 28 Nov 10:13–10:29; Deal Inbox inbox-scan 28 Nov
 - 2026-11-29 13:17 sync: [verified per chat 09:00] the Supabase token from 28 Nov is gone from the box; Grok Bot can no longer create deals either. New token card sent to Eran. See OI-TOKENS-2911.
 - 2026-11-29 23:17 evening sync: [verified] SUPABASE_ACCESS_TOKEN is back (env + backup, Supabase API HTTP 200 at 23:2x; DA uploads 22:01 HTTP 200). The open question (how Deal Inbox gets access) is unchanged. Left open.
+- 2026-11-30 23:20 evening sync: [verified file] 5694 N College Ave row was created 20:02 with insert_deal.py and 402 E Southport by Grok Bot; who ran insert_deal.py is not stated. Deal Inbox access question unchanged. Left open.
 
 ### OI-NORWICH-2811 — Campaign offer on 3144 Norwich Ln ($144.6k) vs Deal Analysis FAIL (flip MAO $86k)
 - Owner agent: Grok Bot / [[Eve Offer Replies]] (owner decides)
@@ -354,6 +360,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes for any reply
 - Source: `/home/box/shared/indy-trip/broker-replies-log.md`; [[Indy Brokers]]; [[Indy Contractors - Quick Ref]]
 - 2026-11-30 13:25 sync: [verified email] Tal (deals@, 22:32 IST 29 Nov, msg 1a229023cca7f65d) locked the [[Morgan Remodel LLC]] call for 2:00 PM EST Mon 30 Nov (21:00 IST). [decision 09:25–09:27 voice, Decisions Log] replies so far contractors 1/13, brokers 0/19–20; outreach widened to contractor ranks 16–30 → OI-CONTRACTORS-1630-3011. No new replies in deals@ through ~13:20 IST. Left open (watch runs until end of Dec 1).
+- 2026-11-30 23:20 evening sync: [verified log/email] Bob Williams (BGW) coffee in Dec, high-end design/build (16:19); Morgan call was set 21:00. Watch runs until end of Dec 1. Batch-2 replies tracked separately in OI-BATCH2-REPLIES-3011. Left open.
 
 ### OI-SPANN-ETC-2911 — Questions to the 4 owner-picked properties
 - Owner agent: Grok Bot / Tal (Eran decides what to ask)
@@ -363,6 +370,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes for replies
 - Source: Grok Bot chat 18:40–18:44; `/home/box/shared/indy-trip/listing-agents-4-deals-2026-11-29.md`; deals@ thread 1a228750b8755771
 - 2026-11-30 13:25 sync: [verified email] no reply from the Spann / Woodlawn / Gladstone agents in deals@; Trent (607 E 50th) logged in Decisions Log 09:25 (vacant, needs new sewer line, quote attached). Left open.
+- 2026-11-30 23:20 evening sync: [decision 19:39] Eran: focus only on Chester / College / Stratford / Ringgold until Tal leaves Indy; this item is on hold through the weekend (not stale). No new replies from the 3 agents.
 
 ### OI-CONTRACTORS-1630-3011 — Outreach to Indy contractors ranked 16–30
 - Owner agent: Grok Bot (research: [[Indianapolis Market Research]])
@@ -371,6 +379,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: [decision 09:27 voice] Eran approved sending Sunday's GC email (exact sent wording) to ranks 16–30 only, as draft cards during US Eastern business hours (from ~16:00 IST). Emails researched: 12 of 15 have verified public emails; Blair Windows & Doors, Mr. Handyman of Avon/Brownsburg/Plainfield, Designer Remodeling and Homes are form-only. No send seen in deals@ as of ~13:20 IST.
 - Needs owner approval: approved 09:27 (draft cards)
 - Source: `/home/box/shared/indy-trip/contractors-emails-2026-11-30-ranks16-30.md`; [[Decisions Log]] 2026-11-30; [[Indy Contractors - Quick Ref]]
+- 2026-11-30 23:20 evening sync: [verified email] no deals@ sent mail to the ranks 16–30 addresses (e.g. office@temcontracting.com, info@goallinpainting.com, tonya@dcrellc.com, office@huberconstructionllc.com); batch 2 (50 contractors) deliberately excluded them as already-listed. So the 09:27-approved send has not happened. Unclear whether Eran still wants it after the 19:39 focus decision. Left open.
 
 ### OI-GOODPOT-3011 — Good-potential flags from 30 Nov daily funnel (46226): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
@@ -380,15 +389,32 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-11-30/BATCH-SUMMARY.md`
 
+### OI-URGENT-INDY-3011 — 4 active Indy deals while Tal is in Indy
+- Owner agent: Grok Bot / Deal Analysis (Eran, Dvir and Tal decide)
+- Status: open
+- Updated: 2026-11-30 23:20
+- Next action: [decision 19:39] focus only on these through the weekend. [[1536 N Chester Ave]] FAIL (open $41.4k, walk $49.5k) — **offer deadline Tue 1 Dec 12:00 ET (19:00 Israel)**, Dvir to review. [[5694 N College Ave]] FAIL (walk away), Dvir analyzing. [[4726 Stratford Ave]] only at big discount (trial MAO $70.1k, open $52k). [[1606 Ringgold Ave]] Tal visits Wed 2 Dec. [[402 E Southport Rd]] (owner-requested) FAIL. All on "Urgent Indy Deals". Any offer/reply needs owner approval.
+- Needs owner approval: yes (offers)
+- Source: [[Decisions Log]] 2026-11-30 19:39; `/home/box/shared/deal-outcomes/site-upload-queue-2026-11-30.md`
+
+### OI-BATCH2-REPLIES-3011 — Replies to the 169 batch-2 outreach emails (30 Nov)
+- Owner agent: Deal Inbox & Outreach (log: Grok Bot reply watch)
+- Status: open
+- Updated: 2026-11-30 23:20
+- Next action: report replies to Eran; replies only with his approval. So far [verified email]: Gulliver Lache ([[Grace Renovations (Gulliver Lache)]]) call 4:30 PM ET agreed; Kelly Glogoza / Glenn Bill Group (6353 Monitor MLS link); Elia Santiago (cash buyers list + 716 Edgemont Ave); DeVonte Harris (VIP buyers list); Josh Martin + Jake Purichia (agents); **Brian Harbert opted out — do not contact**; DealMachine pitch (low value). Josh Martin, DeVonte Harris (and Frank Pyle on the old thread) arrived after the 21:00 watch and are not yet in broker-replies-log.md. 14 bounces: do not resend.
+- Needs owner approval: yes for any reply
+- Source: `/home/box/shared/indy-trip/outreach-2026-11-30-batch2-sendlog.md`; `broker-replies-log.md` 21:00 entry
+
+## History (closed, keep)
 ### OI-PR403-3011 — Post-merge steps for PR #403 (Analyzed status)
 - Owner agent: Grok Bot
-- Status: waiting-verification
-- Updated: 2026-11-30 13:25
+- Status: done
+- Updated: 2026-11-30 23:20
 - Next action: [verified GitHub] PRs #401 (Grok Deals time filter, 3430bbb4, 08:30 IST), #402 (Grok analyses time filter, 0d41bde7, 09:38) and #403 (deal status `analyzed`, 7c09d373, 09:39) merged 30 Nov. #403 body: merge deploys only the site; the migration (`npx supabase db push`) and the `deal-analysis-ingest` function deploy must be run separately. Verify whether they were run (not visible from files).
 - Needs owner approval: no for the check
 - Source: github.com/hs-hold/hsdeals-claude-code/pull/403
+- Closed 2026-11-30 23:20 sync — evidence: `/home/box/shared/deal-outcomes/site-upload-queue-2026-11-30.md`: ingest POSTs at 20:02 (College, Chester) and 22:11 (Southport) left the rows with `status analyzed` — the new status from the #403 migration/function is live.
 
-## History (closed, keep)
 ### OI-PR400-2911 — Watch tomorrow's 08:00 funnel run under the 180s abort
 - Owner agent: Grok Bot
 - Status: done

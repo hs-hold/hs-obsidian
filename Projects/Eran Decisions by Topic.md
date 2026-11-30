@@ -121,3 +121,12 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 ### Indy contractors (2026-11-30)
 - SETTLED (09:25–09:30 voice): the top 15 contractors stay as they are. Ranks 16–50 were clean, just lower-scoring. The 5 excluded companies had warning signs.
 - SETTLED (09:27 voice): send Sunday's GC email to ranks 16–30 only, as draft cards during US Eastern business hours.
+
+### Site, outreach and urgent deals (2026-11-30 evening)
+- 19:11 Deal Inbox renamed "Deal Inbox & Outreach"; prepares and sends outreach from deals@ with skill indy-contact-outreach-emails; every email needs Eran's explicit approval.
+- 19:34 batch 2 outreach (169) approved and sent; never mix agents / contractors / wholesalers.
+- 19:39 until Tal leaves Indy: only Indy contacts + the 4 active deals (1536 N Chester, 5694 N College, 4726 Stratford, 1606 Ringgold).
+- 19:54 PR #404 approved on condition of one Grok list (done, 9d046005).
+- 20:11 owner-requested addresses → "Urgent Indy Deals" page with full analysis, incl. failing; auto-arrived deals never.
+- 20:30 keep Grok Deals and Claude's older Hot Deals, clearly labeled.
+- 21:54 edited deals get a site-recalculated verdict next to the unchanged Deal Analysis verdict.

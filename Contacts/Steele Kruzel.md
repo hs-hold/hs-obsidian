@@ -33,3 +33,5 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 
 - 2026-11-24 14:09 Israel: forwarded an Invest With Ben wholesale deal, 303 N Franklin Rd (see [[303 N Franklin Rd]]). Suggested adding a bedroom to force equity. No new meeting time or place. Already reported to the owner by Grok Bot; this bot sent no reply.
 - 2026-11-26 17:09 Israel [verified email]: Tal followed up on [[303 N Franklin Rd]] with the ~$60k number (thread 1a20d75db63f2757).
+
+- 2026-11-30 [verified email]: forwarded 1536 N Chester Ave (Invest Below Market, possible BRRRR; msg 1a22c9ea59410d9b) and 5694 N College Ave (IWB; msg 1a22c9f845d1ca99), plus "ok, will watch" (1a22c91953984b06). deals@ replied 22:40–22:58 Israel with our Chester take and College questions. See [[1536 N Chester Ave]], [[5694 N College Ave]].

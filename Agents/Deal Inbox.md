@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Inbox"
 created: 2026-11-11
-updated: 2026-11-29
+updated: 2026-11-30
 tags: [agent]
 ---
 # Deal Inbox — work log
@@ -50,3 +50,8 @@ Gmail connected at deals@hs-hold.com. Stage 1 buy-box intake; hands buy-box deal
 ### 2026-11-29 (evening sync 23:17)
 - No skill assigned (rules file is its recipe). One-time skills message 21:31 confirmed.
 - [verified email] New non-trip lead in deals@ 22:54 IST: One Up Investments (Carlton), off-market 2626 Ashley Cir, Jonesboro GA 30236, $162,000, walkthrough Dec 2 (msg 1a22916d4af5fd25) — for the 08:00 scan.
+
+### 2026-11-30 evening (sync 23:20)
+- [decision 19:11] Renamed **"Deal Inbox & Outreach"**: besides buy-box intake, it now prepares and sends outreach emails from deals@ (user-Gmail connector, never siheholdings) to agents, contractors and wholesalers with skill `indy-contact-outreach-emails` (exact template, per-contact check, never mix categories). **Every email needs Eran's explicit approval first.**
+- 18:25–19:45 built batch 2 contacts (100 agents, 50 contractors, 19 wholesalers; IREC-checked, deduped against all earlier lists and deals@ sent mail): `/home/box/shared/indy-trip/contacts-2026-11-30-batch2.{md,csv}`. 19:29 wording adjusted (templates v13 / contractor 2026-11-30-v2). 19:34 Eran approved; sent 19:34–19:42 Israel (12:34–12:42 ET), 169/169 checks PASS, 14 hard bounces, 1 out-of-office (Noah Worley, Branch Electric, until Dec 10). Logs: `outreach-2026-11-30-batch2-sendlog.md`, `-manifest.md`.
+- Morning: handed 1536 N Chester Ave to Deal Analysis (owner-pasted address; `deal-analysis-handoff-2026-11-30.md`).
