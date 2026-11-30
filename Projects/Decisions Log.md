@@ -154,3 +154,8 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-11-29 ~21:35 (Eran, Grok Bot chat): zip research never opens new zips. Zip Intel works only on zips in the approved search list or a property's zip/comp area already in analysis; never proposes new target zips or changes the daily-search zips without approval. Skill updated, Zip Intel told.
 - 2026-11-29 21:53 (Eran, Grok Bot chat, "כן תעלה"): upload the 3 flip-only 46203 passes (1606 Ringgold, 1527 Lexington, 1412 Lawton) to the site — exception to the 18:11 upload pause. Uploaded 22:01 by Deal Analysis (HTTP 200).
 - 2026-11-29 23:17 (evening brain sync): decisions above harvested from the Grok Bot chat (extract); teammate transcripts refused this run.
+
+## 2026-11-30 — Indy contractors and outreach replies (Eran, voice ~09:25 Israel)
+- [decision] Eran: the 15 contractors selected for GC outreach are the top/best; contractors ranked after them showed warning signs. (Nov 29 send actually went to 13 of them.)
+- [verified] Replies as of 2026-11-30 09:25 Israel: contractors 1/13 (Jonathan Morgan, Morgan Remodel LLC — call offered Nov 30 2–5 PM Indy); brokers 0/20 on "Coming to Indy" (Nov 29).
+- [verified] Trent Kiester (Roots Realty, 317-650-6289) re 607 E 50th St: vacant, needs new sewer line, sewer quote attached.
