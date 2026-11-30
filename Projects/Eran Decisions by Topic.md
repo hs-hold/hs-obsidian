@@ -117,3 +117,7 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 - SETTLED (21:23 / 21:28): daily-run instructions updated; PR #400 (60s → 180s) merged and deployed.
 - SETTLED (21:16): broad 5-zip search stays separate from the daily 2-zip run.
 - SETTLED (21:53): upload the 3 flip-only 46203 passes (exception to the 18:11 upload pause).
+
+### Indy contractors (2026-11-30)
+- SETTLED (09:25–09:30 voice): the top 15 contractors stay as they are. Ranks 16–50 were clean, just lower-scoring. The 5 excluded companies had warning signs.
+- SETTLED (09:27 voice): send Sunday's GC email to ranks 16–30 only, as draft cards during US Eastern business hours.

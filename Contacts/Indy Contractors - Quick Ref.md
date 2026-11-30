@@ -80,3 +80,4 @@ Known gap: no GC with proven $150–300k suburban flip finishes and investor pri
 
 ## Outreach sent 2026-11-29 (owner-approved 21:02 IST)
 - 13 of the top 15 (verified emails found 20:52: `/home/box/shared/indy-trip/contractors-emails-2026-11-29.md`) emailed from deals@ ~14:02 ET, "Looking for a reliable GC in Indianapolis" (Tal's text: `/home/box/shared/indy-trip/contractor-email-template-tal-2026-11-29.md`). First reply: [[Morgan Remodel LLC]] 22:13 IST (call 2–5 pm Mon). Tracked in OI-OUTREACH-2911.
+- 2026-11-30: Eran approved outreach to ranks 16–30 (09:27). Indianapolis Market Research verified emails for 12 of 15 (3 have forms only): `/home/box/shared/indy-trip/contractors-emails-2026-11-30-ranks16-30.md`. Ranks 16–50 passed the negative-info check. The 5 excluded companies are Trusty Toolbox, BKG Properties, Off Leash Construction, Hoosier Custom Construction, Little Enterprises. Tracked in OI-CONTRACTORS-1630-3011.

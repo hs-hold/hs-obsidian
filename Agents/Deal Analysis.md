@@ -68,3 +68,7 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 ### 2026-11-29 evening (sync 23:17; from Grok Bot chat + /home/box/shared/deal-outcomes)
 - Skill: **offer-and-mao-calculation** (library, assigned by [[Skill Hunter]] recs approved 21:27); 21:31 one-time skills message confirmed.
 - Broad Indy search analyses: 46241 → [[2821 S Fleming St]] FAIL + goodPotential (19:36); 1035 Westbrook and 2947 S Taft dropped. 46219 → 7752 Wysong Dr, 1953 Bridgton Ct FAIL (21:04). 46203 → 8 FAIL; goodPotential [[1713 Nelson Ave]]; flip-only passes [[1606 Ringgold Ave]], [[1527 Lexington Ave]], [[1412 Lawton Ave]] uploaded 22:01 (HTTP 200, owner-approved 21:53). No ARV (0 comps): 1626 E Palmer, 1641 Iowa. Files: `/home/box/shared/deal-outcomes/analyses/2026-11-29/evening-*`.
+
+### 2026-11-30 (midday sync 13:25; from /home/box/shared/deal-outcomes)
+- Daily handoff 46226 (09:22): [[4452 N Campbell Ave]] and [[3642 Tiffany Dr]] both REJECTED, both with a weak goodPotential flag (OI-GOODPOT-3011). Verdict basis: old BRRRR method; the trial-extension status conflicts and is noted in OI-CRITERIA. Tiffany GLA corrected 1,776 → 888 sf from the PRC. Nothing posted (uploads paused). `analyses/2026-11-30/BATCH-SUMMARY.md`.
+- PR #403 (merged 09:39) adds deal status `analyzed`, which the bot writes on insert/update once its migration and function deploy are run (OI-PR403-3011).

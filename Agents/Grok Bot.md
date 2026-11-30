@@ -119,3 +119,8 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - 21:20–21:38 created/coordinated [[Skill Hunter]] and [[Accountant]]; rule: notify Skill Hunter whenever a new agent is created. Skill: weekly-offers-and-pipeline-metrics.
 - 21:17–21:23 Drive root shared for all agents with per-agent subfolders; Eran finds it complex → simpler layout proposal pending (OI-DRIVE-SIMPLIFY-2911).
 - 21:39 PR #400 deployed (funnel v12, 180s).
+
+### 2026-11-30 (midday sync 13:25)
+- 09:22 ran the daily funnel by hand after the 08:00 routine was marked failed: 46234 clean, 46226 stalled at 2/7 so fallback was used, 46237 pull timed out. 2 sent to Deal Analysis.
+- 09:25–09:30 voice with Eran: contractor ranking clarified; ranks 16–30 outreach approved (draft cards, US business hours). Logged in Decisions Log.
+- PRs #401/#402 (Grok time filters) and #403 (Analyzed status) merged this morning.
