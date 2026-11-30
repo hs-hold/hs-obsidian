@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-11-30 13:20 Asia/Jerusalem from commit c78ffb8 2026-11-30 09:56 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-11-30 13:21 Asia/Jerusalem from commit 0246163 2026-11-30 13:20 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (13)
@@ -180,6 +180,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ## Open decisions / items (last 7 days + projects; unchecked only)
 - New: OI-CONTRACTORS-1630-3011, OI-GOODPOT-3011, OI-PR403-3011. Closed: OI-PR400-2911. Notes added to OI-DAILY-SEARCH-INTERRUPT, OI-OUTREACH-2911, OI-INDY-TUE-MEETINGS, OI-SCREEN-QUALITY-2511 … — [[2026-11-30]]
 - Today, Mon 30 Nov: Tal flies to Indy (lands 23:30 ET). Tue 1 Dec: Zac 9:00 / Steele 10:00 ET, still unconfirmed. — [[2026-11-30]]
+- Drive (13:3x sync): the 46226 deals doc and the contractor ranks 16–30 doc were added to the owner folder and the index. See [[Drive Library]]. — [[2026-11-30]]
 - OI-TOKENS-2911 (new): GitHub vault token + Supabase token missing; vault push blocked. — [[2026-11-29]]
 - OI-SKILLS narrowed (4 of 7 installed); waiting on Content Insights' recommendations. — [[2026-11-29]]
 - New: OI-DRIVE-SIMPLIFY-2911, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-PR400-2911; OI-GOODPOT-2911 logged and closed (both flags reported in chat 19:36 / 21:52). — [[2026-11-29]]

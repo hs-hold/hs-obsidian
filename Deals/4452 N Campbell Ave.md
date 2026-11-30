@@ -20,3 +20,4 @@ Market: [[Indianapolis]] · Daily funnel 2026-11-30 (46226)
   - Not posted to the site and not queued for upload (uploads paused; and nothing passed). No one was contacted.
   - Full analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-30/4452-n-campbell-ave/` · run logs `/home/box/shared/deal-engine/reports/runs/2026-11-30/`
   - goodPotential delivery to Eran is tracked in OI-GOODPOT-3011 ([[Open Items]]).
+  - Drive: [אינדי 46226 — 2 נכסים (30.11)](https://docs.google.com/document/d/1X1GihhIqFXdiRD-7oFL6HjogHrr884M0wqKtVhtHi7k/edit)
