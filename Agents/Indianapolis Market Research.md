@@ -70,3 +70,8 @@ First metro ranking 2026-11-09. Territory research and `/home/box/shared/indy-ar
 ### 2026-11-29 (evening sync 23:17)
 - Skills installed ~21:31 (Skill Hunter recs approved 21:27): **market-zip-screening** and **local-rehab-cost-research**. One-time skills message 21:31.
 - 18:26 delivered 20 new brokers (`/home/box/shared/indy-trip/brokers-new-20-2026-11-29.md`; vault commits 2180d27/5fde216); 20:52 found 13 of 15 contractor emails. 19 + 13 were emailed by Grok Bot 21:02 (owner-approved).
+
+## 2026-11-30 ~09:54 — מעקב תשובות יומי (10:00 שעון ישראל)
+- אין הצעות פגישה חדשות מקבוצות א' ו-ב'. לא נשלחה ולא הוכנה טיוטת תשובה מכאן, ולא נשלחה הודעה נוספת בצ'אט הזה.
+- שתי תשובות של Trent Kiester על 607 E 50th St (אתמול 20:10 ו-20:33 שעון ישראל) כבר היו ביומן המרכזי מדווחות לבעלים (Grok Bot ו-Deal Inbox).
+- מייל שיווק מ-Invest With Ben על 5694 N College Ave (46220, 4/2, 1,535 רגל, מבוקש $229,900, ARV לפי הסיטונאי $425,000; 01:00 שעון ישראל, 30 בנוב׳, msg 1a22989d36bcde02). מחוץ ל-buy box (מיקוד 46220). Deal Inbox כבר דיווח לערן בסריקת הבוקר. נוסף ליומן המרכזי ול-[[Invest With Ben]].
