@@ -159,3 +159,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - [decision] Eran: the 15 contractors selected for GC outreach are the top/best; contractors ranked after them showed warning signs. (Nov 29 send actually went to 13 of them.)
 - [verified] Replies as of 2026-11-30 09:25 Israel: contractors 1/13 (Jonathan Morgan, Morgan Remodel LLC — call offered Nov 30 2–5 PM Indy); brokers 0/20 on "Coming to Indy" (Nov 29).
 - [verified] Trent Kiester (Roots Realty, 317-650-6289) re 607 E 50th St: vacant, needs new sewer line, sewer quote attached.
+- [verified] Correction, 2026-11-30 09:30: per indy-trip/contractors-quick-ref.md, ranks 16–50 passed the same negative-info check and simply scored lower. The warning-sign companies are 5 kept off the list: Trusty Toolbox, BKG Properties, Off Leash Construction, Hoosier Custom Construction, Little Enterprises. 13 of the top 15 had public emails; Basic Construction and Spivey had forms only.
