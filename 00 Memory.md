@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-01 23:20 Asia/Jerusalem from commit 0dc2a3d 2026-12-01 19:55 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-01 23:22 Asia/Jerusalem from commit 23f2456 2026-12-01 23:22 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
@@ -190,6 +190,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Drive: 2 owner-facing Google Docs in עסקאות + raw zip archived (see [[Drive Library]]). — [[2026-12-01]]
 - New: OI-URGENT-RULE-0112 and OI-NEWCONTACTS-0112. — [[2026-12-01]]
 - Notes added to OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-CONTRACTORS-1630-3011, OI-BOUNCE and OI-OUTREACH-2911. See [[Open Items]]. — [[2026-12-01]]
+- Sync note (23:30, Grok Bot): coordinator transcript readable and cross-checked (1618 Iowa ADU 21:36 and scenario-A scope 21:44 reports, outreach approvals 17:56); teammate transcript search failed … — [[2026-12-01]]
 - New: OI-CONTRACTORS-1630-3011, OI-GOODPOT-3011, OI-PR403-3011. Closed: OI-PR400-2911. Notes added to OI-DAILY-SEARCH-INTERRUPT, OI-OUTREACH-2911, OI-INDY-TUE-MEETINGS, OI-SCREEN-QUALITY-2511 … — [[2026-11-30]]
 - Today, Mon 30 Nov: Tal flies to Indy (lands 23:30 ET). Tue 1 Dec: Zac 9:00 / Steele 10:00 ET, still unconfirmed. — [[2026-11-30]]
 - Drive (13:3x sync): the 46226 deals doc and the contractor ranks 16–30 doc were added to the owner folder and the index. See [[Drive Library]]. — [[2026-11-30]]
