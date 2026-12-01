@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-01 13:40 Israel (midday sync follow-up; correction to the 13:15 line: the routine runner read Grok Bot's own transcript; teammate transcripts were not readable — searchTranscripts returned "Only your own transcript is readable here" for all 9 teammate ids): new OI-CONTRADICTIONS-0112; note added to OI-INDY-TUE-MEETINGS (Steele per owner Wed 2 Dec). Closed none.
+
 Verification 2026-12-01 13:15 Israel (midday brain sync; no transcript-reading tool (memory.readTranscript / searchTranscripts) exposed to this run, so the Grok Bot chat and the 9 teammate transcripts were not searched; fallback vault commits since 30 Nov 23:24 + /home/box/shared + /workspace/offer-replies + deals@ Gmail / deals calendar / GitHub read only): closed none; staled none; new OI-GOODPOT-0112, OI-EVE-SCREEN-0112, OI-MITTHOEFER-0112; notes added to OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER (meeting set 12:30 ET today), OI-BATCH2-REPLIES-3011, OI-IWB-2811, OI-DAILY-SEARCH-INTERRUPT, OI-NORWICH-2811, OI-ATL-COUNTERS-2611, OI-GOODPOT-3011. PRs: none merged/updated since #409. Deals calendar 30 Nov–8 Dec: empty. Other open items re-checked against Decisions Log and Eran Decisions by Topic: no new evidence. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-11-30 23:20 Israel (evening brain sync; no transcript-reading tool exposed to this run, so Grok Bot and the 9 teammate transcripts were not searched; fallback vault (incl. Grok Bot's uncommitted Decisions Log 19:11/19:39/19:54) + /home/box/shared since 13:20 + deals@ Gmail / deals calendar / GitHub read only + owner decisions passed in by the parent): closed OI-PR403-3011 (rows posted 20:02/22:11 show status analyzed); staled none; new OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011; notes added to OI-INDY-TUE-MEETINGS (Zac → Wed 2 Dec 9:00 ET), OI-CONTRACTORS-1630-3011 (still unsent), OI-OUTREACH-2911, OI-IWB-2811, OI-SPANN-ETC-2911 (on hold per 19:39), OI-CRITERIA, OI-DEALINBOX-SITE-2811. Merged PRs since 13:25: #404 9d046005, #407 f0f33ef7, #406 981ddeba, #408 d2a3b9bb, #409 813eb3ef (#405 closed unmerged). Deals calendar 30 Nov–8 Dec: empty. Other open items: no new evidence. OI-BIGGERPOCKETS untouched.
@@ -153,6 +155,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-30 13:25 sync: no reply from Zac or Steele in deals@ since 29 Nov; deals calendar empty 29 Nov–8 Dec; Indy Research 09:54 watch: no meeting time/place offers. Left open.
 - 2026-11-30 23:20 evening sync: [verified email] Zac Canull, after a call with Tal, set **Wed 2 Dec 9:00 ET at Hubbard & Cravens, 4930 N Pennsylvania St** (msg 1a22d79c7f028e9d, 19:21 Israel) — replaces the Tue coffee. Steele: no Tue 10:00 confirmation; his 30 Nov mails are deal forwards. Frank Pyle (Nexa Lending) asks for a 10-min Zoom (msg 1a22e529a3b4b3c8, 23:18). Deals calendar still empty 30 Nov–8 Dec. Left open (Steele unconfirmed).
 - 2026-12-01 13:15 midday sync: [verified email] Tue 1 Dec ET schedule now: [[Paul Scherrer]] 12:30 PM at 1425 E 86th St (19:30 Israel); [[Jessica Bischoff]] showing [[1618 Iowa St]] 1–2 PM (20:00–21:00 Israel). Zac moved to Wed 2 Dec 9:00 ET. Steele Tue 10:00 still unconfirmed. Josh Martin and Frank Pyle asked for times (no reply seen). Deals calendar empty. Left open until meetings happen.
+- 2026-12-01 13:40 follow-up: [reported, owner voice 09:20–09:22] Tal meets [[Steele Kruzel]] in person **Wed 2 Dec 2026** ("tomorrow"; no time given). Conflicts with the mail-based Tue 1 Dec 10:00 ET proposal, which was never confirmed — treat the owner's date as current; time unknown, do not guess. The rest of that call is void per the owner ("delete this call").
 
 ### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
 - Owner agent: Deal Analysis
@@ -438,6 +441,14 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: [[2430 N Mitthoefer Rd]] (46229, ask $129,900, claimed ARV $200k, rent $1,400) was reported to Eran 09:05 but is not in the 1 Dec Deal Inbox handoff and has no DA file. Ask Eran whether to analyze (Indy, in focus period).
 - Needs owner approval: yes (whether to analyze)
 - Source: `/home/box/shared/indy-trip/broker-replies-log.md` 09:05 entry; Gmail 1a22e65bb998474f
+
+### OI-CONTRADICTIONS-0112 — Expense % and full-bath adjustment contradictions
+- Owner agent: Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-01 13:40
+- Next action: Eran to say which value is right: (a) expenses — Deal Analysis rules file (`agent-rules/deal-analysis.md`) uses 8/5/5% with no management vs [[00 Profile]] 12% reserves + $150/mo management; (b) full-bath adjustment $20k (Eran's 24 Nov decision) vs different tables in `comp-adjustments.md`. Grok Bot asked at 12:39 Israel; awaiting answer. After the answer: record in [[Eran Decisions by Topic]] and fix the losing source.
+- Needs owner approval: yes (answer)
+- Source: Grok Bot chat 12:39; `/workspace/agent-system-docs/hs-agent-system-knowledge.md`; [[Conductor Agent System Plan]]
 
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).

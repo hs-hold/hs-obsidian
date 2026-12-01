@@ -180,3 +180,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 ## 2026-12-01
 - 2026-12-01 (Eran, relayed by Eve Offer Replies handoff, "Requested by: Eran") [reported decision]: hand all 19 send-offers campaign properties with a substantive broker reply to Deal Analysis for a screen. Done by DA (research only, nothing sent/posted): `/home/box/shared/deal-outcomes/analyses/2026-12-01/eve-broker-replies-summary.md`.
 - 2026-12-01 13:15 (midday brain sync): no other owner decisions found in vault commits, /home/box/shared, deals@ mail or GitHub since 30 Nov 23:20; transcript tools not exposed to this run.
+- 2026-12-01 13:40 (sync follow-up, Grok Bot transcript): correction to the 13:15 line — the routine runner read Grok Bot's own transcript; only the 9 teammate transcripts were unreadable ("Only your own transcript is readable here").
+- 2026-12-01 09:20–09:22 (Eran, voice) [reported]: Tal meets Steele Kruzel in person Wed 2 Dec 2026 (no time). Eran then said to stop and "delete this call"; the rest of that call is treated as void.
+- 2026-12-01 12:27 (Eran) [decision]: document all agents, skills, sources, prompts/logic and weak points in Hebrew, to merge into a new plan for a local "conductor" (super-agent) + specialist agents system. Delivered 12:39 → [[Conductor Agent System Plan]].

@@ -36,3 +36,4 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 
 - 2026-11-30 [verified email]: forwarded 1536 N Chester Ave (Invest Below Market, possible BRRRR; msg 1a22c9ea59410d9b) and 5694 N College Ave (IWB; msg 1a22c9f845d1ca99), plus "ok, will watch" (1a22c91953984b06). deals@ replied 22:40–22:58 Israel with our Chester take and College questions. See [[1536 N Chester Ave]], [[5694 N College Ave]].
 - 2026-12-01 01:31 Israel [verified email] answered our 5694 N College questions (county 1,535 sf incl. ~400 finished attic; ARV $400k view; College frontage 5–10% discount). Tue 10:00 meeting still unconfirmed. See [[5694 N College Ave]].
+- 2026-12-01 09:20 Israel [reported, owner voice]: Tal meets Steele in person **Wed 2 Dec 2026** (owner: "tomorrow"; no time given). Conflicts with the unconfirmed Tue 1 Dec 10:00 ET mail proposal; time not known. Steele also says [[5694 N College Ave]] is 3bd/1ba.
