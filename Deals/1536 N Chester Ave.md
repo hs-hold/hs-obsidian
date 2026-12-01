@@ -22,3 +22,7 @@ tags: [deal, urgent-indy]
 - Eran 19:39: one of the 4 active deals; Dvir to review; showing today/maybe tomorrow.
 - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-30/1536-n-chester-ave/`
 Market: [[Indianapolis]] · Zip: [[46201]] · Daily note: [[2026-11-30]]
+
+- 2026-12-01 16:05 [verified file] [[Deal Analysis]] comps refresh: ARV $156,600, unchanged (2 comps, low confidence).
+  - The offer deadline was 1 Dec 12:00 ET (19:00 Israel). No offer email from deals@ was found (sent search 23:20).
+  - File: `/home/box/shared/deal-outcomes/analyses/2026-12-01/1536-n-chester-ave/1536-n-chester-ave-comps.md`.

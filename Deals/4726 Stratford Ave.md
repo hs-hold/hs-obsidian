@@ -30,3 +30,7 @@ Market: [[Indianapolis]] · Zip: [[46201]] · Batch: [[2026-11-28 Indy IWB weekl
 
 - [verified file] 2026-11-30 19:45 ([[Deal Analysis]] re-analysis, owner-requested): FAIL at ask $79,900; PASS at ≤15% off on the trial criteria only (trial MAO $70,100 = 12.3% off; at $67,900 CF $355/mo, $60k in, flip profit $22.4k). Old BRRRR MAO $60,500 (24.3% off), flip $52,200. LOW confidence (2 comps; twin comp 4730 Stratford carries ARV). 1,512 sf scenario: no valid comp. goodPotential TRUE. Open $52k, target ≤ $60.5k, ceiling $70.1k only if trial confirmed. Site deal `7e323777-…` updated 19:45 (rehab package kitchen_30, rehab MID $50,600). Eran 19:39: only at a big discount; offer deadline passed ~5 days ago. On "Urgent Indy Deals". Analysis `/home/box/shared/deal-outcomes/analyses/2026-11-30/4726-stratford-ave/`.
 - 2026-12-01 [reported, Deal Inbox handoff 08:00] IWB (Briana Lomax, Gmail 1a22cefa1321401f) answered the sqft question: main floor 792, finished attic 720, unfinished basement 720. Interior photos mailchi.mp/investwithben/4726stratfordavereduced. DA asked to re-check if the analysis used another sqft. Daily note [[2026-12-01]].
+
+- 2026-12-01 16:06 [verified file] [[Deal Analysis]] comps refresh: ARV $161,000 (conservative $151,400), unchanged, on the ranch 792 sf basis.
+  - IWB still lists it as available at $79,900. The sqft answer from IWB (792 + 720 attic + 720 basement) matches the PRC.
+  - The owner wrote "4276 Stratford", but no such deal exists (404). The file sits in the `4276-stratford/` folder.

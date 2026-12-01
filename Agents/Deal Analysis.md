@@ -81,3 +81,9 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - Deal Inbox handoff: [[1618 Iowa St]] לא עוברת (flip MAO $47.8k vs ask $90k); [[716 Edgemont Ave]] לא עוברת (flip MAO $25.2k vs $125k). Not posted.
 - Daily funnel: [[2026-12-01 Indy funnel 46113 (5)]] — all 5 לא עוברים; 4 goodPotential flags (Ayrshire firm, 3 conditional) → OI-GOODPOT-0112. No upload queue (nothing qualifies; funnel uploads still need owner OK).
 - Eve campaign screen (19): [[2026-12-01 Eve campaign broker replies screen (19)]] — none passes; Burton needs a full analysis.
+
+
+### 2026-12-01 evening (sync 23:25; from /home/box/shared and agent-rules git)
+- Rules file: 42e6531 (18:53) adds the scenario rule and the full-analysis-for-site rule (with the 18:52 ask-first correction). c285f20 (19:56) adds the comp ranking (recency, then similarity, distance as tiebreaker).
+- [[1618 Iowa St]]: 6 more passes, 19:00–22:05 (scenarios, basement, $15k MAO, top-5 comps, ADU, scenario-A scope). All לא עוברת. Site updated 19:01 with the full second pass.
+- Comps refreshes 16:04–16:08 for [[5694 N College Ave]], [[1536 N Chester Ave]] and [[4726 Stratford Ave]]. No verdict changed.

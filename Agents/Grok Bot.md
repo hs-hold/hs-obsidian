@@ -129,3 +129,8 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - Site work merged (hs-hold/hsdeals-claude-code, site only): #404 one Grok Deals list with search/Today/rating sort (9d046005, 19:59), #407 labels Grok Deals vs legacy Hot Deals (f0f33ef7, 20:43), #406 Urgent Indy Deals page for owner-requested addresses (981ddeba, 20:53; #405 closed unmerged), #408 Urgent Indy call bottom line (d2a3b9bb, 21:09), #409 site recalculated verdict on edit (813eb3ef, 22:55).
 - Created site row for 402 E Southport Rd. 21:00 broker-reply watch logged batch-2 and Steele/Zac replies.
 - Rules added today: Urgent Indy Deals (20:11), keep both deal UIs (20:30), site recalculation on edit (21:54). See [[Decisions Log]].
+
+
+### 2026-12-01 evening (sync 23:25)
+- Indy new-contacts outreach: 59 emails in two rounds (16:13 and 17:58), both owner-approved. The 21:10 reply watch logged Jessica, Jake, Frank, Keon and Tal's forward. The files don't say which agent researched and sent the batch (work dirs `/workspace/indy-new-contacts`, `/workspace/indy-round2`).
+- Note: no transcript-reading tool was exposed to the 23:25 sync run.

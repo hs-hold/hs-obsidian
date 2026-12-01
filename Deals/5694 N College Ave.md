@@ -22,3 +22,8 @@ tags: [deal, urgent-indy]
 - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-30/5694-n-college-ave/`
 Market: [[Indianapolis]] · Daily note: [[2026-11-30]]
 - 2026-12-01 [verified email] [[Steele Kruzel]] 01:31 Israel (msg 1a22ecce5eecec2b): county record 3bd/1ba, 1,535 sf = 1,138 main + ~400 finished attic (Cape Cod); College frontage discount ~5–10%; he'd underwrite ARV $400k (best comp 5360 Guilford, sold 14 Oct $399,900); says flip works at $229,900 [reported]. Our DA verdict unchanged (ARV $295.1k, לא עוברת). Daily note [[2026-12-01]].
+
+- 2026-12-01 16:08 [verified file] [[Deal Analysis]] comps refresh: ARV stays $295,100, verdict unchanged.
+  - The live comp_pull returned 173 candidates. New sale: 5548 Broadway, $440k on 24 Nov, 0.24 mi, given weight 1. At weight 2 the median would be about $384.7k.
+  - Site deal ad12c7e1 now resolves. Wholesale ask is still $229,900.
+  - File: `/home/box/shared/deal-outcomes/analyses/2026-12-01/5694-n-college-ave/5694-n-college-ave-comps.md`.

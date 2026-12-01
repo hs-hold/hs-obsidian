@@ -193,3 +193,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 - 2026-12-01 19:53 — Comps (1618 Iowa): relevance = similarity to subject, proximity is not the main factor.
 - 2026-12-01 19:55 — Comps: most relevant = most recent sales, prefer ≤3 months, then ≤6 months; recency first, then similarity, distance tiebreaker.
+
+- 2026-12-01 16:12 (Eran) [decision, verified log]: approved 31 new-contact intro emails from deals@ (21 agents, 10 contractors) with Tal's Tue/Wed availability; sent 16:13–16:17. ~17:58 (card t1069s4517): approved round 2, 28 emails (19 agents, 9 contractors), sent 17:58–17:59. Source: `/home/box/shared/indy-trip/broker-replies-log.md`.
+- 2026-12-01 23:25 (evening brain sync): the six owner decisions from 18:32 to 19:55 above were confirmed as logged. They are also in [[Eran Decisions by Topic]] (SETTLED) and in `agent-rules` 42e6531 and c285f20.

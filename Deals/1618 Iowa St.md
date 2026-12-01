@@ -20,3 +20,14 @@ tags: [deal]
 - Not owner-requested by address → not an "Urgent Indy Deals" item under the 30 Nov 20:11 rule unless Eran asks.
 - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-12-01/1618-iowa-st/`
 Market: [[46203]] · Daily note: [[2026-12-01]]
+
+- 2026-12-01 evening (23:25 sync) [verified file]:
+  - Correction to the line above: Eran asked about this deal and approved posting it to Urgent Indy Deals at 18:32 as a one-time exception. Posted 18:37, then updated at 19:01 with the full second pass (deal 5c2e06f6, outcome rejected).
+  - Second pass: as-is 2/1 has ARV $154,000, rehab $49,200, verified rent $1,098, flip MAO $47,800, trial MAO $49,400, BRRRR MAO $49,300.
+  - Owner direction [reported in file, t223u]: a 3rd bedroom fits only in the 720 sf basement; the above-grade carve is dropped.
+  - Basement-only, rule ARV $218,167, $15k-profit MAO: 3/1 $76,200, 3/2 $63,300, 4/2 $57,500 (as-is $61,100). Unpriced risks: ceiling height or underpinning (about $15k, which lowers the MAO by about $14.4k), Michigan-wall egress, galvanized supply.
+  - ADU in the garage, mid $198,917: flip MAO $31,400. It hurts unless the ADU costs no more than about $78k.
+  - Eran's scenario-A scope, mid case: rehab $141,356 over 8 months, flip MAO $7,500, $15k price $20,500.
+  - Verdict: **לא עוברת** at $90k in every scenario.
+  - Showing: Tal, about 1:30 PM ET Tue 1 Dec with [[Jessica Bischoff]]. Outcome not reported.
+  - Files: `1618-iowa-st-scenarios.md`, `-basement-scenarios.md`, `-15k-profit-mao.md`, `-top5-comps.md`, `-adu-scenario.md`, `-scenarioA-scope.md`.

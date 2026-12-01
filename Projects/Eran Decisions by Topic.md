@@ -130,3 +130,15 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 - 20:11 owner-requested addresses → "Urgent Indy Deals" page with full analysis, incl. failing; auto-arrived deals never.
 - 20:30 keep Grok Deals and Claude's older Hot Deals, clearly labeled.
 - 21:54 edited deals get a site-recalculated verdict next to the unchanged Deal Analysis verdict.
+
+
+### Deal analysis and site (2026-12-01, Grok Bot chat; added by the 23:25 brain sync)
+- SETTLED (18:32): [[1618 Iowa St]] went to Urgent Indy Deals as a one-time exception ("רק הפעם, לא כלל קבוע"). OPEN: does the 30 Nov 20:11 Urgent Indy rule still apply? Ask Eran before posting the next deal there (OI-URGENT-RULE-0112).
+- SETTLED (18:45): the deal analyzer must be very precise, with exact numbers for every scenario and no estimates.
+- SETTLED (18:47): for every deal, Deal Analysis checks what is and isn't possible (adding a bed or bath, layout) and whether it pays off (ARV gain vs added rehab cost), with exact numbers per scenario.
+- SETTLED (18:48, refined 18:52): any deal on the site has a full analysis (verified rent, flip/trial/BRRRR MAOs, feasibility scenarios). This does **not** auto-apply to a deal Eran only asked about: if it hasn't had a thorough first analysis, Deal Analysis asks him first. Scenario rule wording approved. In the rules file as `agent-rules` 42e6531.
+- SETTLED (19:53, refined 19:55): comps are ranked by recency first (sold within 3 months, then within 6 months), then similarity (size, bed/bath, renovation condition, same side of barriers); proximity is only a tiebreaker. In the rules file as `agent-rules` c285f20.
+
+### Indy trip outreach (2026-12-01)
+- SETTLED (16:12): approved 31 new-contact intro emails (21 agents, 10 contractors). Sent 16:13–16:17.
+- SETTLED (~17:58, card t1069s4517): approved round 2, 28 emails (19 agents, 9 contractors). Sent 17:58–17:59.

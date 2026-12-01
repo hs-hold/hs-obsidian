@@ -66,3 +66,10 @@ Canonical live list: [[Open Items]]. Items below are kept as history.
 - 2026-11-21 20:50: first reply — [[Nolan Lamkin]] (Century 21 Scheetz); Tal replied 21:42 offering Sun ~11 am or Monday.
 - 2026-11-22: Nolan proposed Mon 11:00 ET; confirmed 19:29 with email + calendar invite from deals@hs-hold.com.
 - 2026-11-23: [[Steele Kruzel]] replied (01:36 Israel) offering Tue Dec 1 10–12; short call-request email scheduled 09:00 Indy. Nolan call today 18:00 Israel.
+
+
+## 2026-12-01 new-contacts outreach (23:25 sync)
+- Round 1: 31 emails (21 agents, 10 contractors), sent 16:13–16:17 Israel. Round 2: 28 emails (19 agents, 9 contractors), sent 17:58–17:59. Both owner-approved and sent from deals@.
+- Lists: `/home/box/shared/indy-trip/new-contacts-2026-12-01.md` (send log for both rounds), `.csv`, `-round2.csv`.
+- 6 hard bounces were added to `do-not-contact.md`.
+- Replies so far: [[Keon Biven]] (met 2:30 ET), Jake Purichia ([[Josh Martin]]), [[Frank Pyle]] (old thread), [[Jessica Bischoff]] (1618 Iowa showing). Tracked in OI-NEWCONTACTS-0112.
