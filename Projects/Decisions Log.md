@@ -183,3 +183,13 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-01 13:40 (sync follow-up, Grok Bot transcript): correction to the 13:15 line — the routine runner read Grok Bot's own transcript; only the 9 teammate transcripts were unreadable ("Only your own transcript is readable here").
 - 2026-12-01 09:20–09:22 (Eran, voice) [reported]: Tal meets Steele Kruzel in person Wed 2 Dec 2026 (no time). Eran then said to stop and "delete this call"; the rest of that call is treated as void.
 - 2026-12-01 12:27 (Eran) [decision]: document all agents, skills, sources, prompts/logic and weak points in Hebrew, to merge into a new plan for a local "conductor" (super-agent) + specialist agents system. Delivered 12:39 → [[Conductor Agent System Plan]].
+
+## 2026-12-01 (Grok Bot, owner chat)
+- 18:32 — 1618 Iowa St posted to Urgent Indy Deals as a one-time exception, "רק הפעם, לא כלל קבוע". This conflicts with the Nov 30 rule (every address Eran asks about goes to Urgent Indy). OPEN: which rule applies from now on. #decision
+- 18:45 — The deal analyzer must be very precise: exact numbers for every scenario, no estimates. #decision
+- 18:47 — For every deal, check what is and isn't possible (adding a bedroom or bath, layout) and whether it pays off (ARV against added rehab cost), with exact numbers per scenario. Sent to Deal Analysis to add to its rules file. #decision
+- 18:48 — Any deal that goes up on the site, even one Eran only asked about, must have a full analysis: verified rent, flip/trial/BRRRR MAOs, and feasibility scenarios with exact numbers. Sent to Deal Analysis to add to its rules file. #decision
+- 18:52 — Approved the scenario rule and the full-analysis rule, with a correction: a deal Eran only asked about that has not had a thorough first analysis is not analyzed automatically; Deal Analysis asks him whether to analyze it. Also approved updating 1618 Iowa on the site (existing deal) with the full analysis. #decision
+
+- 2026-12-01 19:53 — Comps (1618 Iowa): relevance = similarity to subject, proximity is not the main factor.
+- 2026-12-01 19:55 — Comps: most relevant = most recent sales, prefer ≤3 months, then ≤6 months; recency first, then similarity, distance tiebreaker.
