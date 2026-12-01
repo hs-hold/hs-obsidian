@@ -31,3 +31,12 @@ Market: [[46203]] · Daily note: [[2026-12-01]]
   - Verdict: **לא עוברת** at $90k in every scenario.
   - Showing: Tal, about 1:30 PM ET Tue 1 Dec with [[Jessica Bischoff]]. Outcome not reported.
   - Files: `1618-iowa-st-scenarios.md`, `-basement-scenarios.md`, `-15k-profit-mao.md`, `-top5-comps.md`, `-adu-scenario.md`, `-scenarioA-scope.md`.
+
+## 2026-12-02 Market, ADU rules and rents (Indianapolis Market Research) — see [[Indianapolis]] · [[46203]]
+Full note: `/home/box/shared/indy-trip/1618-iowa-market-adu-2026-12-02.md`. Research only, nobody contacted.
+- **Market (Redfin, zip 46203, 3 mo to 2026-10-31):** median sale $189,353 (+0.5% YoY), DOM 37 (28 a year ago), months of supply 5.6, sale-to-list 96.1%, 158 sales (-21.7% YoY), 52% of homes with price drops. Zillow ZHVI $163,930 on 2026-10-31 (-1.4% YoY). Read: balanced, softening, not hot.
+- **ARV ceiling (estimates):** renovated 2/1 about $150k-$180k, 3/1 about $175k-$203k, 3/2 expansion about $210k-$215k (one comp, 1752 S Randolph, $214,900 on 2026-09-09).
+- **ADU (current §743-306.GG):** garage ADU allowed by right in D-5 and fits the 480 sf (max 720 sf; Compact area requires an accessory building). **Owner must live on the lot** (house or ADU), so neither unit can be rented with an absentee owner. An LLC does not satisfy this unless a person lives there (my interpretation). Lot 33 ft wide and 4,356 sf: ADU has no lot minimum (inference, confirm with DMD).
+- **Draft amendment (not law):** the 2026-10-29 redline deletes owner-occupancy, allows 2 ADUs and caps the combined size at 75% of the house or 1,000 sf (648 sf here). MDC hearings 2026-12-02 and 2026-12-16. Watch it before spending on a variance.
+- **Options:** use variance to waive owner-occupancy about $579 + $29 per extra variance (2022 fee table), 35-day filing, a few months, uncertain (Otterbein granted 3-0 on 2026-09-15, but staff called it unique). Duplex and Multi-Unit do not fit a 33 ft lot (need 35-60 ft). D-8 rezoning ($479) does not remove owner-occupancy. Cleanest: the owner lives in one unit.
+- **Rents (asking, as of 2026-12-02):** the analyzer's 2/1 of $1,098 is on point for the as-is house (1630 Iowa $1,095, 1529 Draper $1,100). A renovated 2/1 is about $1,200-$1,350 (estimate). 3/1 about $1,200-$1,700. A 400-480 sf ADU about $850-$1,100, midpoint $950 (estimate from small 1BR proxies; no real ADU leases found).
