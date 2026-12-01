@@ -22,3 +22,6 @@ Append-only. Each session-close adds a dated "###" entry (learned / decisions / 
 
 ### 2026-11-29 (evening sync 23:17)
 - Skill: **eve-campaign-reply-processing** installed ~21:31 (classify campaign replies, keep the running log, draft-only responses). One-time skills message 21:31 confirmed.
+
+### 2026-12-01 (sync 13:15)
+- On Eran's request built the 19-property broker-reply handoff for Deal Analysis (`/workspace/offer-replies/deal-analysis-handoff-2026-12-01.md`, log.csv updated 07:32, backup kept). Flags: Burton "$29,837" probable typo; Stone Rd two live offers. DA result: [[2026-12-01 Eve campaign broker replies screen (19)]].

@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-11-29
+updated: 2026-12-01
 tags: [project, drive]
 ---
 # Drive Library
@@ -108,3 +108,4 @@ When a bot produces something to store in Drive:
 - 2026-11-29 23:17 evening sync: folder IDs unchanged. Filed 2 new Google Docs in the [Grok Bot](https://drive.google.com/drive/folders/1aNK9GyGf4qSCV01OmBgunrbTvRHL9tbm) subfolder (owner rule: each agent stores only in its own subfolder): [חיפוש רחב אינדי — 46241, 46219, 46203 (29.11.2026)](https://docs.google.com/document/d/109c1j1DWah1YRugux--UIBS5Hvk4_Rew4r2EfIIG5ZM/edit?usp=drivesdk) and [סוכני רישום — 4 נכסים שערן בחר (29.11.2026)](https://docs.google.com/document/d/1eQfdqO-CbcR9wTZL9e7aGbqp_R7-XCmwVn8RN_MBexE/edit?usp=drivesdk). Added 3 index lines (those 2 + the already-uploaded Indy outreach sheet, which was not yet indexed). Nothing archived, moved or shared. Simpler layout proposal still pending (OI-DRIVE-SIMPLIFY-2911).
 - 2026-11-30 13:3x midday sync: added [אינדי 46226 — 2 נכסים (30.11)](https://docs.google.com/document/d/1X1GihhIqFXdiRD-7oFL6HjogHrr884M0wqKtVhtHi7k/edit) to עסקאות, and [קבלנים אינדי — מיילים לדירוג 16–30 (30.11)](https://docs.google.com/document/d/1ukwYeBcD_POWQKGdwXnSqCE1FrKkjfwpKKioVdf-CDE/edit) to טיול אינדי (טל). Both are listed in the index. Nothing was moved or archived.
 - 2026-11-30 23:20 evening sync: filed [אינדי דחוף — 4 נכסים שערן ביקש (30.11.2026)](https://docs.google.com/document/d/1T5k3gr0cq_jlj8FA_XZk3xFo_mqPBUDSWwcGxXLWc1I/edit) (Google Doc) in עסקאות and [אינדי — אנשי קשר מנה 2 (30.11.2026)](https://docs.google.com/spreadsheets/d/1BtPIQHcUMsGBA505brATxPSSVzCdHFcSw-r58fkGvTM/edit) (Google Sheet, 169 contacts with sent/bounced status) in טיול אינדי (טל). Added 2 index lines. Nothing replaced, moved, archived or shared.
+- 2026-12-01 13:15 midday sync: filed in עסקאות (Google Docs) [אינדי — 1618 Iowa, 716 Edgemont + 46113 (5) — ניתוחים 1.12.2026](https://docs.google.com/document/d/1fD_1BRY-06lzHsArGbBRZK99UzRG2H8K6Bs8kBuIWP0/edit) and [קמפיין איב — 19 נכסים עם תשובת מתווך: סינון (1.12.2026)](https://docs.google.com/document/d/15Ca8cAoP6sGrImgm0f11AYZLKPP7ulrXD-7NDRYAkiM/edit); archived `analyses-2026-12-01-raw.zip` (md/json + 2 handoffs; no images/raw; file 1lmlkZ56S8MQ0OiTrbV0BwcnG2luj73oU) in ניתוחי-עסקאות. Added 2 index lines. Nothing replaced or moved.

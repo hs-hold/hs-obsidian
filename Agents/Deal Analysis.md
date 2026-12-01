@@ -76,3 +76,8 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 ### 2026-11-30 evening (sync 23:20; from /home/box/shared/deal-outcomes)
 - Owner-requested Indy analyses, all uploaded to the site with owner approval (19:41 / 22:04) and shown on "Urgent Indy Deals": [[4726 Stratford Ave]] (update; FAIL at ask, trial PASS at 12.3% off, goodPotential), [[5694 N College Ave]] (FAIL, new site row), [[1536 N Chester Ave]] (FAIL; goodPotential on CF only, $75.7k left in), [[402 E Southport Rd]] (FAIL, single comp). Ingest validation lessons: rehabPackage must be paint_only|refresh_25|kitchen_30; outcome passed|rejected|incomplete; omit null fields (arvOverAsk.flag, sameSchools, superComp.address, monthsOfSupply). Queue: `site-upload-queue-2026-11-30.md`.
 - Trial-criteria status still unconfirmed in write-ups ("rules file says through Dec 8, Grok Bot says not extended") → OI-CRITERIA.
+
+### 2026-12-01 midday (sync 13:15; from /home/box/shared/deal-outcomes)
+- Deal Inbox handoff: [[1618 Iowa St]] לא עוברת (flip MAO $47.8k vs ask $90k); [[716 Edgemont Ave]] לא עוברת (flip MAO $25.2k vs $125k). Not posted.
+- Daily funnel: [[2026-12-01 Indy funnel 46113 (5)]] — all 5 לא עוברים; 4 goodPotential flags (Ayrshire firm, 3 conditional) → OI-GOODPOT-0112. No upload queue (nothing qualifies; funnel uploads still need owner OK).
+- Eve campaign screen (19): [[2026-12-01 Eve campaign broker replies screen (19)]] — none passes; Burton needs a full analysis.

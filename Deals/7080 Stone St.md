@@ -28,3 +28,4 @@ Market: [[Atlanta]] · Source: [[Joseph Ramos (Greenwood Fixers)]] · Pipeline: 
   - Counter (owner only, **not sent**): $135k–$150k cash, flip only, inspection contingency; verify garage wing, roof, electrical first.
   - POSTed by dealId: HTTP 200, outcome rejected; not auto-posted.
   - Full analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-26/7080-stone-st-lithonia-ga-30058.md` · Drive: [ניתוח 2026-11-26](https://docs.google.com/document/d/1BBASQrPu5PsgdNTxltXx5lUA53yBKfpuNWuktnqlhp8/edit)
+- 2026-12-01 [reported, Deal Inbox handoff] Joseph re-blasted at $185,000 (was $187k). Still REJECT (26 Nov).

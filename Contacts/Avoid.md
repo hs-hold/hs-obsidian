@@ -48,3 +48,6 @@ See [[Indy Brokers 50 for Dec meetings]].
 - **Gary Swift** — A 2019 seller review alleges false promises / steering to a low offer. Excluded under strict rule.
 - **Mike & Melanie** — Experience 4.78/161 incl. a complaint about poor communication; excluded under strict rule (also brokerage owner family).
 - **Barbara Whiteside** — Strong investor fit (BRRRR deal at 1131 E Murry St), but a public complaint says she did not treat veterans/first responders fairly (dependablerealtors.com). Excluded under strict rule.
+
+## Asked to be removed (outreach) — added 2026-12-01
+- **Brian Harbert (Harbert Company, brian@harbertcompany.com)** — replied "No, thanks. Please remove." 30 Nov. Do not contact. Source: `/home/box/shared/indy-trip/do-not-contact.md`.

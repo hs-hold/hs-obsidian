@@ -44,3 +44,4 @@ Not analyzed yet. Note: the deal search is Indianapolis-only this week (Atlanta 
 
 ## Analysis 2026-11-19
 REJECT: ARV $223k, trial MAO $66.6k (48.6% below $129.5k ask); schools 3.7 alert. Not posted to the site. See [[2026-11-19 Atlanta held deals (4)]].
+- 2026-12-01 [reported, Deal Inbox handoff] Tamera Monger now offers it at $125k (3/1 936 sf, ARV claim $285k, occupied, vacant at closing, EMD $7.5k).

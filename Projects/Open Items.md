@@ -2,10 +2,12 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-11-30
+updated: 2026-12-01
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-01 13:15 Israel (midday brain sync; no transcript-reading tool (memory.readTranscript / searchTranscripts) exposed to this run, so the Grok Bot chat and the 9 teammate transcripts were not searched; fallback vault commits since 30 Nov 23:24 + /home/box/shared + /workspace/offer-replies + deals@ Gmail / deals calendar / GitHub read only): closed none; staled none; new OI-GOODPOT-0112, OI-EVE-SCREEN-0112, OI-MITTHOEFER-0112; notes added to OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER (meeting set 12:30 ET today), OI-BATCH2-REPLIES-3011, OI-IWB-2811, OI-DAILY-SEARCH-INTERRUPT, OI-NORWICH-2811, OI-ATL-COUNTERS-2611, OI-GOODPOT-3011. PRs: none merged/updated since #409. Deals calendar 30 Nov–8 Dec: empty. Other open items re-checked against Decisions Log and Eran Decisions by Topic: no new evidence. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-11-30 23:20 Israel (evening brain sync; no transcript-reading tool exposed to this run, so Grok Bot and the 9 teammate transcripts were not searched; fallback vault (incl. Grok Bot's uncommitted Decisions Log 19:11/19:39/19:54) + /home/box/shared since 13:20 + deals@ Gmail / deals calendar / GitHub read only + owner decisions passed in by the parent): closed OI-PR403-3011 (rows posted 20:02/22:11 show status analyzed); staled none; new OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011; notes added to OI-INDY-TUE-MEETINGS (Zac → Wed 2 Dec 9:00 ET), OI-CONTRACTORS-1630-3011 (still unsent), OI-OUTREACH-2911, OI-IWB-2811, OI-SPANN-ETC-2911 (on hold per 19:39), OI-CRITERIA, OI-DEALINBOX-SITE-2811. Merged PRs since 13:25: #404 9d046005, #407 f0f33ef7, #406 981ddeba, #408 d2a3b9bb, #409 813eb3ef (#405 closed unmerged). Deals calendar 30 Nov–8 Dec: empty. Other open items: no new evidence. OI-BIGGERPOCKETS untouched.
 
@@ -150,6 +152,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-29 23:17 evening sync: [decision 20:56] Tal is in Indy Dec 1–2 (fits Tue 1 Dec meetings; flight arrives Mon 30 Nov 23:30 ET). deals@ since 29 Nov: no reply from Zac or Steele; deals calendar empty 29 Nov–8 Dec. Left open (no confirmed time/place).
 - 2026-11-30 13:25 sync: no reply from Zac or Steele in deals@ since 29 Nov; deals calendar empty 29 Nov–8 Dec; Indy Research 09:54 watch: no meeting time/place offers. Left open.
 - 2026-11-30 23:20 evening sync: [verified email] Zac Canull, after a call with Tal, set **Wed 2 Dec 9:00 ET at Hubbard & Cravens, 4930 N Pennsylvania St** (msg 1a22d79c7f028e9d, 19:21 Israel) — replaces the Tue coffee. Steele: no Tue 10:00 confirmation; his 30 Nov mails are deal forwards. Frank Pyle (Nexa Lending) asks for a 10-min Zoom (msg 1a22e529a3b4b3c8, 23:18). Deals calendar still empty 30 Nov–8 Dec. Left open (Steele unconfirmed).
+- 2026-12-01 13:15 midday sync: [verified email] Tue 1 Dec ET schedule now: [[Paul Scherrer]] 12:30 PM at 1425 E 86th St (19:30 Israel); [[Jessica Bischoff]] showing [[1618 Iowa St]] 1–2 PM (20:00–21:00 Israel). Zac moved to Wed 2 Dec 9:00 ET. Steele Tue 10:00 still unconfirmed. Josh Martin and Frank Pyle asked for times (no reply seen). Deals calendar empty. Left open until meetings happen.
 
 ### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
 - Owner agent: Deal Analysis
@@ -222,6 +225,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-27 23:19 sync: [verified email] deals@ follow-up sent 14:35 Israel (msg 1a21d013997218d5, new thread 1a21d0127c2ff5aa) asking for a call with Tal today or early next week. No reply from Paul by 23:19; Fri 9–12 EST window passed; no calendar event 27 Nov–4 Dec. Watch both threads. Left open.
 - 2026-11-28 13:30 sync: no reply from Paul in deals@ through 28 Nov 13:20; no deals calendar event 27 Nov–8 Dec. Left open.
 - 2026-11-29 23:17 evening sync: Paul counted among the 4 brokers who replied (owner question 18:06); no new Paul mail in deals@ 29 Nov, no calendar event. Left open.
+- 2026-12-01 13:15 midday sync: [verified email] meeting set — Tue 1 Dec 12:30 PM ET (19:30 Israel) at his office, 1425 E 86th St Suite 200 (msg 1a22e90335305738). Left open until it takes place (close with the meeting outcome).
 
 ### OI-FRANKLIN-60K — 303 N Franklin Rd ~$60k number sent to IWB
 - Owner agent: Deal Inbox
@@ -243,6 +247,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-11-26/`; Drive עסקאות docs 26 Nov
 - 2026-11-27 23:19 sync: [verified email, spam folder] 2170 Lilac Ln re-offered by another wholesaler, [[Josiah Reed]] (msg 1a21ec0efe1b58d9, 22:44 Israel) at $160,000 (vs Keenan $150k). No reply to anyone. Still owner's call (counter vs pass). Left open.
 - 2026-11-28 13:30 sync: no new mail on Lilac/Stone; Deal Inbox 08:00 scan repeated the Josiah Reed $160k FYI (held for owner OK, no reply). Left open.
+- 2026-12-01 13:15 midday sync: [reported, Deal Inbox handoff] Lilac re-offered by a 3rd wholesaler (Unmatched Offers) $160k, COE 20 Dec; Stone St re-blasted $185k. Indy-only focus through Dec 8. Left open.
 
 ### OI-ATL-ENDBUYER-2611 — Atlanta end-buyer / 8-day close inquiry (Terrance Shelton)
 - Owner agent: Deal Inbox
@@ -297,6 +302,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-29 13:17 sync: [reported, Grok Bot chat 08:46] 29 Nov daily search finished (46224, 46231; 1 analysis, 3285 Macarthur Ln FAIL). Whether the routine finished on its own is not shown; 46219 not mentioned. Left open.
 - 2026-11-29 23:17 evening sync: [verified GitHub] PR #400 merged 21:29 (ebb39b92), funnel-run-next-zip v12 deployed 21:39 with a 180s screen-batch abort (root cause of 60s aborts). Tomorrow's 08:00 run is the test → OI-PR400-2911. Left open until a clean run.
 - 2026-11-30 13:25 sync: [verified file] `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-11-30-funnel.md` (09:22): the 08:00 routine was marked failed after the pulls had run; Grok Bot continued manually. 46234 clean (11/11 batches, 0 passes). 46226 official screen stalled at batchesDone=2 of 7 (finishedAt null), finished via funnel-screen fallback (offsets 16–48 and 96–136; batchesTotal=7 undercounts the 138-row zip); 46237 pull returned "Signal timed out" (retry_later), not retried; next zip 46107 not pulled. Left open (stall + undercount are new).
+- 2026-12-01 13:15 midday sync: [verified file] 1 Dec run: 46107 clean (7/7 batches, 50 listings, 0 queued); 46113 clean (14/14, 112 listings, 5 queued → DA); 46112 retry_later (not pulled). Ingest GET 401 first, 200 after stripping the token file's trailing newline. Two 30 Nov rows (Campbell/Tiffany) left pending were returned again. Left open (46112 not pulled; pending-row hygiene).
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
@@ -316,6 +322,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Deal Analysis called the Stratford 15%-off PASS uncertain (fails at 1,152 sqft; ARV >2× ask guard flagged; sqft sources 792 / 1,152 / 1,512). Stratford is on the site (created by Grok Bot ~10:24–10:29, analysis posted with caveats visible). A Deal Inbox draft email to IWB asking the true sqft of 4726 Stratford **awaits Eran's approval** (nothing sent). Left open.
 - 2026-11-28 23:30 sync: [verified email] deals@ (signed Eran) emailed IWB (sales@investwithben.com) 17:06 Israel asking the actual sqft of 4726 Stratford (792 / 1,152 / 1,512) and for photos, a floor plan or a rehab estimate. No reply yet. Other points (Hartman rent, Fleming, district 701) still open.
 - 2026-11-30 23:20 evening sync: [verified file] point (1) Stratford re-analyzed and site updated 19:45 (trial MAO $70.1k, kitchen_30 package, low confidence). Eran 19:39: only at a big discount, deadline passed. IWB sqft reply not seen in deals@. Points (2)–(4) unchanged. Left open.
+- 2026-12-01 13:15 midday sync: [reported, Deal Inbox handoff] point (1) sqft answered by IWB (Briana Lomax, Gmail 1a22cefa1321401f): 792 main + 720 finished attic + 720 unfinished basement. Points (2)–(4) unchanged. Left open.
 
 ### OI-RAPIDAPI-COUNT-2811 — RapidAPI counter (11) vs ~90 calls in 24h
 - Owner agent: Grok Bot
@@ -343,6 +350,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: [[3144 Norwich Ln]]: the send-offers campaign offered $144,600 cash; the broker Mia Chatman asked for POF 14:48 and H.S HOLDINGS sent POF 22:05 and asked her to call Tal. Deal Analysis (17:34) says FAIL at ask and at 15% off, flip MAO $86.0k, ARV from 1 comp (very low confidence). Eran / Tal should decide whether to pull back or re-price before the call. Whether Eran connected the campaign offer to the DA result is not seen in the chat.
 - Needs owner approval: yes
 - Source: siheholdings@gmail.com thread "Re: listing: 3144 Norwich Ln" (28 Nov); Grok Bot chat 17:11–17:34; /home/box/shared/deal-outcomes/analyses/2026-11-28/3144-norwich-ln/
+- 2026-12-01 13:15 midday sync: [verified file] Eve campaign screen confirms: $144.6k offer is $58.6k over flip MAO $86.0k; DA says pass at $144.6k. Still owner decision → also OI-EVE-SCREEN-0112.
 
 ### OI-DRIVE-SIMPLIFY-2911 — Simpler Drive layout proposal
 - Owner agent: Grok Bot
@@ -388,6 +396,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: both 46226 analyses FAIL but set goodPotential (weak): [[4452 N Campbell Ave]] trial CF +$138/mo at 15% off ($106,165), +$12 at ask; [[3642 Tiffany Dr]] +$148 at ask, +$232 at 15% off (single-comp ARV). Rule says report immediately; confirm in the Grok Bot chat that Eran got it.
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-11-30/BATCH-SUMMARY.md`
+- 2026-12-01 13:15 midday sync: no new evidence (no transcript tool this run). Left open.
 
 ### OI-URGENT-INDY-3011 — 4 active Indy deals while Tal is in Indy
 - Owner agent: Grok Bot / Deal Analysis (Eran, Dvir and Tal decide)
@@ -396,6 +405,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: [decision 19:39] focus only on these through the weekend. [[1536 N Chester Ave]] FAIL (open $41.4k, walk $49.5k) — **offer deadline Tue 1 Dec 12:00 ET (19:00 Israel)**, Dvir to review. [[5694 N College Ave]] FAIL (walk away), Dvir analyzing. [[4726 Stratford Ave]] only at big discount (trial MAO $70.1k, open $52k). [[1606 Ringgold Ave]] Tal visits Wed 2 Dec. [[402 E Southport Rd]] (owner-requested) FAIL. All on "Urgent Indy Deals". Any offer/reply needs owner approval.
 - Needs owner approval: yes (offers)
 - Source: [[Decisions Log]] 2026-11-30 19:39; `/home/box/shared/deal-outcomes/site-upload-queue-2026-11-30.md`
+- 2026-12-01 13:15 midday sync: [verified email] [[5694 N College Ave]]: Steele 01:31 Israel — county 1,535 sf, he would use ARV $400k and says flip works at $229,900 [reported]; our verdict unchanged (לא עוברת). [[4726 Stratford Ave]]: IWB sqft answer 792 + 720 finished attic + 720 unfinished bsmt (Deal Inbox handoff) — DA to re-check. [[1536 N Chester Ave]] offer deadline **today 12:00 ET = 19:00 Israel**; no offer seen sent from deals@. New broker deals today ([[1618 Iowa St]], [[716 Edgemont Ave]]) both לא עוברת; not owner-requested by address, so not on Urgent Indy unless Eran asks. Left open.
 
 ### OI-BATCH2-REPLIES-3011 — Replies to the 169 batch-2 outreach emails (30 Nov)
 - Owner agent: Deal Inbox & Outreach (log: Grok Bot reply watch)
@@ -405,7 +415,33 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes for any reply
 - Source: `/home/box/shared/indy-trip/outreach-2026-11-30-batch2-sendlog.md`; `broker-replies-log.md` 21:00 entry
 
+### OI-GOODPOT-0112 — Good-potential flags from 1 Dec daily funnel (46113): confirm Eran was told
+- Owner agent: Grok Bot / Deal Analysis
+- Status: waiting-verification
+- Updated: 2026-12-01 13:15
+- Next action: all 5 Camby analyses לא עוברים but set goodPotential: 6210 E Ayrshire Cir (CF $351 trial / $235 old at ask; rent $1,940 from 7 verified asks) firm; 7414 Trotter ($251/$145), 7648 Firecrest ($236/$131), 9103 Bainbridge ($163/$31) conditional on estimated rent. Rule 25 Nov: report immediately, separately from pass/fail. Confirm Eran got it.
+- Needs owner approval: no (report)
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-01/funnel-46113-summary.md`; [[2026-12-01 Indy funnel 46113 (5)]]
+
+### OI-EVE-SCREEN-0112 — Eve campaign: standing offers above our MAO; Burton needs full analysis
+- Owner agent: Eve Offer Replies / Deal Analysis (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-01 13:15
+- Next action: DA screen of 19 broker-reply properties: none passes. Decide (a) whether to withdraw/lower the 8 standing offers that exceed our flip MAO (10355 E 30th +$33.8k, Sheffield +$32.3k, Norwich +$58.6k, Saxon +$23.8k, Argus +$74.3k, Pond Ridge +$33.3k, Lantern +$27.0k, Poplar +$19.7k); (b) whether to run a full analysis on 2706 Burton Rd NW (counter $160,500) despite the Indy-only period; (c) confirm Burton "$29,837" was a typo and which Stone Rd offer is live. No broker reply without owner approval.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-01/eve-broker-replies-summary.md`; [[2026-12-01 Eve campaign broker replies screen (19)]]
+
+### OI-MITTHOEFER-0112 — 2430 N Mitthoefer Rd (George / IWB) not analyzed
+- Owner agent: Deal Inbox / Deal Analysis
+- Status: open
+- Updated: 2026-12-01 13:15
+- Next action: [[2430 N Mitthoefer Rd]] (46229, ask $129,900, claimed ARV $200k, rent $1,400) was reported to Eran 09:05 but is not in the 1 Dec Deal Inbox handoff and has no DA file. Ask Eran whether to analyze (Indy, in focus period).
+- Needs owner approval: yes (whether to analyze)
+- Source: `/home/box/shared/indy-trip/broker-replies-log.md` 09:05 entry; Gmail 1a22e65bb998474f
+
 ## History (closed, keep)
+- 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).
+
 ### OI-PR403-3011 — Post-merge steps for PR #403 (Analyzed status)
 - Owner agent: Grok Bot
 - Status: done

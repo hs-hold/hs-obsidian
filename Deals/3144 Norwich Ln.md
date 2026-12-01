@@ -24,3 +24,4 @@ Market: [[Indianapolis]] · Zip: [[46224]] · Analysed by [[Deal Analysis]]
   - Flag: outside the Town of Speedway (IPS, district 901). Speedway comps rejected. No zip note covers the non-Speedway Eagledale pocket of 46224.
   - Files: /home/box/shared/deal-outcomes/analyses/2026-11-28/3144-norwich-ln/
 - [verified email] Send-offers campaign (siheholdings@gmail.com / team@nexusrei.net, sender "Eve"): offer **$144,600 cash** (renovation estimate $55,330) to the broker Mia Chatman (Austyn Avenue). 28 Nov 14:48 Israel she asked for proof of funds. 22:05 Israel H.S HOLDINGS replied with POF and asked her to call Tal. The campaign offer is far above the DA flip MAO → [[Open Items]] OI-NORWICH-2811.
+- 2026-12-01 [verified file] Eve campaign screen: offer $144,600 is $58.6k over flip MAO $86.0k; DA: pass at $144.6k. Broker still waiting on POF/call. See [[2026-12-01 Eve campaign broker replies screen (19)]].

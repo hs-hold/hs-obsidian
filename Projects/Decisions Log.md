@@ -176,3 +176,7 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-11-30 20:30 (Eran) [decision]: keep both deal UIs — Grok Deals (current analyses) and Claude's older Hot Deals group (All Flips, Claude's Picks, BRRRR Results) — with clear labels; do not hide or retire Hot Deals. Built in PR #407 (f0f33ef7, merged 20:43).
 - 2026-11-30 21:54 (Eran) [decision]: when a deal is edited on the site, the site recalculates pass/doesn't-pass on save from the edited numbers and shows it as a site recalculation next to the original Deal Analysis verdict, which stays unchanged. Built in PR #409 (813eb3ef, merged 22:55; stored in overrides.siteVerdict, no migration).
 - [verified GitHub] 2026-11-30 19:59: PR #404 (single Grok Deals list with search, Today/This week/All, rating sort; 9d046005) merged, satisfying the 19:54 one-source condition.
+
+## 2026-12-01
+- 2026-12-01 (Eran, relayed by Eve Offer Replies handoff, "Requested by: Eran") [reported decision]: hand all 19 send-offers campaign properties with a substantive broker reply to Deal Analysis for a screen. Done by DA (research only, nothing sent/posted): `/home/box/shared/deal-outcomes/analyses/2026-12-01/eve-broker-replies-summary.md`.
+- 2026-12-01 13:15 (midday brain sync): no other owner decisions found in vault commits, /home/box/shared, deals@ mail or GitHub since 30 Nov 23:20; transcript tools not exposed to this run.

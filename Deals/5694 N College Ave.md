@@ -21,3 +21,4 @@ tags: [deal, urgent-indy]
 - Eran 19:39: active deal, Dvir analyzing.
 - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-30/5694-n-college-ave/`
 Market: [[Indianapolis]] · Daily note: [[2026-11-30]]
+- 2026-12-01 [verified email] [[Steele Kruzel]] 01:31 Israel (msg 1a22ecce5eecec2b): county record 3bd/1ba, 1,535 sf = 1,138 main + ~400 finished attic (Cape Cod); College frontage discount ~5–10%; he'd underwrite ARV $400k (best comp 5360 Guilford, sold 14 Oct $399,900); says flip works at $229,900 [reported]. Our DA verdict unchanged (ARV $295.1k, לא עוברת). Daily note [[2026-12-01]].
