@@ -55,4 +55,8 @@ Market: [[Indianapolis]] · Category: [[Indy Wholesalers]]
 - 2026-11-30 01:00 Israel: Shannon & Claire emailed fixer 5694 N College Ave, Indianapolis, IN 46220 (4/2, 1,535 sf finished, basement, 1-car, 1953, lot 5,898, vacant). Claimed ARV $425,000, ask $229,900. Gmail 1a22989d36bcde02. Outside buy box (zip 46220); mass blast, no reply. Already reported to the owner by Deal Inbox.
 - 2026-11-28 ~08:50 Israel [reported] Deal Analysis results on the four: [[4726 Stratford Ave]] trial PASS at 15% off (posted to site 10:29 as passed), [[3457 N Hartman Dr]] FAIL, [[2116 N Arlington Ave]] FAIL, [[332 N Fleming St]] INCOMPLETE. Batch [[2026-11-28 Indy IWB weekly (4)]]. Nothing sent to IWB.
 
+- 2026-12-01 00:59 Israel: Shannon & Claire emailed fixer 2307 Carmelita Blvd, Kokomo, IN 46902 (4/2, 2,052 sf, basement, 2-car, 1972, vacant). Claimed ARV $205,000, claimed rent $1,900. Gmail 1a22eafcd71cda08. Outside market (Kokomo); marketing blast, no reply. Grok Bot's 09:05 watch left IWB unreported to the owner.
+- 2026-12-01 01:14 Israel: repeat blast of condo 6404 Bayside S Dr, Indianapolis, IN 46250 (already logged 24 Nov as outside buy box). Gmail 1a22ebd7e687cc19. No reply. Not re-reported to the owner.
+- 2026-11-30 22:00 Israel: IWB blast of 2430 N Mitthoefer Rd, Indianapolis, IN 46229 (Gmail 1a22e0baa67333d9). Same address later sent by George (broinvestorsllc), which Grok Bot already reported to the owner.
+
 See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
