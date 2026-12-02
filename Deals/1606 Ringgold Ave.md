@@ -30,3 +30,19 @@ Market: [[Indianapolis]] · Zip: [[46203]] · Daily note: [[2026-11-29]]
   - Schools avg 4.0; company owner (MUJANI LLC); MOS 5.6.
   - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-12-02/1606-ringgold-ave/1606-ringgold-ave.md`
 - Owner-facing doc: Drive עסקאות, "אינדי — 3457 Hartman, 1606 Ringgold, 2116 Arlington + Avon 46123 (2) — ניתוחים 2.12.2026" (filed by the 2 Dec 13:15 sync).
+
+- [reported] 2026-12-02 19:07 Israel (Eran, relayed by Grok Bot), after Tal's site visit:
+  - Condition: the property looks good; apart from the roof (they can't tell its age or state), most things look fairly new, so the work is mostly cosmetic. Visual check only, not an inspection.
+  - Walls: they could add walls to create more rooms.
+  - Seller: highly motivated to sell (a statement by Tal/Eran; the listing shows $249,900 on 2026-08-02, now $229,900, with a seller credit).
+  - Exit: a BRRRR is possible. Eran wants the area rents understood for 3 states: as-is 3/3, +1 bedroom (4/3), +1 bedroom +1 bath (4/4).
+- [calculated, our estimates] 2026-12-02 evening: `1606-ringgold-rent-and-brrrr-scenarios.md` (research only, nothing posted to the site; site deal 8fe01409 still shows this morning's analysis).
+  - Rehab with Tal's visit (HVAC/electrical/plumbing/windows dropped, roof full + half foundation kept): min $25,900 / mid $34,200 / worst $64,300.
+  - Rents (asking only, no leased data available): 3/3 $2,250 (medium-low), 4/3 $2,450 (low), 4/4 $2,650 (low). This morning's $2,675 was too high.
+  - Conversions: dining room to bedroom 4 on the main floor $4,717; with an ensuite bath $20,060.
+  - MAOs at mid rehab (% off the $229,900 ask):
+    - 3/3: BRRRR $123,200 (46.4%), trial $123,300, official flip $189,900 (17.4%), $15k flip $206,400 (10.2%).
+    - 4/3: BRRRR $140,300 (39.0%), official flip $185,400 (19.4%), $15k flip $201,900.
+    - 4/4: BRRRR $144,000 (37.4%), official flip $182,300 (20.7%), $15k flip $200,200.
+  - The flip passes only at about $182k to $190k or lower. The BRRRR (65% refi, 30 years) doesn't pass at any realistic price because the rent can't carry the loan: it needs about $3,014/mo at 65% LTV.
+  - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-12-02/1606-ringgold-ave/1606-ringgold-rent-and-brrrr-scenarios.md`
