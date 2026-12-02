@@ -80,3 +80,8 @@ First metro ranking 2026-11-09. Territory research and `/home/box/shared/indy-ar
 - אין הצעות פגישה חדשות שלא דווחו כבר. לא נשלחה ולא הוכנה טיוטת תשובה מכאן, ולא נשלחה הודעה נוספת בצ'אט הזה.
 - זאק קאנול (פגישה 2.12 ב-9:00 ET ב-Hubbard & Cravens), סטיל (Little Flower, College, פרטי רישום), ג'סיקה Bischoff (Iowa St), ג'ורג' (Mitthoefer) והחזרה ל-rogermj02 כבר ביומן המרכזי ודווחו לבעלים על ידי Grok Bot (21:00 ב-30.11 ו-09:05 ב-1.12) ו/או Deal Inbox.
 - שני מיילי שיווק מ-Invest With Ben: 2307 Carmelita Blvd בקוקומו (msg 1a22eafcd71cda08) וחזרה על קונדו 6404 Bayside S Dr (msg 1a22ebd7e687cc19). Grok Bot כבר סימן IWB כלא מדווח לבעלים. נוספו ליומן ול-[[Invest With Ben]].
+
+## 2026-12-02 ~09:55 — מעקב תשובות יומי (10:00 שעון ישראל)
+- אין פריטים חדשים שלא דווחו כבר. לא נשלחה ולא הוכנה טיוטת תשובה מכאן, ולא נשלחה הודעה נוספת בצ'אט הזה.
+- פרנק פייל, תנאי סוכן הקונה של סטיל, ההעברה של Hartman, אישור ג'סיקה ל-Iowa, וזמינות של ג'ייק פוריצ'יה כבר ביומן המרכזי ודווחו לבעלים על ידי Deal Inbox (08:04) ו-Grok Bot.
+- מיילי שיווק מ-Invest With Ben: 8036 E Edgewood Ave, 7490 Big Bend Rd במרטינסביל, 2116 N Arlington Ave (כבר נותח ולא עובר), ו-3457 N Hartman Dr (כבר דווח ונותח). Deal Inbox כבר כיסה אותם בסריקת הבוקר. נוספו ליומן ול-[[Invest With Ben]].

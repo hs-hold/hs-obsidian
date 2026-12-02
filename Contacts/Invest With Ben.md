@@ -59,4 +59,9 @@ Market: [[Indianapolis]] · Category: [[Indy Wholesalers]]
 - 2026-12-01 01:14 Israel: repeat blast of condo 6404 Bayside S Dr, Indianapolis, IN 46250 (already logged 24 Nov as outside buy box). Gmail 1a22ebd7e687cc19. No reply. Not re-reported to the owner.
 - 2026-11-30 22:00 Israel: IWB blast of 2430 N Mitthoefer Rd, Indianapolis, IN 46229 (Gmail 1a22e0baa67333d9). Same address later sent by George (broinvestorsllc), which Grok Bot already reported to the owner.
 
+- 2026-12-01 18:00 Israel: reduced fixer 8036 E Edgewood Ave, Indianapolis (cash $164,900, claimed ARV $260,000, rent $1,450). Gmail 1a2325644ee3b978. In Deal Inbox's 13 outside-buy-box blasts; no reply. Not re-reported.
+- 2026-12-01 19:44 Israel: reduced fixer 7490 Big Bend Rd, Martinsville (cash $52,900, claimed ARV $235,000, rent $1,200, offers Dec 4). Gmail 1a232b5bd78639a7. Outside market. In Deal Inbox's 13; no reply. Not re-reported.
+- 2026-12-01 20:01 Israel: 2116 N Arlington Ave, Indianapolis (cash $99,900, claimed ARV $170,000). Gmail 1a232c53f0eac618. Deal Inbox sent it to Deal Analysis; Grok Bot reported it does not pass.
+- 2026-12-02 01:00 Israel: walkthrough blast of 3457 N Hartman Dr (Gmail 1a233d69d40e5536). Same address Steele forwarded; already reported and analyzed.
+
 See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
