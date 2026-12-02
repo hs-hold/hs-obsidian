@@ -37,3 +37,8 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 - 2026-11-30 [verified email]: forwarded 1536 N Chester Ave (Invest Below Market, possible BRRRR; msg 1a22c9ea59410d9b) and 5694 N College Ave (IWB; msg 1a22c9f845d1ca99), plus "ok, will watch" (1a22c91953984b06). deals@ replied 22:40–22:58 Israel with our Chester take and College questions. See [[1536 N Chester Ave]], [[5694 N College Ave]].
 - 2026-12-01 01:31 Israel [verified email] answered our 5694 N College questions (county 1,535 sf incl. ~400 finished attic; ARV $400k view; College frontage 5–10% discount). Tue 10:00 meeting still unconfirmed. See [[5694 N College Ave]].
 - 2026-12-01 09:20 Israel [reported, owner voice]: Tal meets Steele in person **Wed 2 Dec 2026** (owner: "tomorrow"; no time given). Conflicts with the unconfirmed Tue 1 Dec 10:00 ET mail proposal; time not known. Steele also says [[5694 N College Ave]] is 3bd/1ba.
+- 2026-12-02 03:05 Israel [verified email, msg 1a23448f15da95e7] "Working together: buyer's agency terms", sent after his call with Tal:
+  - Off-market commission: <$100k $1,500 min; $100–149.9k 1.5%; $150–199.9k 2%; $200k+ 2.5%. MLS 3%.
+  - Walkthrough $150 (credited if we buy); $200 transaction fee; 3% listing on resale.
+  - He offers to send a buyer's agency agreement. Owner decision pending → OI-STEELE-TERMS-0212.
+- 2026-12-02 04:22 Israel [verified email, msg 1a2348f881ebd6d4]: forwarded [[3457 N Hartman Dr]] (walkthrough 2 PM ET), proposing Hartman first and then [[1618 Iowa St]].

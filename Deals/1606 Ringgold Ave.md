@@ -29,3 +29,4 @@ Market: [[Indianapolis]] · Zip: [[46203]] · Daily note: [[2026-11-29]]
   - Lincoln-grade finish: ARV $397,400, rehab +$73,358, official MAO $174,500, profit at ask -$21,758. It doesn't pay. A 4th BR from the loft doesn't pay either.
   - Schools avg 4.0; company owner (MUJANI LLC); MOS 5.6.
   - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-12-02/1606-ringgold-ave/1606-ringgold-ave.md`
+- Owner-facing doc: Drive עסקאות, "אינדי — 3457 Hartman, 1606 Ringgold, 2116 Arlington + Avon 46123 (2) — ניתוחים 2.12.2026" (filed by the 2 Dec 13:15 sync).

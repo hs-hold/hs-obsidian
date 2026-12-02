@@ -196,3 +196,8 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 - 2026-12-01 16:12 (Eran) [decision, verified log]: approved 31 new-contact intro emails from deals@ (21 agents, 10 contractors) with Tal's Tue/Wed availability; sent 16:13–16:17. ~17:58 (card t1069s4517): approved round 2, 28 emails (19 agents, 9 contractors), sent 17:58–17:59. Source: `/home/box/shared/indy-trip/broker-replies-log.md`.
 - 2026-12-01 23:25 (evening brain sync): the six owner decisions from 18:32 to 19:55 above were confirmed as logged. They are also in [[Eran Decisions by Topic]] (SETTLED) and in `agent-rules` 42e6531 and c285f20.
+
+## 2026-12-02 (from agent result files; added by the 13:15 brain sync)
+- 07:56 (Eran) [decision, verified file]: [[3457 N Hartman Dr]]: "analyze and upload". Posted 08:11 to existing site deal 03b469b0 (regular list). Source: `/home/box/shared/deal-outcomes/analyses/2026-12-02/3457-n-hartman-dr/3457-n-hartman-dr.post_result.json`.
+- 08:19 (Eran) [decision, verified file]: one-time approval to also put Hartman on Urgent Indy Deals, "No standing rule". Re-posted 08:20 with manualRequest. Source: `3457-n-hartman-dr.urgent-indy.post_result.json`. This is the second one-time exception (after 1618 Iowa on 1 Dec 18:32). The standing-rule question stays open (OI-URGENT-RULE-0112).
+- 10:00 (Eran, via Grok Bot) [decision, verified vault 4baa1f5]: [[1606 Ringgold Ave]]: "אני צריך גם ניתוח". Full re-analysis done; site deal 8fe01409 updated 10:08.

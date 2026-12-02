@@ -142,3 +142,8 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 ### Indy trip outreach (2026-12-01)
 - SETTLED (16:12): approved 31 new-contact intro emails (21 agents, 10 contractors). Sent 16:13–16:17.
 - SETTLED (~17:58, card t1069s4517): approved round 2, 28 emails (19 agents, 9 contractors). Sent 17:58–17:59.
+
+### Deals and Urgent Indy (2026-12-02; added by the 13:15 brain sync from agent result files)
+- SETTLED (07:56): [[3457 N Hartman Dr]]: "analyze and upload". Posted to the regular list at 08:11.
+- SETTLED (08:19): Hartman also goes to Urgent Indy Deals as a one-time exception ("No standing rule"). The general rule is still OPEN (OI-URGENT-RULE-0112).
+- SETTLED (10:00): [[1606 Ringgold Ave]]: "אני צריך גם ניתוח". Full analysis done; site updated.

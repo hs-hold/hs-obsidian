@@ -134,3 +134,7 @@ Durable facts from this period were written into the shared vault (daily notes, 
 ### 2026-12-01 evening (sync 23:25)
 - Indy new-contacts outreach: 59 emails in two rounds (16:13 and 17:58), both owner-approved. The 21:10 reply watch logged Jessica, Jake, Frank, Keon and Tal's forward. The files don't say which agent researched and sent the batch (work dirs `/workspace/indy-new-contacts`, `/workspace/indy-round2`).
 - Note: no transcript-reading tool was exposed to the 23:25 sync run.
+
+### 2026-12-02 (sync 13:15)
+- Ran the daily funnel: 46123 → 2 to Deal Analysis; 46142 → 0; 46140 timed out. Reported Steele's buyer-agency terms (08:56) and the Hartman analysis [reported, Indy MR log]. Relayed Eran's Ringgold analysis request at 10:00.
+- The 13:15 sync had no transcript-reading tool.

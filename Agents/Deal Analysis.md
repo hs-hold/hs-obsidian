@@ -87,3 +87,8 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - Rules file: 42e6531 (18:53) adds the scenario rule and the full-analysis-for-site rule (with the 18:52 ask-first correction). c285f20 (19:56) adds the comp ranking (recency, then similarity, distance as tiebreaker).
 - [[1618 Iowa St]]: 6 more passes, 19:00–22:05 (scenarios, basement, $15k MAO, top-5 comps, ADU, scenario-A scope). All לא עוברת. Site updated 19:01 with the full second pass.
 - Comps refreshes 16:04–16:08 for [[5694 N College Ave]], [[1536 N Chester Ave]] and [[4726 Stratford Ave]]. No verdict changed.
+
+### 2026-12-02 (sync 13:15; from /home/box/shared and vault commits)
+- [[3457 N Hartman Dr]]: full analysis, לא עוברת. Posted 08:11 (regular list) and re-posted 08:20 to Urgent Indy (one-time owner OK at 08:19). goodPotential yes.
+- [[2116 N Arlington Ave]]: לא עוברת, not posted (abeac9e). [[1606 Ringgold Ave]]: full re-analysis at Eran's request, לא עוברת, site 8fe01409 updated (4baa1f5, a local commit pushed by this sync).
+- Daily funnel: [[2026-12-02 Avon funnel 46123 (2)]], both לא עוברים. Calibration added 3742 Payton Ave (pending_owner).

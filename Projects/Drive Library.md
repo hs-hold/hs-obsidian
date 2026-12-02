@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [project, drive]
 ---
 # Drive Library
@@ -113,3 +113,7 @@ When a bot produces something to store in Drive:
 - 2026-12-01 23:30 evening sync: filed 2 owner docs, both linked in the index; nothing archived (the midday multi-deal doc stays):
   - In עסקאות: [1618 Iowa St — full analysis, all scenarios (1.12.2026) — לא עוברת](https://docs.google.com/document/d/1XUVsJIiX_xN_JnEQET2K7hZfY71Z_7nu-suobYzo4Bk/edit) (Google Doc).
   - In טיול אינדי (טל): [Indy — new contacts 1.12.2026 (rounds 1+2, send status)](https://docs.google.com/spreadsheets/d/1y9Z1vmD1GWGpXGBZbp2Habe-rxsyh2YBTdF4m59nhVM/edit) (Google Sheet: 70 researched, 59 sent, 6 bounced).
+- 2026-12-02 13:15 midday sync: filed 2 owner docs in עסקאות (Google Docs), both linked in the index. Archived the raw files; nothing replaced, moved or shared.
+  - [אינדי — 3457 Hartman, 1606 Ringgold, 2116 Arlington + Avon 46123 (2) — ניתוחים 2.12.2026 — לא עוברים](https://docs.google.com/document/d/16jnyQ1fNm4faHzFUaLpdkc3W88zak4q0h2ucV434M4c/edit)
+  - [1618 Iowa St — שוק 46203, כללי ADU ושכירות (2.12.2026)](https://docs.google.com/document/d/1VCUVIB5PIiQG4uMu-uDxwQR7MB5cpQqr0kqhe6_PSXg/edit)
+  - Archive: `analyses-2026-12-02-raw.zip` in ניתוחי-עסקאות (file 1iQiDDufnuFlszaUqyxcMsVghF2N-TRVm). It holds md/json, the 2 handoffs and the funnel queue; no comps.json, images or raw scripts.

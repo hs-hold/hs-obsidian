@@ -2,10 +2,18 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-01
+updated: 2026-12-02
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-02 13:15 Israel (midday brain sync). No transcript-reading tool (memory.searchTranscripts / readTranscript) was exposed to this run, so the Grok Bot and teammate transcripts were not searched. Fallback sources: vault commits since 1 Dec 23:25, /home/box/shared since 23:25, agent-rules and deal-engine git (nothing new), and deals@ Gmail, the deals calendar and GitHub (read only).
+- Closed: none. Staled: none.
+- New: OI-STEELE-TERMS-0212, OI-GOODPOT-0212.
+- Notes added: OI-URGENT-RULE-0112 (2nd one-time exception: Hartman, 08:19), OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-DAILY-SEARCH-INTERRUPT, OI-NEWCONTACTS-0112.
+- PRs: nothing merged or updated since #409. Deals calendar 1–10 Dec: empty. deals@ since 23:25: only Steele's 2 mails, plus OpenBuyersList / Tamera blasts and promos.
+- All other open items were re-checked against the Decisions Log and Eran Decisions by Topic (the new Dec 2 decisions are 07:56, 08:19 and 10:00). None closes or moots another item. OI-CONTRADICTIONS-0112 and OI-CRITERIA still have no owner answer.
+- OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-01 23:25 Israel (evening brain sync). No transcript-reading tool (memory.searchTranscripts / readTranscript) was exposed to this run, so the Grok Bot and teammate transcripts were not searched. Fallback sources: vault commits since 13:40, /home/box/shared since 13:15, agent-rules git, and deals@ Gmail / deals calendar / GitHub read only.
 - Closed: none. Staled: none.
@@ -172,7 +180,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
   - [[Keon Biven]] (ZBZ): 2:30 at 7210 N Georgetown Rd.
   - Zac and Steele are both on Wed 2 Dec.
   - No meeting outcomes in mail or files yet. Calendar empty. Left open.
-
+- 2026-12-02 13:15 sync: [verified email] Steele had a call with Tal on Tue (his 03:05 Israel mail) and sent buyer-agency terms (→ OI-STEELE-TERMS-0212). He proposes Hartman at 2 PM ET today, then Iowa. Zac is Wed 9:00 ET (today). No meeting outcomes in mail or files yet. Calendar empty. Left open.
 
 ### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
 - Owner agent: Deal Analysis
@@ -325,6 +333,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-29 23:17 evening sync: [verified GitHub] PR #400 merged 21:29 (ebb39b92), funnel-run-next-zip v12 deployed 21:39 with a 180s screen-batch abort (root cause of 60s aborts). Tomorrow's 08:00 run is the test → OI-PR400-2911. Left open until a clean run.
 - 2026-11-30 13:25 sync: [verified file] `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-11-30-funnel.md` (09:22): the 08:00 routine was marked failed after the pulls had run; Grok Bot continued manually. 46234 clean (11/11 batches, 0 passes). 46226 official screen stalled at batchesDone=2 of 7 (finishedAt null), finished via funnel-screen fallback (offsets 16–48 and 96–136; batchesTotal=7 undercounts the 138-row zip); 46237 pull returned "Signal timed out" (retry_later), not retried; next zip 46107 not pulled. Left open (stall + undercount are new).
 - 2026-12-01 13:15 midday sync: [verified file] 1 Dec run: 46107 clean (7/7 batches, 50 listings, 0 queued); 46113 clean (14/14, 112 listings, 5 queued → DA); 46112 retry_later (not pulled). Ingest GET 401 first, 200 after stripping the token file's trailing newline. Two 30 Nov rows (Campbell/Tiffany) left pending were returned again. Left open (46112 not pulled; pending-row hygiene).
+- 2026-12-02 13:15 sync: [verified file] 2 Dec run: 46123 screened 30/30 with 2 queued (both לא עוברים); 46142 screened 15/15 with 0 queued; **46140 timed out**. Source: `deal-analysis-handoff-2026-12-02-funnel.md`. Left open (timeouts continue).
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
@@ -437,7 +446,10 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
   - Comps refreshes at 16:05–16:08 left the College, Chester and Stratford ARVs unchanged.
   - The Chester deadline (19:00 Israel) passed with no offer email from deals@.
   - [[1606 Ringgold Ave]] is still the Wed visit. Left open.
-
+- 2026-12-02 13:15 sync: [verified file]
+  - [[1606 Ringgold Ave]]: full re-analysis at 10:08 (Eran 10:00), לא עוברת; $15k flip MAO $208,300 (9.4% off). Site 8fe01409 updated. Tal's visit is today.
+  - New Indy deal [[3457 N Hartman Dr]]: לא עוברת; trial MAO $75,200 and 3/2 trial $86,000. On Urgent Indy (one-time). Walkthrough today 2 PM ET; **offer deadline Thu 3 Dec 2 PM ET (21:00 Israel)**.
+  - No offer emails from deals@. Left open.
 
 ### OI-BATCH2-REPLIES-3011 — Replies to the 169 batch-2 outreach emails (30 Nov)
 - Owner agent: Deal Inbox & Outreach (log: Grok Bot reply watch)
@@ -486,6 +498,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: on 1 Dec 18:32 Eran approved posting [[1618 Iowa St]] to Urgent Indy as a one-time exception, "not a standing rule". That conflicts with the 30 Nov 20:11 rule (every address Eran requests goes there). Ask Eran which applies **before posting the next deal there**. Related: the 18:52 refinement (a deal Eran only asked about gets a full analysis only after he says yes).
 - Needs owner approval: yes
 - Source: [[Decisions Log]] 2026-11-30 20:11 and 2026-12-01 18:32/18:52; [[Eran Decisions by Topic]]
+- 2026-12-02 13:15 sync: [verified file] at 08:19 Eran gave a **second one-time** Urgent Indy approval, for [[3457 N Hartman Dr]] ("No standing rule"; re-posted 08:20). This is consistent with the case-by-case approach, but he still hasn't said whether the 30 Nov 20:11 rule is retired. Left open: ask before the next post.
 
 ### OI-NEWCONTACTS-0112 — Replies to the 59 new-contact intro emails (1 Dec, rounds 1+2)
 - Owner agent: Grok Bot (Indy reply watch)
@@ -500,6 +513,29 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
   - 6 hard bounces were added to do-not-contact.
 - Needs owner approval: yes for any reply
 - Source: `/home/box/shared/indy-trip/new-contacts-2026-12-01.md`; `broker-replies-log.md` (16:13, 17:58 and 21:10 entries)
+- 2026-12-02 13:15 sync: [verified email] no new replies from the 59 new contacts since 23:25. Steele's 2 mails are on his own thread. Left open.
+
+### OI-STEELE-TERMS-0212 — Steele Kruzel buyer's agency terms: accept / sign?
+- Owner agent: Grok Bot (Eran, Tal decide)
+- Status: waiting-owner
+- Updated: 2026-12-02 13:15
+- Next action: decide whether to accept the terms and have Steele send the buyer's agency agreement.
+  - Off-market: <$100k $1,500 min; $100–149.9k 1.5%; $150–199.9k 2%; $200k+ 2.5%. MLS 3%.
+  - Walkthrough $150 (credited if we buy); $200 transaction fee; 3% listing on resale.
+  - Reported to the owner at 08:56 [reported, Indy MR log]. No reply from deals@ without owner approval.
+- Needs owner approval: yes
+- Source: Gmail 1a23448f15da95e7 (2 Dec 03:05 Israel); [[Steele Kruzel]]
+
+### OI-GOODPOT-0212 — Good-potential flags 2 Dec (Hartman, Arlington): confirm Eran was told
+- Owner agent: Grok Bot / Deal Analysis
+- Status: waiting-verification
+- Updated: 2026-12-02 13:15
+- Next action:
+  - [[3457 N Hartman Dr]]: goodPotential yes, trial CF $379 at ask.
+  - [[2116 N Arlington Ave]]: goodPotential true by the literal rule (trial CF $410), but it is impractical, with $129k cash left in.
+  - The Indy MR log says Grok Bot reported both analyses. Confirm the good-potential flag itself was stated separately (25 Nov rule).
+- Needs owner approval: no
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-02/` (3457-n-hartman-dr.md, 2116-n-arlington-ave.md)
 
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).

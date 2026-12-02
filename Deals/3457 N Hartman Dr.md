@@ -34,3 +34,5 @@ Market: [[Indianapolis]] · Zip: [[46226]] · Batch: [[2026-11-28 Indy IWB weekl
 - Scenario A (2nd full bath, 3/2): +$18,267 mid cost, 3/2 ARV $203,654 (2 comps, low confidence); trial $86,000 (9.4% off), BRRRR $80,800 (14.9% off), $15k $81,300, official $68,200. Pays off at comp ARV. Half bath and garage-to-BR don't pay off.
 - Schools avg 3.67, ALERT. Company owner: no (individual). MOS 2.6. goodPotential: yes (trial CF $379 at ask).
 - Files: `/home/box/shared/deal-outcomes/analyses/2026-12-02/3457-n-hartman-dr/`
+- [verified file] 2026-12-02 08:20 Israel: with Eran's one-time approval at 08:19 ("No standing rule"), the same 08:11 analysis was re-posted to deal `03b469b0` with manualRequest true. HTTP 200, so the deal is now also on **Urgent Indy Deals**. This corrects the "not Urgent Indy" line above, which was true as of 08:11. The analysis was not re-run. Source: `3457-n-hartman-dr.urgent-indy.post_result.json`.
+- Owner-facing doc: Drive עסקאות, "אינדי — 3457 Hartman, 1606 Ringgold, 2116 Arlington + Avon 46123 (2) — ניתוחים 2.12.2026".

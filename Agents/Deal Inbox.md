@@ -58,3 +58,6 @@ Gmail connected at deals@hs-hold.com. Stage 1 buy-box intake; hands buy-box deal
 
 ### 2026-12-01 (sync 13:15)
 - 08:00 scan handoff: 1618 Iowa St (URGENT, showing today 1–2 PM ET), 716 Edgemont Ave, 3662 Tulip Dr (Atlanta, held for owner OK under Indy-only focus); FYIs on Stratford sqft, College, Stone St, Lilac Ln, Horse Shoe Dr. File: `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-12-01.md`.
+
+### 2026-12-02 (sync 13:15)
+- 08:00 scan handoff: Hartman (URGENT, Steele + IWB), Arlington, and an FYI on 2906 Horse Shoe Dr (4th source, $119k). Reported to the owner at 08:04 [reported, Indy MR log]. File: `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-12-02.md`.
