@@ -147,3 +147,11 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 - SETTLED (07:56): [[3457 N Hartman Dr]]: "analyze and upload". Posted to the regular list at 08:11.
 - SETTLED (08:19): Hartman also goes to Urgent Indy Deals as a one-time exception ("No standing rule"). The general rule is still OPEN (OI-URGENT-RULE-0112).
 - SETTLED (10:00): [[1606 Ringgold Ave]]: "אני צריך גם ניתוח". Full analysis done; site updated.
+
+### Deal analysis accuracy (2026-12-02 evening; added by the 23:16 brain sync)
+- 22:10 approved the 3 Deal Analysis skills (sqft, ARV reconciliation, kill test); order in agent-rules 565aa21.
+- 22:11 rent comps labeled asking or leased, leased favored; spread above 15% judged by a skill, no hard cap.
+- 22:12 bath adjustment value: check against real Indy paired sales first.
+- 22:40 1618 Iowa: overwrite all site fields with the re-analysis.
+- 23:06 JV partner fee = transaction expense, also in the site calculation.
+- 21:08 Indy outreach replies watch: keep it, no end date.

@@ -7,6 +7,14 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-02 23:16 Israel (evening brain sync). The Grok Bot chat since 13:15 was read. All 8 teammate transcripts were refused ("Only your own transcript is readable here"). Fallback: vault commits, /home/box/shared since 13:10, agent-rules git (071ba39, 565aa21), and deals@ / deals calendar / GitHub (read only).
+- Closed: none. Staled: none.
+- New: OI-JVFEE-0212, OI-1618-OFFER-0212.
+- Notes added: OI-C-WATCH, OI-OUTREACH-2911, OI-CONTRADICTIONS-0112, OI-URGENT-INDY-3011, OI-ATL-ENDBUYER-2611, OI-INDY-TUE-MEETINGS.
+- PRs: nothing new since #409. Deals calendar 2–12 Dec: empty.
+- All other open items were re-checked against the Decisions Log and Eran Decisions by Topic (new decisions at 21:08, 22:03–22:43 and 23:06). None of them closes or moots another item.
+- OI-BIGGERPOCKETS untouched.
+
 Verification 2026-12-02 13:15 Israel (midday brain sync). No transcript-reading tool (memory.searchTranscripts / readTranscript) was exposed to this run, so the Grok Bot and teammate transcripts were not searched. Fallback sources: vault commits since 1 Dec 23:25, /home/box/shared since 23:25, agent-rules and deal-engine git (nothing new), and deals@ Gmail, the deals calendar and GitHub (read only).
 - Closed: none. Staled: none.
 - New: OI-STEELE-TERMS-0212, OI-GOODPOT-0212.
@@ -76,6 +84,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-25 23:25 sync: 21:05 run log shows the widened watch auto-enrolled new outreach (C21 Scheetz Faulkner/Laughner) and caught non-trip replies (Briana Lomax, Keenan), but did not yet log Paul Scherrer's 22:00 reply (arrived after the run). Whether the routine prompt was updated per the 11:20 gaps is unclear from files; left open.
 - 2026-11-29 23:17 evening sync: [verified log] new routine "Indy outreach replies watch (until Dec 1)" (16/19/22/01 IST, 33 contacts) runs alongside; broker-replies-log.md got the 21:05 Trent entry and the 29 Nov outreach inventory. C-4 stop-reporting messages still unconfirmed. Left open.
 
+- 2026-12-02 23:16 sync: Eran 21:08 "תשאיר מעקב". The Indy outreach replies watch now runs with no end date (4 checks a day). Its 21:52 run found no new replies, and the check is now a saved script. C-4 stop-reporting messages are still unconfirmed, so this stays open.
 ### OI-NOLAN-CALL — Tal / Nolan call
 - Owner agent: Grok Bot (coordinate only; Tal calls)
 - Status: waiting-owner
@@ -182,6 +191,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
   - No meeting outcomes in mail or files yet. Calendar empty. Left open.
 - 2026-12-02 13:15 sync: [verified email] Steele had a call with Tal on Tue (his 03:05 Israel mail) and sent buyer-agency terms (→ OI-STEELE-TERMS-0212). He proposes Hartman at 2 PM ET today, then Iowa. Zac is Wed 9:00 ET (today). No meeting outcomes in mail or files yet. Calendar empty. Left open.
 
+- 2026-12-02 23:16 sync: Tal (deals@, 14:35 Israel) asked Zac to move the Wed meeting to 9:30. Whether the meetings happened is not recorded.
 ### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
 - Owner agent: Deal Analysis
 - Status: waiting-owner
@@ -290,6 +300,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-27 23:19 sync: [verified email] deals@ (signed Eran) replied 14:05 Israel (msg 1a21ce540a0675b6): yes to assigned contracts; send address/price/photos/condition; 8-day close judged per deal. Now waiting on Terrance (no reply by 23:19). Left open (waiting on Terrance).
 - 2026-11-28 13:30 sync: no reply from Terrance in deals@ since 27 Nov 14:05. Left open.
 
+- 2026-12-02 23:16 sync: Terrance replied 15:41 Israel confirming price and permission to share address/photos/condition, and offers a buyer disclosure agreement. No reply from us yet; needs Eran.
 ### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
 - Owner agent: Grok Bot
 - Status: waiting-owner
@@ -403,6 +414,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-01 23:25 evening sync: the watch window ends tonight (end of 1 Dec). The 21:10 run found no new 29 Nov-batch replies (its new replies belong to the 1 Dec rounds, now in OI-NEWCONTACTS-0112). Left open until the final watch run is logged.
 
 
+- 2026-12-02 23:16 sync: the 21:52 watch run found no new replies or bounces on the 33 threads (only Jonathan Morgan and Bob Williams, already logged). The watch continues with no end date (Eran 21:08).
 ### OI-SPANN-ETC-2911 — Questions to the 4 owner-picked properties
 - Owner agent: Grok Bot / Tal (Eran decides what to ask)
 - Status: open
@@ -451,6 +463,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
   - New Indy deal [[3457 N Hartman Dr]]: לא עוברת; trial MAO $75,200 and 3/2 trial $86,000. On Urgent Indy (one-time). Walkthrough today 2 PM ET; **offer deadline Thu 3 Dec 2 PM ET (21:00 Israel)**.
   - No offer emails from deals@. Left open.
 
+- 2026-12-02 23:16 sync: 1618 Iowa re-analyzed and site deal 5c2e06f6 overwritten 22:47 (Eran approved 22:40); doesn't pass at ask. Jessica asked about the $65k offer (see OI-1618-OFFER-0212).
 ### OI-BATCH2-REPLIES-3011 — Replies to the 169 batch-2 outreach emails (30 Nov)
 - Owner agent: Deal Inbox & Outreach (log: Grok Bot reply watch)
 - Status: open
@@ -491,6 +504,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes (answer)
 - Source: Grok Bot chat 12:39; `/workspace/agent-system-docs/hs-agent-system-knowledge.md`; [[Conductor Agent System Plan]]
 
+- 2026-12-02 23:16 sync: full-bath part: Eran 22:12 said check real Indy paired sales first. The research (/home/box/shared/research/indy-bath-paired-sales-2026-12.md) found about $20k for 1→2 baths, which matches the engine and is 2–3 times comp-adjustments.md. agent-rules 565aa21 marks the bath-adjustment change as not approved. Waiting for Eran to choose; the expense % part is still open.
 ### OI-URGENT-RULE-0112 — Does the "Urgent Indy Deals" rule (30 Nov 20:11) still apply?
 - Owner agent: Grok Bot
 - Status: waiting-owner
@@ -537,6 +551,22 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-02/` (3457-n-hartman-dr.md, 2116-n-arlington-ave.md)
 
+
+### OI-JVFEE-0212 — JV partner fee as a deal expense in the site calculator
+- Owner agent: Grok Bot (cloud agent bc-630cb619)
+- Status: in-progress
+- Updated: 2026-12-02 23:16
+- Next action: wait for the site-only PR in hs-hold/hsdeals-claude-code. Then Deal Analysis asks Eran in its chat whether to merge. No merge or deploy without his approval, and the engine is not touched.
+- Needs owner approval: yes (merge)
+- Source: Deal Analysis handoff 23:09; Grok Bot chat 23:10; https://cursor.com/agents/bc-630cb619-cef4-5073-b04b-c1eefa8b367c
+
+### OI-1618-OFFER-0212 — 1618 Iowa: reply to Jessica on the $65k offer; contractor bid decides
+- Owner agent: Grok Bot / Tal
+- Status: waiting-owner
+- Updated: 2026-12-02 23:16
+- Next action: Eran or Tal decides the reply to Jessica Bischoff (20:31 email). The re-analysis says $65k doesn't pass at the $90k contractor rehab but passes at our $63.5k itemized rehab; the flip passes at rehab ≤ $72,625. A written contractor bid settles it. Any email needs Eran's approval.
+- Needs owner approval: yes
+- Source: deals@ thread "Re: Coming to Indy, and we're buying" (msg 1a23806ce3840f3c); /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-reanalysis/1618-iowa-reanalysis.md
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).
 

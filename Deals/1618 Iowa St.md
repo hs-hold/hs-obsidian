@@ -41,3 +41,13 @@ Full note: `/home/box/shared/indy-trip/1618-iowa-market-adu-2026-12-02.md`. Rese
 - **Options:** use variance to waive owner-occupancy about $579 + $29 per extra variance (2022 fee table), 35-day filing, a few months, uncertain (Otterbein granted 3-0 on 2026-09-15, but staff called it unique). Duplex and Multi-Unit do not fit a 33 ft lot (need 35-60 ft). D-8 rezoning ($479) does not remove owner-occupancy. Cleanest: the owner lives in one unit.
 - **Rents (asking, as of 2026-12-02):** the analyzer's 2/1 of $1,098 is on point for the as-is house (1630 Iowa $1,095, 1529 Draper $1,100). A renovated 2/1 is about $1,200-$1,350 (estimate). 3/1 about $1,200-$1,700. A 400-480 sf ADU about $850-$1,100, midpoint $950 (estimate from small 1BR proxies; no real ADU leases found).
 - Owner-facing doc (2 Dec 13:15 sync): Drive עסקאות, "1618 Iowa St — שוק 46203, כללי ADU ושכירות (2.12.2026)" (https://docs.google.com/document/d/1VCUVIB5PIiQG4uMu-uDxwQR7MB5cpQqr0kqhe6_PSXg/edit).
+
+
+## Update 2026-12-02 evening (23:16 brain sync)
+- Full re-analysis with the 3 new skills ([[Deal Analysis]] 22:22): **לא עוברת** at the $90k ask. Main site fields are the 3/2 above-grade plan at Eran's $90k contractor rehab: ARV $202,687 (grade C, 4 comps ≤3.4 months old, adjusted range $171,407–$209,506, 18.8% spread with no cap), rent $1,500 (asking-based: 6 asking, 1 leased at 1718 Thaddeus). MAOs: official $48,300, $15k-profit $61,500, trial $50,700, BRRRR $50,600. At $65k: flip profit $11,145, so it doesn't pass.
+- Our itemized rehab $63,493 (2nd bath = split of the existing bath, $12,553; bedroom framing not priced): official MAO $73,700, and at $65k everything passes (profit $39,910). A written contractor bid decides it: the flip passes at rehab ≤ $72,625.
+- Eran 22:43: the 2nd bath is a split of the existing large bath, included in the $90k.
+- Site deal 5c2e06f6 overwritten 22:47 with Eran's approval (22:40). Diff: /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-reanalysis/raw/field_diff.json. The site keeps a manual $1,300 rent override.
+- $8,000 JV partner fee (Eran 23:06): official MAO $41,200, trial $43,500, BRRRR $43,400; at $65k profit $3,145. File: /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-jv-fee/1618-iowa-jv-fee.md. A site calculator change is being prepared (OI-JVFEE-0212).
+- [[Jessica Bischoff]] 20:31 asked Tal for an update on the $65k offer (OI-1618-OFFER-0212).
+- Property managers near the deal: /home/box/shared/indy-trip/property-managers-46203.md

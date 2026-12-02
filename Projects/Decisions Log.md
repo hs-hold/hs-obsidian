@@ -201,3 +201,11 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 07:56 (Eran) [decision, verified file]: [[3457 N Hartman Dr]]: "analyze and upload". Posted 08:11 to existing site deal 03b469b0 (regular list). Source: `/home/box/shared/deal-outcomes/analyses/2026-12-02/3457-n-hartman-dr/3457-n-hartman-dr.post_result.json`.
 - 08:19 (Eran) [decision, verified file]: one-time approval to also put Hartman on Urgent Indy Deals, "No standing rule". Re-posted 08:20 with manualRequest. Source: `3457-n-hartman-dr.urgent-indy.post_result.json`. This is the second one-time exception (after 1618 Iowa on 1 Dec 18:32). The standing-rule question stays open (OI-URGENT-RULE-0112).
 - 10:00 (Eran, via Grok Bot) [decision, verified vault 4baa1f5]: [[1606 Ringgold Ave]]: "אני צריך גם ניתוח". Full re-analysis done; site deal 8fe01409 updated 10:08.
+
+## 2026-12-02 evening (Grok Bot chat; added by the 23:16 brain sync)
+- 21:08 (Eran) [decision]: "תשאיר מעקב": keep the Indy outreach replies watch running with no end date. Source: Grok Bot chat t1132u.
+- 22:03 / 22:10 (Eran) [decision]: Skill Hunter finds skills for the Deal Analysis agent (appraiser-grade ARV, US deal analysis); all 3 proposed skills approved and installed. agent-rules 565aa21 sets the order: kill test, sqft, ARV reconciliation, kill test again. Source: Grok Bot chat t1136u, t1137s4758.
+- 22:11 (Eran) [decision]: rent comps labeled ASKING or LEASED with source, leased favored; a spread above 15% can be legitimate and is judged by a skill, no hard cap. Source: agent-rules 071ba39.
+- 22:12 (Eran) [decision]: the extra-bath adjustment value must first be checked against real Indy paired sales (research says ~$20k; rules not changed yet). Source: Grok Bot chat t1138s4769.
+- 22:40 (Eran) [decision]: approved overwriting all 1618 Iowa site fields with the re-analysis numbers. Posted 22:47. Source: Grok Bot chat t1148u.
+- 23:06–23:09 (Eran, Deal Analysis chat, relayed) [decision]: a JV partner fee is a transaction expense, including in the site calculation. Source: Deal Analysis handoff 23:09.

@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-02 13:19 Asia/Jerusalem from commit 4baa1f5 2026-12-02 10:09 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-02 23:19 Asia/Jerusalem from commit 1ad18ee 2026-12-02 19:18 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
@@ -16,8 +16,8 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Open: Register the 5 grok-trestle skills with all bots
 - Open: Owner: connect Obsidian desktop/mobile via Obsidian Git (guide section 4)
 - Open: Get the owner's answer on the 7 skill proposals and the two Avon queue items.
-- Recent ([[2026-12-01]]): (Grok Bot) daily funnel 07:55–08:18 → `deal-analysis-handoff-2026-12-01-funnel.md`; 09:05 broker reply watch logged 9 items in `indy-trip/broker-replies-log.md`; `indy-trip/do-not-contact.md` updated 09:01.
-- Recent ([[2026-12-02]]): (Grok Bot) daily funnel → `deal-analysis-handoff-2026-12-02-funnel.md` (46123 two items; 46142 zero; 46140 timeout). Reported Steele's terms at 08:56 and the Hartman analysis [reported, Indy MR log].
+- Recent ([[2026-12-02]]): (Grok Bot executor 22:26) [verified file] Real Indy paired sales (3,187 renovated MLS sales, 24 zips, Dec 2025–Dec 2026): an extra full bath (1→2) is worth about $20k. That matches the engine's flat $20k …
+- Recent ([[2026-12-02]]): (Grok Bot executor 21:40) Property managers near 1618 Iowa (46203), phones re-checked: /home/box/shared/indy-trip/property-managers-46203.md (also see [[Indy Property Managers]]). Nobody was contacted.
 - Last activity seen in vault: 2026-12-02
 ### Deal Analysis — [[Deal Analysis]]
 - Role: Deal analysis bot.
@@ -26,7 +26,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rule: Tell the owner whenever Deal Analysis data is not fully certain or is hard to obtain, so he can compromise and still get the data (owner, 2026-11-13).
 - Rule: Deep micro-location check (owner, 2026-11-17): when a deal shows high potential, [[Deal Analysis]] investigates the micro-area in depth before the verdict: which side of the highway or creek it is on, comps from the …
 - Rule: Grok Deals shows only deals Deal Analysis has reviewed, at high quality: comps with notes, rehab breakdown, verdict, each comp's real time-to-sell, and whether it crosses a highway (owner, 2026-11-11).
-- Latest log (2026-12-02 (sync 13:15; from /home/box/shared and vault …): Daily funnel: [[2026-12-02 Avon funnel 46123 (2)]], both לא עוברים. Calibration added 3742 Payton Ave (pending_owner).
+- Latest log (2026-12-02 evening (sync 23:16; from Grok Bot chat and …): Required skills on every analysis, in this order (agent-rules 565aa21, owner-approved 22:10): deal-kill-test-and-sensitivity, subject-and-comp-sqft-reconciliation, arv-sales-comparison-reconciliation, then the kill test again. Not approved: the prc.py fix, a hard 15%-spread cap, and a …
 - Last activity seen in vault: 2026-12-02
 ### Atlanta Market Research — [[Atlanta Market Research]]
 - Role: Market research analyst.
@@ -190,6 +190,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Notes added: OI-URGENT-RULE-0112, OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-DAILY-SEARCH-INTERRUPT, OI-NEWCONTACTS-0112. — [[2026-12-02]]
 - Closed: none. Staled: none. See [[Open Items]]. — [[2026-12-02]]
 - Drive: 2 owner docs in עסקאות and a raw zip archived (see [[Drive Library]]). — [[2026-12-02]]
+- New: OI-JVFEE-0212, OI-1618-OFFER-0212. See [[Open Items]]. — [[2026-12-02]]
 - New: OI-GOODPOT-0112, OI-EVE-SCREEN-0112, OI-MITTHOEFER-0112. Notes added to OI-URGENT-INDY-3011 (Chester deadline today 19:00 Israel), OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-BATCH2-REPLIES-3011 … — [[2026-12-01]]
 - Drive: 2 owner-facing Google Docs in עסקאות + raw zip archived (see [[Drive Library]]). — [[2026-12-01]]
 - New: OI-URGENT-RULE-0112 and OI-NEWCONTACTS-0112. — [[2026-12-01]]
@@ -261,15 +262,29 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - D: 07:56 [decision, verified file]: Eran on [[3457 N Hartman Dr]]: "analyze and upload". Deal Analysis posted it at 08:11 to existing site deal `03b469b0` (regular list). Source …
 - D: 08:19 [decision, verified file]: one-time owner approval to also put Hartman on Urgent Indy Deals, "No standing rule". Re-POST at 08:20 with manualRequest true, HTTP 200. Source …
 - D: 10:00 [decision, verified vault 4baa1f5]: Eran on [[1606 Ringgold Ave]]: "אני צריך גם ניתוח" (relayed by Grok Bot). Full re-analysis done; site deal `8fe01409` updated.
+- D: 21:08 [decision] Eran: "תשאיר מעקב". The Indy outreach replies watch (33 contacts from 29 Nov) keeps running with no end date (Grok Bot removed the Dec 1 deadline and resumed it).
+- D: 22:03 [decision] Eran: the deal analyzer doesn't estimate ARV like a professional appraiser. He sent [[Skill Hunter]] to find skills that make it the most accurate US deal analyzer. 22:10: approved …
+- D: 22:11 [decision] Every rent comp is labeled ASKING or LEASED with its source, and leased comps are favored (agent-rules 071ba39). A comp spread above 15% can be legitimate, so a skill judges it; no …
+- D: 22:12 [decision] The value of an extra bathroom in comp adjustments must first be checked against real Indianapolis paired sales.
+- D: 22:13 [decision] Re-check [[1618 Iowa St]] to the most accurate number possible. 22:40: approved overwriting all 1618 site fields with the new numbers.
+- D: 22:43 [info from owner] 1618 Iowa: the 2nd bath comes from splitting the existing large bath (plumbing on both sides), so the $90k contractor rehab already includes it, not at full price.
+- D: 23:06–23:09 [decision] (Eran in Deal Analysis chat, relayed): a JV partner fee (e.g. $8,000 he takes) is a transaction expense, and the site calculation must count it too.
 - C: ([[Deal Analysis]] 08:11) [verified file] [[3457 N Hartman Dr]] (46226, IWB, also forwarded by Steele) לא עוברת at $94,900 or at 15% off.; ARV $165,900 (3 comps within 3 months). Rent $1,648. Rehab …
 - C: ([[Deal Analysis]] 08:18) [verified file] [[2116 N Arlington Ave]] (46218, IWB $99,900) לא עוברת: ARV $119,600 (very low confidence), rehab mid $74,300, trial MAO $11,000 (89% off). goodPotential is …
 - C: ([[Deal Analysis]] 10:08) [verified file] [[1606 Ringgold Ave]] לא עוברת at $229,900 or at 15% off.; ARV $314,800 (low confidence). Rent $2,675.; MAOs: $15k flip $208,300 (9.4% off), official …
 - C: ([[Deal Analysis]], daily funnel) [verified file] Avon 46123: [[2026-12-02 Avon funnel 46123 (2)]], 708 Caesar Ct ($515k) and 372 Foxboro Dr ($739k). Both לא עוברים, neither has goodPotential, and …
 - C: ([[Indianapolis Market Research]] 01:36) [verified file] [[1618 Iowa St]] market/ADU/rents:; Market: 46203 is balanced and softening (MOS 5.6, DOM 37).; ADU: a garage ADU is allowed by right, but the …
+- C: ([[Deal Analysis]] 22:22/22:47) [verified file] [[1618 Iowa St]] full re-analysis with the 3 new skills: לא עוברת at the $90k ask or at $65k on Eran's $90k rehab. Main site fields (3/2 above grade …
+- C: ([[Deal Analysis]] ~23:15) [verified file] 1618 Iowa with an $8,000 JV fee: official MAO $41,200, $15k $54,500, trial $43,500, BRRRR $43,400; at $65k flip profit $3,145. Applies to this deal only …
+- C: (Grok Bot executor 22:26) [verified file] Real Indy paired sales (3,187 renovated MLS sales, 24 zips, Dec 2025–Dec 2026): an extra full bath (1→2) is worth about $20k. That matches the engine's flat …
+- C: (Grok Bot executor 21:40) Property managers near 1618 Iowa (46203), phones re-checked: /home/box/shared/indy-trip/property-managers-46203.md (also see [[Indy Property Managers]]). Nobody was …
 - A: ([[Deal Inbox]]) 08:00 scan → `deal-outcomes/deal-analysis-handoff-2026-12-02.md` (Hartman URGENT, Arlington; FYI 2906 Horse Shoe 4th source $119k). Reported to the owner at 08:04 [reported, Indy MR …
 - A: (Grok Bot) daily funnel → `deal-analysis-handoff-2026-12-02-funnel.md` (46123 two items; 46142 zero; 46140 timeout). Reported Steele's terms at 08:56 and the Hartman analysis [reported, Indy MR log].
 - A: ([[Indianapolis Market Research]]) 09:55 replies watch: nothing new to re-report. Logged IWB Edgewood, Martinsville, Arlington, Hartman (c0553bd).
 - A: ([[Deal Analysis]]) calibration: added 3742 Payton Ave (pending_owner).
+- A: [[Grok Bot]]: launched a site-only cloud agent (23:10) so the site calculator counts the JV partner fee as a deal expense. No PR yet; merging needs Eran's approval.
+- A: RapidAPI watch 09:04: 199 calls used of 6,000 (resets 27 Dec); zillow_search 134 calls on 29 Nov.
+- A: Indy outreach replies watch 21:52: no new replies or bounces on the 33 threads. Its check is now a saved script.
 ### [[2026-12-01]]
 - D: [reported] 1 Dec (Eran, relayed via [[Eve Offer Replies]] handoff "Requested by: Eran"): send every Eve campaign property with a substantive broker reply (19) to [[Deal Analysis]] for a screen → …
 - D: 16:12: Eran approved 31 new-contact intro emails (21 agents, 10 contractors) for Tal's trip [verified log `indy-trip/broker-replies-log.md`]. ~17:58: approved round 2, 28 emails (19 agents, 9 …

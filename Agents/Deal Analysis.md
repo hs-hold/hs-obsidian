@@ -92,3 +92,8 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - [[3457 N Hartman Dr]]: full analysis, לא עוברת. Posted 08:11 (regular list) and re-posted 08:20 to Urgent Indy (one-time owner OK at 08:19). goodPotential yes.
 - [[2116 N Arlington Ave]]: לא עוברת, not posted (abeac9e). [[1606 Ringgold Ave]]: full re-analysis at Eran's request, לא עוברת, site 8fe01409 updated (4baa1f5, a local commit pushed by this sync).
 - Daily funnel: [[2026-12-02 Avon funnel 46123 (2)]], both לא עוברים. Calibration added 3742 Payton Ave (pending_owner).
+
+### 2026-12-02 evening (sync 23:16; from Grok Bot chat and agent-rules git)
+- Required skills on every analysis, in this order (agent-rules 565aa21, owner-approved 22:10): deal-kill-test-and-sensitivity, subject-and-comp-sqft-reconciliation, arv-sales-comparison-reconciliation, then the kill test again. Not approved: the prc.py fix, a hard 15%-spread cap, and a bath-adjustment change.
+- Rent comps labeled ASKING or LEASED, leased favored (071ba39).
+- 1618 Iowa re-analysis posted 22:47; JV-fee ($8,000) recompute for 1618 only.
