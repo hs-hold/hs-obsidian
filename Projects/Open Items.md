@@ -2,10 +2,17 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-03 13:22 Israel (midday brain sync). No transcript-reading tool (memory searchTranscripts / readTranscript) was exposed to this run, so the Grok Bot and teammate transcripts were not searched. Fallback: vault commits since 23:16 (a32ff3b), /home/box/shared since 23:16, and deals@ / deals calendar / GitHub (read only).
+- Closed: OI-JVFEE-0212 (PR #410 482050cd merged 2 Dec 23:25, PR #411 457e8b60 merged 23:39 Israel). Staled: OI-INDY-TUE-MEETINGS (1–2 Dec meeting dates passed, trip over; outcomes not recorded).
+- New: OI-RINGGOLD-0312.
+- Notes added: OI-C-WATCH, OI-1618-OFFER-0212, OI-ATL-ENDBUYER-2611, OI-BATCH2-REPLIES-3011, OI-PAUL-SCHERRER, OI-DAILY-SEARCH-INTERRUPT.
+- Deals calendar 2–12 Dec: empty. Other open items re-checked against Decisions Log and Eran Decisions by Topic (no new decisions since 2 Dec 23:06); none closes or moots another item.
+- OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-02 23:16 Israel (evening brain sync). The Grok Bot chat since 13:15 was read. All 8 teammate transcripts were refused ("Only your own transcript is readable here"). Fallback: vault commits, /home/box/shared since 13:10, agent-rules git (071ba39, 565aa21), and deals@ / deals calendar / GitHub (read only).
 - Closed: none. Staled: none.
@@ -76,7 +83,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-C-WATCH — Widen and verify the Indy broker reply watch
 - Owner agent: Grok Bot
 - Status: waiting-verification
-- Updated: 2026-11-25 11:20
+- Updated: 2026-12-03 13:22
 - Next action: coordinator already applied the widened watch prompt (old prompt + schedule snapshotted under `/home/box/shared/backups/2026-11-23/routine-snapshots/`; schedule unchanged 09/15/21). Eight "send now" specialist messages were sent (priority false); Deal Inbox and Indy Research were told to keep reporting until verification. A read-only dry run of checklist items 1–9 on 23 Nov 14:15 Israel **passed** (report: `artifacts/e-watch-verification-dry-run-2026-11-23.md`). No A/B/C subject gap. C-4 stop-reporting messages are still **not** sent — coordinator sends them after accepting this dry run, then watches one cycle for duplicate reports. Do not disturb the Steele 16:00 send or the Nolan 18:00 call.
 - Needs owner approval: no
 - Source: `/home/box/shared/indy-trip/broker-replies-log.md`; artifacts in `/home/box/shared/backups/2026-11-23/artifacts/`
@@ -85,6 +92,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-29 23:17 evening sync: [verified log] new routine "Indy outreach replies watch (until Dec 1)" (16/19/22/01 IST, 33 contacts) runs alongside; broker-replies-log.md got the 21:05 Trent entry and the 29 Nov outreach inventory. C-4 stop-reporting messages still unconfirmed. Left open.
 
 - 2026-12-02 23:16 sync: Eran 21:08 "תשאיר מעקב". The Indy outreach replies watch now runs with no end date (4 checks a day). Its 21:52 run found no new replies, and the check is now a saved script. C-4 stop-reporting messages are still unconfirmed, so this stays open.
+- 2026-12-03 13:22 sync: [verified a32ff3b] the separate "Indy meeting replies watch" (indy-range-replies-watch) was paused 09:52 after a final summary; Eran can delete it from his routines. The outreach watch (no end date) continues. C-4 still unconfirmed; left open.
+
 ### OI-NOLAN-CALL — Tal / Nolan call
 - Owner agent: Grok Bot (coordinate only; Tal calls)
 - Status: waiting-owner
@@ -169,8 +178,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ### OI-INDY-TUE-MEETINGS — Tue 1 Dec Indy meetings (Zac 9:00, Steele 10:00)
 - Owner agent: Grok Bot
-- Status: waiting-owner
-- Updated: 2026-11-30 13:25
+- Status: stale
+- Updated: 2026-12-03 13:22
 - Next action: Steele proposes Tue 1 Dec 10:00 ET (17:00 Israel), no place; Zac Canull offers coffee Tue 9:00/9:30 ET; Cole moved to LIV Indy (colecooper@livindyrealty.com). Owner 21:05: "דואגים להכל, אל תענה לאף אחד כרגע" — no replies/drafts until the owner says. 24 Nov: Steele (23:18 Israel, 23 Nov) forwarded Tal's intro to local wholesalers and recommended the Invest With Ben opt-in list; Cole Cooper intro sent from deals@ 00:21 Israel 24 Nov (awaiting reply). Hold still in force; no replies drafted.
 - Needs owner approval: yes
 - Source: broker-replies-log.md (21:05 run); [[Steele Kruzel]]; [[Indy Brokers]]; [[Invest With Ben]]
@@ -192,6 +201,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-02 13:15 sync: [verified email] Steele had a call with Tal on Tue (his 03:05 Israel mail) and sent buyer-agency terms (→ OI-STEELE-TERMS-0212). He proposes Hartman at 2 PM ET today, then Iowa. Zac is Wed 9:00 ET (today). No meeting outcomes in mail or files yet. Calendar empty. Left open.
 
 - 2026-12-02 23:16 sync: Tal (deals@, 14:35 Israel) asked Zac to move the Wed meeting to 9:30. Whether the meetings happened is not recorded.
+- [stale] 2026-12-03 13:22 sync: the 1–2 Dec meeting dates passed and the trip ended (return Thu 3 Dec, OI-TRIP-FLIGHTS); Indy MR closed its meeting-replies watch at 09:52 (a32ff3b). Meeting outcomes (Zac, Steele) are not recorded anywhere; follow-ups live in OI-STEELE-TERMS-0212.
+
 ### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
 - Owner agent: Deal Analysis
 - Status: waiting-owner
@@ -251,7 +262,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-PAUL-SCHERRER — Call with Paul Scherrer (Indy broker, GPC intro)
 - Owner agent: Grok Bot (track only)
 - Status: open
-- Updated: 2026-11-28 13:30
+- Updated: 2026-12-03 13:22
 - Next action: Eran asked Paul (00:06 Israel) for a call from 10:00 AM EST 25 Nov (17:00 Israel). No reply and no calendar event as of 13:20 Israel. Watch the thread 1a20eaab39ad7504 and report Paul's reply to the owner (Tal-intro rule). Do not reply without owner say-so.
 - Needs owner approval: yes for any reply
 - Source: [[Paul Scherrer]]; broker-replies-log.md 11:20 audit
@@ -265,7 +276,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-29 23:17 evening sync: Paul counted among the 4 brokers who replied (owner question 18:06); no new Paul mail in deals@ 29 Nov, no calendar event. Left open.
 - 2026-12-01 13:15 midday sync: [verified email] meeting set — Tue 1 Dec 12:30 PM ET (19:30 Israel) at his office, 1425 E 86th St Suite 200 (msg 1a22e90335305738). Left open until it takes place (close with the meeting outcome).
 - 2026-12-01 23:25 evening sync: [verified email] Tal asked Paul at 16:04 Israel to meet at 12:00 instead of 12:30 ET (msg 1a23259fff2314e3). No reply in the thread and no outcome reported. Left open (close it with the meeting outcome).
-
+- 2026-12-03 13:22 sync: no meeting outcome in mail or files; trip over. Left open (unclear whether the 1 Dec meeting happened).
 
 ### OI-FRANKLIN-60K — 303 N Franklin Rd ~$60k number sent to IWB
 - Owner agent: Deal Inbox
@@ -292,7 +303,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-ATL-ENDBUYER-2611 — Atlanta end-buyer / 8-day close inquiry (Terrance Shelton)
 - Owner agent: Deal Inbox
 - Status: open
-- Updated: 2026-11-28 13:30
+- Updated: 2026-12-03 13:22
 - Next action: [verified email] 21:33 Israel, Terrance Shelton (Support and Management Services, acquisitionsinspired@gmail.com, msg 1a21958fe29260cc) asks whether we would buy an Atlanta SFR as end buyer from someone who already has it under contract, and whether we can fund and close in 8 calendar days and what is needed upfront. No property named. Route to Deal Inbox; owner decides whether/how to answer. Nothing sent.
 - Needs owner approval: yes (any reply)
 - Source: deals@ Gmail; [[Terrance Shelton]]
@@ -301,6 +312,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-28 13:30 sync: no reply from Terrance in deals@ since 27 Nov 14:05. Left open.
 
 - 2026-12-02 23:16 sync: Terrance replied 15:41 Israel confirming price and permission to share address/photos/condition, and offers a buyer disclosure agreement. No reply from us yet; needs Eran.
+- 2026-12-03 13:22 sync: still no reply from us to Terrance's 2 Dec 15:41 email. Left open.
+
 ### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
 - Owner agent: Grok Bot
 - Status: waiting-owner
@@ -334,7 +347,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-DAILY-SEARCH-INTERRUPT — 'Daily deal search 8:00' routine interrupted 2 days running
 - Owner agent: Grok Bot
 - Status: open
-- Updated: 2026-11-30 13:25
+- Updated: 2026-12-03 13:22
 - Next action: [verified] the 'Daily deal search 8:00' routine was interrupted on 26 Nov and again ~08:00 on 27 Nov. Both times an executor finished the search by hand. Find the cause (timeout/length/box rollback?) and fix it so the routine completes on its own. Watch the 28 Nov run.
 - Needs owner approval: no (fixing the routine itself); yes if the fix changes search scope
 - Source: Grok Bot chat transcript 27 Nov ~08:00 (read by the parent run); [[2026-11-27]]
@@ -345,6 +358,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-30 13:25 sync: [verified file] `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-11-30-funnel.md` (09:22): the 08:00 routine was marked failed after the pulls had run; Grok Bot continued manually. 46234 clean (11/11 batches, 0 passes). 46226 official screen stalled at batchesDone=2 of 7 (finishedAt null), finished via funnel-screen fallback (offsets 16–48 and 96–136; batchesTotal=7 undercounts the 138-row zip); 46237 pull returned "Signal timed out" (retry_later), not retried; next zip 46107 not pulled. Left open (stall + undercount are new).
 - 2026-12-01 13:15 midday sync: [verified file] 1 Dec run: 46107 clean (7/7 batches, 50 listings, 0 queued); 46113 clean (14/14, 112 listings, 5 queued → DA); 46112 retry_later (not pulled). Ingest GET 401 first, 200 after stripping the token file's trailing newline. Two 30 Nov rows (Campbell/Tiffany) left pending were returned again. Left open (46112 not pulled; pending-row hygiene).
 - 2026-12-02 13:15 sync: [verified file] 2 Dec run: 46123 screened 30/30 with 2 queued (both לא עוברים); 46142 screened 15/15 with 0 queued; **46140 timed out**. Source: `deal-analysis-handoff-2026-12-02-funnel.md`. Left open (timeouts continue).
+- 2026-12-03 13:22 sync: no 3 Dec funnel handoff on the box (last is deal-analysis-handoff-2026-12-02-funnel.md). Unclear whether the 08:00 run ran and wrote only to the site. Left open.
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
@@ -467,10 +481,11 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-BATCH2-REPLIES-3011 — Replies to the 169 batch-2 outreach emails (30 Nov)
 - Owner agent: Deal Inbox & Outreach (log: Grok Bot reply watch)
 - Status: open
-- Updated: 2026-11-30 23:20
+- Updated: 2026-12-03 13:22
 - Next action: report replies to Eran; replies only with his approval. So far [verified email]: Gulliver Lache ([[Grace Renovations (Gulliver Lache)]]) call 4:30 PM ET agreed; Kelly Glogoza / Glenn Bill Group (6353 Monitor MLS link); Elia Santiago (cash buyers list + 716 Edgemont Ave); DeVonte Harris (VIP buyers list); Josh Martin + Jake Purichia (agents); **Brian Harbert opted out — do not contact**; DealMachine pitch (low value). Josh Martin, DeVonte Harris (and Frank Pyle on the old thread) arrived after the 21:00 watch and are not yet in broker-replies-log.md. 14 bounces: do not resend.
 - Needs owner approval: yes for any reply
 - Source: `/home/box/shared/indy-trip/outreach-2026-11-30-batch2-sendlog.md`; `broker-replies-log.md` 21:00 entry
+- 2026-12-03 13:22 sync: [verified email] [[Chris Shephard]] (Shep Quality Construction GC) replied 2 Dec 00:02 Israel wanting a call; Tal replied 3 Dec 01:27 asking for tomorrow or Friday. Left open.
 
 ### OI-GOODPOT-0112 — Good-potential flags from 1 Dec daily funnel (46113): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
@@ -554,19 +569,30 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ### OI-JVFEE-0212 — JV partner fee as a deal expense in the site calculator
 - Owner agent: Grok Bot (cloud agent bc-630cb619)
-- Status: in-progress
-- Updated: 2026-12-02 23:16
+- Status: done
+- Updated: 2026-12-03 13:22
 - Next action: wait for the site-only PR in hs-hold/hsdeals-claude-code. Then Deal Analysis asks Eran in its chat whether to merge. No merge or deploy without his approval, and the engine is not touched.
 - Needs owner approval: yes (merge)
 - Source: Deal Analysis handoff 23:09; Grok Bot chat 23:10; https://cursor.com/agents/bc-630cb619-cef4-5073-b04b-c1eefa8b367c
+- 2026-12-03 13:22 sync: CLOSED. Evidence: [verified GitHub] PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 2026-12-02 23:25 Israel (482050cd); PR #411 "Show a saved JV partner fee in the flip total on any payout" merged 23:39 (457e8b60). Site-only. The owner's merge approval itself is not visible in the sources this run could read.
 
 ### OI-1618-OFFER-0212 — 1618 Iowa: reply to Jessica on the $65k offer; contractor bid decides
 - Owner agent: Grok Bot / Tal
 - Status: waiting-owner
-- Updated: 2026-12-02 23:16
+- Updated: 2026-12-03 13:22
 - Next action: Eran or Tal decides the reply to Jessica Bischoff (20:31 email). The re-analysis says $65k doesn't pass at the $90k contractor rehab but passes at our $63.5k itemized rehab; the flip passes at rehab ≤ $72,625. A written contractor bid settles it. Any email needs Eran's approval.
 - Needs owner approval: yes
 - Source: deals@ thread "Re: Coming to Indy, and we're buying" (msg 1a23806ce3840f3c); /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-reanalysis/1618-iowa-reanalysis.md
+- 2026-12-03 13:22 sync: no deals@ reply to Jessica since her 2 Dec 20:31 email. Left open.
+
+### OI-RINGGOLD-0312 — 1606 Ringgold: offer or pass (4/3, 5/3 checked)
+- Owner agent: Grok Bot / Deal Analysis (Eran, Tal decide)
+- Status: waiting-owner
+- Updated: 2026-12-03 13:22
+- Next action: Eran decides whether to offer. No layout passes at ask or 15% off. As-is 3/3 is the best flip (official MAO $191,800, $15k flip $208,300); 4/3 and 5/3 add no ARV. BRRRR upside needs a LEASED rent comp for 4–5 beds. Any offer email needs Eran's approval.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-03/1606-ringgold-4-3/1606-ringgold-4-3.md`, `.../1606-ringgold-5-3/1606-ringgold-5-3.md`; [[1606 Ringgold Ave]]
+
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).
 

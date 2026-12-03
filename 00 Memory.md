@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-02 23:19 Asia/Jerusalem from commit 1ad18ee 2026-12-02 19:18 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-03 13:26 Asia/Jerusalem from commit a32ff3b 2026-12-03 09:53 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
@@ -26,8 +26,8 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rule: Tell the owner whenever Deal Analysis data is not fully certain or is hard to obtain, so he can compromise and still get the data (owner, 2026-11-13).
 - Rule: Deep micro-location check (owner, 2026-11-17): when a deal shows high potential, [[Deal Analysis]] investigates the micro-area in depth before the verdict: which side of the highway or creek it is on, comps from the …
 - Rule: Grok Deals shows only deals Deal Analysis has reviewed, at high quality: comps with notes, rehab breakdown, verdict, each comp's real time-to-sell, and whether it crosses a highway (owner, 2026-11-11).
-- Latest log (2026-12-02 evening (sync 23:16; from Grok Bot chat and …): Required skills on every analysis, in this order (agent-rules 565aa21, owner-approved 22:10): deal-kill-test-and-sensitivity, subject-and-comp-sqft-reconciliation, arv-sales-comparison-reconciliation, then the kill test again. Not approved: the prc.py fix, a hard 15%-spread cap, and a …
-- Last activity seen in vault: 2026-12-02
+- Latest log (2026-12-03 (sync 13:22; from /home/box/shared)): JV fee on the site: PRs #410 (482050cd) and #411 (457e8b60) merged 2 Dec 23:25/23:39 Israel.
+- Last activity seen in vault: 2026-12-03
 ### Atlanta Market Research — [[Atlanta Market Research]]
 - Role: Market research analyst.
 - Job: Studies the metro Atlanta, Georgia housing market by zip code and identifies the zip codes most likely to produce deals that meet the owner's criteria: monthly rent at least 1% of total investment (purchase plus rehab), flip profit at least $30,000 after selling costs, and ROI at least 15% on total …
@@ -38,10 +38,10 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Role: Market research analyst.
 - Job: Studies the Indianapolis, Indiana housing market by zip code and identifies the zip codes most likely to produce deals that meet the owner's criteria: monthly rent at least 1% of total investment (purchase plus rehab), flip profit at least $30,000 after selling costs, and ROI at least 15% on total …
 - Rules/data: `/home/box/shared/indy-arv-adjustments.md`, `/home/box/shared/indy-trip/investor-agents.md`, `/home/box/shared/indy-trip/email-draft-tal-he.md`, `/home/box/shared/indy-trip/brokers-50.md`
-- Latest log (2026-12-02 ~09:55 — מעקב תשובות יומי (10:00 שעון ישראל)): אין פריטים חדשים שלא דווחו כבר. לא נשלחה ולא הוכנה טיוטת תשובה מכאן, ולא נשלחה הודעה נוספת בצ'אט הזה. פרנק פייל, תנאי סוכן הקונה של סטיל, ההעברה של Hartman, אישור ג'סיקה ל-Iowa, וזמינות של ג'ייק פוריצ'יה כבר ביומן המרכזי ודווחו לבעלים על ידי Deal Inbox (08:04) ו-Grok Bot. מיילי שיווק מ-Invest With …
+- Latest log (2026-12-03 ~09:52 — סיכום סופי ומחיקת מעקב התשובות): אחרי 2 בדצמבר נשלח לערן סיכום סופי אחד בעברית, לפי הוראת הרוטינה. לא נשלחה ולא הוכנה טיוטת תשובה מכאן. הרוטינה "Indy meeting replies watch" (indy-range-replies-watch) הושהתה; אי אפשר היה למחוק אותה בסיבוב הזה (רק הבעלים מוחק רוטינה לפי לוח זמנים). ערן יכול להסיר אותה מרשימת הרוטינות. בסיכום: אין …
 - Recent ([[2026-11-30]]): (Indianapolis Market Research) Researched emails for contractor ranks 16–30: 12/15 verified, and 3 have contact forms only (Blair Windows & Doors, Mr. Handyman of Avon/Brownsburg/Plainfield, Designer Remodeling and …
 - Recent ([[2026-11-30]]): (Indianapolis Market Research / deals@) contractor ranks 16–30 still not sent (no deals@ sent mail to those addresses; batch 2 excluded them as already-listed).
-- Last activity seen in vault: 2026-12-02
+- Last activity seen in vault: 2026-12-03
 ### Contract Desk — [[Contract Desk]]
 - Role: Contract review assistant.
 - Job: accept a real estate contract (PDF, image or pasted text) such as a purchase and sale agreement, wholesale assignment contract, addendum, lease, contractor agreement or lender document, review it, and flag anything that needs attention. Read PDFs with poppler-utils.
@@ -186,6 +186,10 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - 2026-11-17: A reminder was set for 20:00 Asia/Jerusalem to connect the bots; do not start the skill rollout until he confirms. ([[Obsidian Vault]])
 
 ## Open decisions / items (last 7 days + projects; unchecked only)
+- New: OI-RINGGOLD-0312 (offer or pass on 1606 Ringgold). — [[2026-12-03]]
+- Closed: OI-JVFEE-0212 (PRs #410/#411 merged). Staled: OI-INDY-TUE-MEETINGS (trip window over). — [[2026-12-03]]
+- Still waiting on Eran: reply to Jessica on 1618 Iowa $65k (OI-1618-OFFER-0212), Steele terms, Terrance reply, remove the paused Indy meeting-replies routine. — [[2026-12-03]]
+- Drive: 1 owner doc filed in עסקאות (see [[Drive Library]]). — [[2026-12-03]]
 - New: OI-STEELE-TERMS-0212, OI-GOODPOT-0212. — [[2026-12-02]]
 - Notes added: OI-URGENT-RULE-0112, OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-DAILY-SEARCH-INTERRUPT, OI-NEWCONTACTS-0112. — [[2026-12-02]]
 - Closed: none. Staled: none. See [[Open Items]]. — [[2026-12-02]]
@@ -213,10 +217,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Updated: OI-V3-RECHECK, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-SCREEN-QUALITY-2511, OI-1830-CHECKS, OI-INDY-TUE-MEETINGS. — [[2026-11-27]]
 - Closed: none. Staled: none. — [[2026-11-27]]
 - Updated: OI-SCREEN-QUALITY-2511 (PR #399, queue-gap root cause, questions a/b), OI-BUYBOX-REQ-2711 (Joel done; Rooted still unanswered), OI-ATL-ENDBUYER-2611 (reply sent; waiting on Terrance) … — [[2026-11-27]]
-- Staled: OI-SQ-MEETUP (event passed). Closed: none. — [[2026-11-26]]
-- New: OI-GOODPOT-2611 (confirm Eran got the State/Hamilton/Lilac good-potential reports), OI-FRANKLIN-60K, OI-ATL-COUNTERS-2611. — [[2026-11-26]]
-- Updated: OI-PAUL-SCHERRER, OI-OFFERS, OI-1830-CHECKS, OI-SITE-DISCOUNT-LABEL. — [[2026-11-26]]
-- Closed: none. Staled: none. New: OI-ATL-ENDBUYER-2611, OI-DEALSCORE-2611. Updated: OI-TRIP-FLIGHTS, OI-INDY-TUE-MEETINGS, OI-FRANKLIN-60K, OI-PAUL-SCHERRER, OI-SCREEN-QUALITY-2511 … — [[2026-11-26]]
 - Known gap: needs_comps and held are dead ends in practice: 85% of screened Indy listings (879 of 1,040) never get a decision. — [[Deal Pipeline - How It Works]]
 - Known gap: The screening ARV uses total sqft including basements, so ARV is inflated in basement zips. — [[Deal Pipeline - How It Works]]
 - Known gap: The SAFMR table is missing 18 of the 34 Indy zips, so those listings land in "held". — [[Deal Pipeline - How It Works]]
@@ -258,6 +258,16 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Confirm the twice-daily harvest routine is actually scheduled after this backfill — [[Obsidian Vault]]
 
 ## Key recent outcomes (last 7 days, newest first; D=decision, Owner=owner info, C=conclusion, H=happened, A=agent work)
+### [[2026-12-03]]
+- D: [verified GitHub] The 2 Dec 23:06 JV-fee decision is now live on the site: PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 23:25 (482050cd) and PR #411 "Show a saved JV …
+- Owner: 12:13 / 12:56 (Eran, via Grok Bot, per the Deal Analysis files): asked what happens to [[1606 Ringgold Ave]] as a 5/3 and as a 4/3.
+- C: ([[Deal Analysis]], ~12:30) [verified file] [[1606 Ringgold Ave]] 5/3 conversion (dining room + loft as bedrooms 4 and 5, baths unchanged), asked by Eran 12:13 "אם אני הופך אותו ל5/3?": לא עוברת at …
+- C: ([[Deal Analysis]], ~13:00) [verified file] [[1606 Ringgold Ave]] 4/3 conversion (dining room only), asked by Eran 12:56 "ואו זה 4/3": לא עוברת.; 4/3 (rent est. $2,450, rehab mid $36,917): official …
+- A: ([[Indianapolis Market Research]] 09:52) [verified a32ff3b + log] Final "Indy meeting replies watch" close-out: one Hebrew summary sent to Eran in its chat; routine (indy-range-replies-watch) paused …
+- A: (Broker-reply watch 08:55, broker-replies-log.md) [verified email] [[Chris Shephard]] (Shep Quality Construction, GC) replied 2 Dec 00:02 Israel wanting a call; Tal answered from deals@ 3 Dec 01:27 …
+- A: deals@ inbox since 23:16: new Atlanta pitches only (Keenan/GPC Mableton 3/2.5 and Lawrenceville 3/1.5 on 2 Dec; Onyekachi Lithonia 30058 $195k; Vlancia SW Atlanta 4/2 $195k; Sydney/supastar blasts …
+- A: No 3 Dec daily-funnel handoff file on the box as of 13:22 (last: deal-analysis-handoff-2026-12-02-funnel.md). [reported gap; the run may live only on the site]
+- A: Deals calendar 2–12 Dec: empty.
 ### [[2026-12-02]]
 - D: 07:56 [decision, verified file]: Eran on [[3457 N Hartman Dr]]: "analyze and upload". Deal Analysis posted it at 08:11 to existing site deal `03b469b0` (regular list). Source …
 - D: 08:19 [decision, verified file]: one-time owner approval to also put Hartman on Urgent Indy Deals, "No standing rule". Re-POST at 08:20 with manualRequest true, HTTP 200. Source …
@@ -422,32 +432,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - A: Drive: [אינדי 46208+46218 — 4 נכסים (27.11.2026)](https://docs.google.com/document/d/1K0xO0jdgv4fk-ve9zrB1KE6DfU8IXUdDKj98c2eJOF4/edit) in עסקאות; raw zip archived (see [[Drive Library]]).
 - A: Grok Bot: 14:42 cloud-agent build prompt → PR #399 (low_comps exception). 20:05 final 3-day screening-quality report; 20:36 queue-gap investigation. 21:05 broker-reply watch (Joel routed; Paul …
 - A: Drive (this sync): [דוח איכות הסינון — סופי 27.11.2026 + 8 בתים שלא נכנסו לתור](https://docs.google.com/document/d/1JKfn73pPXtIXYPJnpzi6MP_QL4dvDeiJ_Gy4zq-Zln0/edit) in דוחות ומחקר; raw build prompt …
-### [[2026-11-26]]
-- D: (25 Nov 23:45, deals@ sent, signed Eran) [verified email] [[Paul Scherrer]] call Fri 27 Nov morning; Tal takes it, 9:00–12:00 EST (16:00–19:00 Israel). Awaiting Paul's time.
-- D: (~09:18, via Deal Inbox) [reported] OK to analyze Atlanta deals [[2170 Lilac Ln]] and [[7080 Stone St]] despite Indy-only focus.
-- D: (09:18, deals@ sent) [verified email] [[303 N Franklin Rd]]: ~$60k number sent to Invest With Ben — supersedes the 25 Nov "ignore, no offer" (now [stale]).
-- D: (09:18, deals@ sent) [verified email] Buy box stated to [[Ben Bennett (Prophet Homes)]]: Indy main focus + select Atlanta zips (South DeKalb, Clayton, Stone Mountain/Lithonia); SFR 2–5BR ≤ $300k …
-- Owner: Buy box as written to a wholesaler (09:18, see Decisions). Tal is the person for broker calls (Paul Scherrer).
-- Owner: [verified email] (Tal → deals@, 23:11) Tal's flight: Mon 30 Nov LGA 17:05 → MDW → IND 23:30 ET (Tue 1 Dec 06:30 Israel). Return not in the email. See [[Indy Trip Nov 2026]].
-- C: [reported] (Deal Analysis ~09:33) [[2170 Lilac Ln]] (Decatur 30032, Keenan, ask $150k, claimed ARV $325k): REJECT; engine ARV $187.8k very low confidence; rehab MID $67.4k; MAO trial $77.6k (48% …
-- C: [reported] (Deal Analysis ~09:33) [[7080 Stone St]] (Lithonia 30058, Greenwood Fixers, ask $187k): REJECTED; no official ARV (0 gate comps); real above-grade maybe ~1,982 sf not 3,078; schools 2.0 …
-- C: [reported] (Deal Analysis, funnel) [[2026-11-26 Indy funnel 46201+46203 (4)]]: all 4 FAIL and POSTed rejected. goodPotential YES: [[2856 S State Ave]] (+$497/mo at $89k ask) and [[321 S Hamilton …
-- C: [reported] Deal Analysis data notes: ingest 400 on non-boolean schoolsCompare.sameSchools (fixed); Overpass endpoint down (mirror); Indy vacant/abandoned layer looks stale; local prc.py fix not …
-- C: [verified] PR #398 (site "Works with discount") still open; no PRs merged since 24 Nov.
-- C: [reported] (Grok Bot daily quality monitor, 20:02) Screening 26 Nov: 556 homes screened, 19 passed, 10 queued; 5-per-run cap left out 9 passes in 46203 (incl. high confidence 1713 Nelson Ave, 1527 …
-- C: [verified] PR #398 still open; no merges since 24 Nov. Deals calendar empty 26 Nov–8 Dec.
-- A: Deal Inbox (08:00 scan): 7080 Stone St + 2170 Lilac Ln → DealFlow + handoff (`deal-analysis-handoff-2026-11-26.md`); 546 N Luett Ave (IWB, 1 bed) reported, outside buy box. 09:18 sends: Franklin …
-- A: Daily funnel: 46201 + 46203 runs (5 + 5 queued) → Deal Analysis picked 4 (`deal-analysis-handoff-2026-11-26-funnel.md`).
-- A: Deal Analysis: 2 Atlanta + 4 Indy analyses, all POSTed rejected (~09:33 and funnel batch).
-- A: Indianapolis Market Research (09:54): meeting-replies watch — no meeting offers from groups A/B; logged 546 N Luett Ave (cb29447).
-- A: New contacts: [[Ben Bennett (Prophet Homes)]], [[Joseph Ramos (Greenwood Fixers)]].
-- A: Drive: 3 analysis docs filed in עסקאות + raw zip archived (see [[Drive Library]]).
-- A: 16:36 deals@ (Tal intro): C21 Scheetz staggered intros to Patricia Moura and Jennie Deckert ("Coming to Indy, and we're buying") — [[Indy Brokers]].
-- A: 17:09 deals@ (signed Tal): follow-up to [[Steele Kruzel]] on [[303 N Franklin Rd]] — ~$60k number, wholesaler approached.
-- A: 19:25 deals@ (signed Tal): follow-up to Zac Canull asking for a call before the Tue meeting — [[Indy Brokers]].
-- A: 21:33 inbound: [[Terrance Shelton]] asks if we would buy an Atlanta SFR as end buyer and close in 8 days (→ Deal Inbox, OI-ATL-ENDBUYER-2611).
-- A: No Paul Scherrer reply with a time; no IWB reply on Franklin.
-- A: Drive: filed the 26.11 screening-quality report (דוחות ומחקר), archived the 25.11 one, index line added ([[Drive Library]]).
 
 ## Where to look (folder map)
 [[00 Profile]] rules/criteria · [[Open Items]] tracker · [[Canonical Sources]] · [[Decisions Log]] · [[conventions]] · Agents/ bot logs · Projects/ project notes (pipeline: [[Deal Pipeline - How It Works]], criteria differences: [[Criteria Map]]) · Notes/Daily/ daily notes · Deals/ one note per property · Markets/ Atlanta + Indianapolis zip notes · Contacts/ · Meetings/ · Learning/ course notes · 00 Inbox/ · _system/ tooling. Box-only rules: `/home/box/shared/agent-rules/`. Outreach replies: `/home/box/shared/indy-trip/broker-replies-log.md`.

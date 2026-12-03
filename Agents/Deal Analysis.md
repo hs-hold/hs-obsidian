@@ -97,3 +97,7 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - Required skills on every analysis, in this order (agent-rules 565aa21, owner-approved 22:10): deal-kill-test-and-sensitivity, subject-and-comp-sqft-reconciliation, arv-sales-comparison-reconciliation, then the kill test again. Not approved: the prc.py fix, a hard 15%-spread cap, and a bath-adjustment change.
 - Rent comps labeled ASKING or LEASED, leased favored (071ba39).
 - 1618 Iowa re-analysis posted 22:47; JV-fee ($8,000) recompute for 1618 only.
+
+### 2026-12-03 (sync 13:22; from /home/box/shared)
+- [[1606 Ringgold Ave]] 5/3 (~12:30) and 4/3 (~13:00) conversion scenarios at Eran's request: all לא עוברים; flip MAO falls with each conversion (no ARV gain), BRRRR gain rests on asking rent only. Research only, site unchanged, engine unchanged.
+- JV fee on the site: PRs #410 (482050cd) and #411 (457e8b60) merged 2 Dec 23:25/23:39 Israel.

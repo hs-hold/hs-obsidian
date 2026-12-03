@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [project, drive]
 ---
 # Drive Library
@@ -118,3 +118,4 @@ When a bot produces something to store in Drive:
   - [1618 Iowa St — שוק 46203, כללי ADU ושכירות (2.12.2026)](https://docs.google.com/document/d/1VCUVIB5PIiQG4uMu-uDxwQR7MB5cpQqr0kqhe6_PSXg/edit)
   - Archive: `analyses-2026-12-02-raw.zip` in ניתוחי-עסקאות (file 1iQiDDufnuFlszaUqyxcMsVghF2N-TRVm). It holds md/json, the 2 handoffs and the funnel queue; no comps.json, images or raw scripts.
 - 2026-12-02 23:16: the evening sync filed 3 Google Docs: in עסקאות "1618 Iowa St — ניתוח מחדש מדויק + עמלת JV (2.12.2026)" (1FzmEyeLcul_K8wR1e9bactHtQwhITiD0BRhWqGtSWRQ), replacing the 1.12 full analysis (1XUVsJIiX_xN_JnEQET2K7hZfY71Z_7nu-suobYzo4Bk), which moved to the archive's ניתוחי-עסקאות; in דוחות ומחקר the Indy extra-bath paired-sales study (1hrpRI6KQ1iJgtSHzjPHnonYHoJmn9E0VMyvu0CFDF8k); in אנשי קשר the property managers near 1618 Iowa (1HJVCfiC5VRLu0MnvqaNjJFRO7lG0CxxJGmixe624Ua8). Added 3 index lines. Raw files stay on the box.
+- 2026-12-03 13:22 midday sync: filed 1 Google Doc in עסקאות, linked in the index: [1606 Ringgold Ave — תרחישי 4/3 ו-5/3 (3.12.2026) — לא עוברים](https://docs.google.com/document/d/1aHDo3gsCY6l2VMxvWUL5ZSCf5iEXCPGd4XKdDYODLqk/edit) (both scenario files combined, Hebrew summary on top). Nothing replaced or archived (the 2.12 multi-deal doc covers other deals too and stays). Raw files stay on the box. Nothing shared.

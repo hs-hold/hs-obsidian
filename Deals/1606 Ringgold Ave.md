@@ -8,7 +8,7 @@ status: rejected
 list_price: 229900
 source: "Broad Indy search 29 Nov evening (46203); site deal 8fe01409-14dc-41ef-b432-7be1e3b61973"
 created: 2026-11-29
-updated: 2026-12-02
+updated: 2026-12-03
 tags: [deal]
 ---
 # 1606 Ringgold Ave, Indianapolis, IN 46203
@@ -46,3 +46,11 @@ Market: [[Indianapolis]] · Zip: [[46203]] · Daily note: [[2026-11-29]]
     - 4/4: BRRRR $144,000 (37.4%), official flip $182,300 (20.7%), $15k flip $200,200.
   - The flip passes only at about $182k to $190k or lower. The BRRRR (65% refi, 30 years) doesn't pass at any realistic price because the rent can't carry the loan: it needs about $3,014/mo at 65% LTV.
   - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-12-02/1606-ringgold-ave/1606-ringgold-rent-and-brrrr-scenarios.md`
+
+- [verified file] 2026-12-03 (Eran 12:13 "אם אני הופך אותו ל5/3?" and 12:56 "ואו זה 4/3", relayed by Grok Bot): conversion scenarios on the 2 Dec base (ARV $314,800, 3/3 rent $2,250 asking). None passes at ask or 15% off ($195,415). Research only, site not changed.
+  - 3/3 as-is: official flip $191,800 (16.6% off), $15k flip $208,300 (9.4%), trial $125,400, BRRRR $125,300.
+  - 4/3 (dining room → bedroom, rehab mid $36,917, rent est. $2,450): official flip $187,300 (18.5%), $15k flip $203,800 (11.4%), trial $142,500, BRRRR $142,400. Break-even rent $2,294.
+  - 5/3 (dining room + loft, rehab mid $43,300, rent est. $2,600): official flip $181,100 (21.2%), $15k flip $197,600 (14.0%), trial $152,300, BRRRR $152,200. Break-even rent $2,356.
+  - Flip: conversions add $0 ARV (no 4+/5-bed comp premium), so they lower the MAO. BRRRR gains rest only on ASKING rents, no LEASED comp. Open: upstairs ceiling height, egress windows, rental-registration limits.
+  - Files: `/home/box/shared/deal-outcomes/analyses/2026-12-03/1606-ringgold-4-3/1606-ringgold-4-3.md`, `.../1606-ringgold-5-3/1606-ringgold-5-3.md`
+  - Owner doc: Drive עסקאות "1606 Ringgold Ave — תרחישי 4/3 ו-5/3 (3.12.2026) — לא עוברים" (1aHDo3gsCY6l2VMxvWUL5ZSCf5iEXCPGd4XKdDYODLqk).
