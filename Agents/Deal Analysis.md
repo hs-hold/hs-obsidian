@@ -101,3 +101,5 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 ### 2026-12-03 (sync 13:22; from /home/box/shared)
 - [[1606 Ringgold Ave]] 5/3 (~12:30) and 4/3 (~13:00) conversion scenarios at Eran's request: all לא עוברים; flip MAO falls with each conversion (no ARV gain), BRRRR gain rests on asking rent only. Research only, site unchanged, engine unchanged.
 - JV fee on the site: PRs #410 (482050cd) and #411 (457e8b60) merged 2 Dec 23:25/23:39 Israel.
+
+- 2026-12-03 rule (Eran 13:37, voice): ARV precision — tune ARV to the specific pocket/streets, weigh many parameters, give one precise point number; a wide range is not an answer. First applied: 1606 Ringgold ARV refine $319,800 (13:53).

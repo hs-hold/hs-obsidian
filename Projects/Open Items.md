@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-03 23:20 Israel (evening brain sync; Grok Bot chat 13:24–23:17 read; all 8 teammate transcripts (Deal Analysis, Atlanta Market Research, Contract Desk, Zip Intel, מזכירה, Content Insights, Indianapolis Market Research, Deal Inbox) FAILED this run with "Only your own transcript is readable here"; covered by the Grok Bot chat, /home/box/shared outputs, deals@ mail, deals calendar and GitHub (read only)): closed OI-PAUL-SCHERRER (Paul email 3 Dec 19:48, msg 1a23d0601dd94ee6: met Tal Tue 1 Dec); staled OI-ATL-ENDBUYER-2611 (Terrance withdrew 3 Dec 19:08, msg 1a23ce0a8199d18a); new OI-DEVONTE-0312; note added OI-RINGGOLD-0312 (ARV refine $319,800). PRs: none merged/updated since #411. Deals calendar 3–13 Dec: empty. Decisions Log / Eran Decisions by Topic: only the 13:37 ARV-precision rule added; no other item has closing evidence; left open. OI-BIGGERPOCKETS untouched.
+
 Verification 2026-12-03 13:40 Israel (midday sync follow-up; correction to the 13:22 line: the Grok Bot chat WAS read by the coordinator run; teammate transcripts FAILED for all 9 teammate ids (Deal Analysis, Atlanta Market Research, Contract Desk, Zip Intel, מזכירה, Content Insights, Indianapolis Market Research, Deal Inbox, Skill Hunter) with: "Only your own transcript is readable here: other agents and sessions open only when the bot's owner is the one you work for.")
 - New: OI-PRIVY-0312. Closed/staled: none.
 - Notes added: OI-RINGGOLD-0312 (13:24 BRRRR goal; rent-verification question to Eran), OI-ATL-ENDBUYER-2611 (Deal Inbox drafting reply, 08:57), OI-JVFEE-0212 (owner approval evidence), OI-DAILY-SEARCH-INTERRUPT (08:08 status summary).
@@ -265,8 +267,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ### OI-PAUL-SCHERRER — Call with Paul Scherrer (Indy broker, GPC intro)
 - Owner agent: Grok Bot (track only)
-- Status: open
-- Updated: 2026-12-03 13:22
+- Status: done
+- Updated: 2026-12-03 23:20
 - Next action: Eran asked Paul (00:06 Israel) for a call from 10:00 AM EST 25 Nov (17:00 Israel). No reply and no calendar event as of 13:20 Israel. Watch the thread 1a20eaab39ad7504 and report Paul's reply to the owner (Tal-intro rule). Do not reply without owner say-so.
 - Needs owner approval: yes for any reply
 - Source: [[Paul Scherrer]]; broker-replies-log.md 11:20 audit
@@ -281,6 +283,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-01 13:15 midday sync: [verified email] meeting set — Tue 1 Dec 12:30 PM ET (19:30 Israel) at his office, 1425 E 86th St Suite 200 (msg 1a22e90335305738). Left open until it takes place (close with the meeting outcome).
 - 2026-12-01 23:25 evening sync: [verified email] Tal asked Paul at 16:04 Israel to meet at 12:00 instead of 12:30 ET (msg 1a23259fff2314e3). No reply in the thread and no outcome reported. Left open (close it with the meeting outcome).
 - 2026-12-03 13:22 sync: no meeting outcome in mail or files; trip over. Left open (unclear whether the 1 Dec meeting happened).
+- 2026-12-03 23:20 evening sync: **done** — evidence: [verified email] Paul 3 Dec 19:48 Israel (msg 1a23d0601dd94ee6, thread 1a21d0127c2ff5aa) "great meeting Tal on Tuesday"; he is now sourcing on/off-market homes for the buy box. Any deal he sends goes through the normal flow.
 
 ### OI-FRANKLIN-60K — 303 N Franklin Rd ~$60k number sent to IWB
 - Owner agent: Deal Inbox
@@ -306,8 +309,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ### OI-ATL-ENDBUYER-2611 — Atlanta end-buyer / 8-day close inquiry (Terrance Shelton)
 - Owner agent: Deal Inbox
-- Status: open
-- Updated: 2026-12-03 13:22
+- Status: [stale] 2026-12-03
+- Updated: 2026-12-03 23:20
 - Next action: [verified email] 21:33 Israel, Terrance Shelton (Support and Management Services, acquisitionsinspired@gmail.com, msg 1a21958fe29260cc) asks whether we would buy an Atlanta SFR as end buyer from someone who already has it under contract, and whether we can fund and close in 8 calendar days and what is needed upfront. No property named. Route to Deal Inbox; owner decides whether/how to answer. Nothing sent.
 - Needs owner approval: yes (any reply)
 - Source: deals@ Gmail; [[Terrance Shelton]]
@@ -318,6 +321,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-02 23:16 sync: Terrance replied 15:41 Israel confirming price and permission to share address/photos/condition, and offers a buyer disclosure agreement. No reply from us yet; needs Eran.
 - 2026-12-03 13:22 sync: still no reply from us to Terrance's 2 Dec 15:41 email. Left open.
 - 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:57] Terrance replied 2 Dec 15:41 (thread 1a21958fe29260cc). Grok Bot handed it to Deal Inbox to draft our reply for Eran's approval only; nothing sent. Contract Desk to be flagged if the buyer disclosure agreement needs review. Status: our reply draft pending with Deal Inbox → Eran approval.
+- [stale] 2026-12-03 23:20: moot — [verified email] Terrance sent a property sheet 18:27 (Atlanta 3/2.5, ask $160k) and at 19:08 Israel (msg 1a23ce0a8199d18a) wrote the offer deadline passed and they will not move forward. The Deal Inbox reply draft is no longer needed; nothing was sent.
 
 ### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
 - Owner agent: Grok Bot
@@ -601,6 +605,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-03/1606-ringgold-4-3/1606-ringgold-4-3.md`, `.../1606-ringgold-5-3/1606-ringgold-5-3.md`; [[1606 Ringgold Ave]]
 - 2026-12-03 13:40 follow-up: [decision, Grok Bot chat 13:24] Eran: the goal is a long-term hold via BRRRR ("המטרה היא להחזיר לטווח ארוך ולעשות brrr"). BRRRR MAOs: 5/3 $152,200 (highest), 4/3 $142,400, 3/3 $125,300 vs ask $229,900 (needed discounts 33.8% / 38.1% / 45.5%). All rents asking-based, zero LEASED comps; at a $2,250 5/3 rent the MAO drops to $113,600. Grok Bot asked Eran whether Deal Analysis should get a property-manager rent opinion or leased comps for 4–5 bed homes nearby.
   - **Next action (updated):** Eran confirms the rent-verification request; the offer decision depends on the verified rent. Any offer email needs Eran's approval.
+- 2026-12-03 23:20 evening sync: [decision 13:37] Eran wants one precise pocket-tuned ARV. [verified file 13:53] Deal Analysis ARV refine: $319,800 (range $307.4k–$333k, grade C); rehab mid $34,200 / worst $64,300 after Tal's visit; MAOs official flip $193,500 (15.8% off), $15k flip $210,500, BRRRR $123,200 (46.4% off; needs $3,040 rent at ask). Eran has not yet answered the rent-verification question. Still waiting-owner.
 
 ### OI-PRIVY-0312 — Privy: get an account? manual workflow vs bot use
 - Owner agent: Grok Bot
@@ -609,6 +614,14 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: Eran decides (a) whether to get Privy and (b) manual workflow (he searches Privy, sends addresses/screenshots, the bot analyzes) vs letting the bot use the account (his call; low pace, stop at first warning). Privy Terms (updated 5 Jun 2026) explicitly prohibit bots/automated access; account can be suspended/closed without refund; auto-renew; own use only.
 - Needs owner approval: yes (decision)
 - Source: Grok Bot chat 3 Dec 10:40–10:41; [[Privy]]
+
+### OI-DEVONTE-0312 — DeVonte Harris asks: do we buy in Near Eastside Indy?
+- Owner agent: Grok Bot / Deal Inbox (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-03 23:20
+- Next action: Eran says whether Near Eastside Indianapolis (ARV ~$140–150k per DeVonte) is in our buy box; then Deal Inbox drafts a reply from deals@ for Eran's approval. Nothing sent.
+- Needs owner approval: yes
+- Source: deals@ msg 1a23da6a1a529bed (3 Dec 22:44 Israel), thread 1a22d8c0b333b05c; [[DeVonte Harris]]
 
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).

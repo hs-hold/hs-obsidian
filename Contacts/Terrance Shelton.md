@@ -17,3 +17,5 @@ tags: [contact, wholesaler]
 
 - 2026-12-02 15:41 Israel: confirms the total price and permission to share address, photos and condition for the 8-day-close inquiry, and offers to send a buyer disclosure agreement. No reply from us yet.
 - 2026-12-03 08:57 Israel [reported, Grok Bot chat]: Grok Bot handed the 2 Dec reply to [[Deal Inbox]] to draft our answer for Eran's approval only; nothing sent. [[Contract Desk]] to be flagged if the buyer disclosure agreement needs review. OI-ATL-ENDBUYER-2611.
+
+- [verified email] 2026-12-03 18:27 Israel: sent a property sheet (Atlanta SFR 3/2.5, ~2,516 sf, built 1986, ask $160k, est. rent $2,100, $25k rehab allowance, roof ~10 yrs, one of two HVACs needs replacement). 19:08 (msg 1a23ce0a8199d18a): offer deadline passed, they "will not be moving forward with this opportunity"; will keep sharing deals.

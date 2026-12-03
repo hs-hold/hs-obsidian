@@ -57,3 +57,10 @@ Market: [[Indianapolis]] · Zip: [[46203]] · Daily note: [[2026-11-29]]
 - [decision] 2026-12-03 13:24 (Eran, Grok Bot chat): "המטרה היא להחזיר לטווח ארוך ולעשות brrr" — goal is a **long-term hold via BRRRR** (logged in [[Decisions Log]]).
   - Grok Bot's reply: BRRRR MAO 5/3 **$152,200** (highest) · 4/3 $142,400 · 3/3 $125,300 vs ask $229,900 → needed discounts 33.8% / 38.1% / 45.5%. All rents ASKING-based, zero LEASED comps; if the 5/3 rents for only $2,250 its MAO drops to $113,600.
   - Asked Eran whether [[Deal Analysis]] should get a property-manager rent opinion or leased comps for 4–5 bed homes nearby. Awaiting his answer → [[Open Items]] OI-RINGGOLD-0312.
+
+- [decision] 2026-12-03 13:37 (Eran, voice): ARV must be tuned to the pocket/streets and give one precise number, not a wide range (→ [[Decisions Log]]).
+- [verified file] 2026-12-03 13:53 ([[Deal Analysis]]) ARV refine, 3/3 as-is: **$319,800** (range $307,400–$333,000, grade C; +$5,000 vs $314,800). 11 Q4 comps, last 12 months, same side of I-65 / CSX / Pleasant Run / Shelby / Virginia; point = 333 Lincoln $319,819 (3 full baths), unchanged at bath value $20k/$12k/$9k; ≤6-month set gives $307,400.
+  - Rehab after Tal's visit: mid $34,200 (roof $17,050, half foundation $4,000, cosmetic $12,000, contingency $1,200), worst $64,300.
+  - MAOs at mid $34,200: official flip $193,500 (15.8% off), $15k flip $210,500 (8.4%), BRRRR $123,200 (46.4%), BRRRR worst $91,400 (60.2%). BRRRR needs $3,040/mo at ask vs $2,250 asking-based rent. לא עוברת at ask.
+  - Open: PRC cards for 7 MLS-only comps (endpoint 403), 1525 Leonard sf (MLS 1,884 vs PRC 2,398), bath value, Dec/Jan sales.
+  - File: /home/box/shared/deal-outcomes/analyses/2026-12-03/1606-ringgold-arv-refine/1606-ringgold-arv-refine.md; Drive [ARV מחודד (3.12.2026)](https://docs.google.com/document/d/1iQMn8C9ZfgqYhWEO5f0O9bKU0zueS0tgPOGh6maBz5w/edit).

@@ -212,3 +212,5 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 ## 2026-12-03 (Grok Bot chat; added by the 13:40 midday sync follow-up)
 - 13:24 (Eran) [decision]: [[1606 Ringgold Ave]] — "המטרה היא להחזיר לטווח ארוך ולעשות brrr": the goal is a long-term hold via BRRRR. Source: Grok Bot chat 13:24. Follow-up (rent verification before any offer) in [[Open Items]] OI-RINGGOLD-0312.
+
+- 2026-12-03 13:37 — [decision] ARV precision (re 1606 Ringgold): the ARV must be tuned to the specific pocket and streets and weigh many parameters to give one precise number; a wide price range is not an acceptable answer. Source: Eran, Grok Bot voice call 1bf7b09d, 3 Dec 13:37 (evening sync 23:20).

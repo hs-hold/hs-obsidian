@@ -155,3 +155,6 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 - 22:40 1618 Iowa: overwrite all site fields with the re-analysis.
 - 23:06 JV partner fee = transaction expense, also in the site calculation.
 - 21:08 Indy outreach replies watch: keep it, no end date.
+
+### ARV precision (2026-12-03; added by the 23:20 evening sync)
+- 13:37 (voice, re 1606 Ringgold): ARV must be tuned to the specific pocket and streets and weigh many parameters to give one precise number; a wide range is not acceptable.
