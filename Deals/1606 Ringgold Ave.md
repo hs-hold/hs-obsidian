@@ -54,3 +54,6 @@ Market: [[Indianapolis]] · Zip: [[46203]] · Daily note: [[2026-11-29]]
   - Flip: conversions add $0 ARV (no 4+/5-bed comp premium), so they lower the MAO. BRRRR gains rest only on ASKING rents, no LEASED comp. Open: upstairs ceiling height, egress windows, rental-registration limits.
   - Files: `/home/box/shared/deal-outcomes/analyses/2026-12-03/1606-ringgold-4-3/1606-ringgold-4-3.md`, `.../1606-ringgold-5-3/1606-ringgold-5-3.md`
   - Owner doc: Drive עסקאות "1606 Ringgold Ave — תרחישי 4/3 ו-5/3 (3.12.2026) — לא עוברים" (1aHDo3gsCY6l2VMxvWUL5ZSCf5iEXCPGd4XKdDYODLqk).
+- [decision] 2026-12-03 13:24 (Eran, Grok Bot chat): "המטרה היא להחזיר לטווח ארוך ולעשות brrr" — goal is a **long-term hold via BRRRR** (logged in [[Decisions Log]]).
+  - Grok Bot's reply: BRRRR MAO 5/3 **$152,200** (highest) · 4/3 $142,400 · 3/3 $125,300 vs ask $229,900 → needed discounts 33.8% / 38.1% / 45.5%. All rents ASKING-based, zero LEASED comps; if the 5/3 rents for only $2,250 its MAO drops to $113,600.
+  - Asked Eran whether [[Deal Analysis]] should get a property-manager rent opinion or leased comps for 4–5 bed homes nearby. Awaiting his answer → [[Open Items]] OI-RINGGOLD-0312.

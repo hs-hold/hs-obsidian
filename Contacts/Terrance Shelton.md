@@ -16,3 +16,4 @@ tags: [contact, wholesaler]
 - 2026-11-27 14:05 Israel [verified email] deals@ (signed Eran) replied (msg 1a21ce540a0675b6): yes, we buy as end buyer on assigned contracts; send address, price, photos and condition (roof, HVAC, electrical, plumbing, foundation); if it fits we'll say quickly whether an 8-day close works and what is needed upfront. Waiting on Terrance.
 
 - 2026-12-02 15:41 Israel: confirms the total price and permission to share address, photos and condition for the 8-day-close inquiry, and offers to send a buyer disclosure agreement. No reply from us yet.
+- 2026-12-03 08:57 Israel [reported, Grok Bot chat]: Grok Bot handed the 2 Dec reply to [[Deal Inbox]] to draft our answer for Eran's approval only; nothing sent. [[Contract Desk]] to be flagged if the buyer disclosure agreement needs review. OI-ATL-ENDBUYER-2611.

@@ -7,6 +7,10 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-03 13:40 Israel (midday sync follow-up; correction to the 13:22 line: the Grok Bot chat WAS read by the coordinator run; teammate transcripts FAILED for all 9 teammate ids (Deal Analysis, Atlanta Market Research, Contract Desk, Zip Intel, מזכירה, Content Insights, Indianapolis Market Research, Deal Inbox, Skill Hunter) with: "Only your own transcript is readable here: other agents and sessions open only when the bot's owner is the one you work for.")
+- New: OI-PRIVY-0312. Closed/staled: none.
+- Notes added: OI-RINGGOLD-0312 (13:24 BRRRR goal; rent-verification question to Eran), OI-ATL-ENDBUYER-2611 (Deal Inbox drafting reply, 08:57), OI-JVFEE-0212 (owner approval evidence), OI-DAILY-SEARCH-INTERRUPT (08:08 status summary).
+
 Verification 2026-12-03 13:22 Israel (midday brain sync). No transcript-reading tool (memory searchTranscripts / readTranscript) was exposed to this run, so the Grok Bot and teammate transcripts were not searched. Fallback: vault commits since 23:16 (a32ff3b), /home/box/shared since 23:16, and deals@ / deals calendar / GitHub (read only).
 - Closed: OI-JVFEE-0212 (PR #410 482050cd merged 2 Dec 23:25, PR #411 457e8b60 merged 23:39 Israel). Staled: OI-INDY-TUE-MEETINGS (1–2 Dec meeting dates passed, trip over; outcomes not recorded).
 - New: OI-RINGGOLD-0312.
@@ -313,6 +317,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 - 2026-12-02 23:16 sync: Terrance replied 15:41 Israel confirming price and permission to share address/photos/condition, and offers a buyer disclosure agreement. No reply from us yet; needs Eran.
 - 2026-12-03 13:22 sync: still no reply from us to Terrance's 2 Dec 15:41 email. Left open.
+- 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:57] Terrance replied 2 Dec 15:41 (thread 1a21958fe29260cc). Grok Bot handed it to Deal Inbox to draft our reply for Eran's approval only; nothing sent. Contract Desk to be flagged if the buyer disclosure agreement needs review. Status: our reply draft pending with Deal Inbox → Eran approval.
 
 ### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
 - Owner agent: Grok Bot
@@ -359,6 +364,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-01 13:15 midday sync: [verified file] 1 Dec run: 46107 clean (7/7 batches, 50 listings, 0 queued); 46113 clean (14/14, 112 listings, 5 queued → DA); 46112 retry_later (not pulled). Ingest GET 401 first, 200 after stripping the token file's trailing newline. Two 30 Nov rows (Campbell/Tiffany) left pending were returned again. Left open (46112 not pulled; pending-row hygiene).
 - 2026-12-02 13:15 sync: [verified file] 2 Dec run: 46123 screened 30/30 with 2 queued (both לא עוברים); 46142 screened 15/15 with 0 queued; **46140 timed out**. Source: `deal-analysis-handoff-2026-12-02-funnel.md`. Left open (timeouts continue).
 - 2026-12-03 13:22 sync: no 3 Dec funnel handoff on the box (last is deal-analysis-handoff-2026-12-02-funnel.md). Unclear whether the 08:00 run ran and wrote only to the site. Left open.
+- 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:08] Grok Bot's status summary to Eran listed this item as still open (and OI-JVFEE-0212 as done). Consistent; left open.
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
@@ -574,7 +580,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: wait for the site-only PR in hs-hold/hsdeals-claude-code. Then Deal Analysis asks Eran in its chat whether to merge. No merge or deploy without his approval, and the engine is not touched.
 - Needs owner approval: yes (merge)
 - Source: Deal Analysis handoff 23:09; Grok Bot chat 23:10; https://cursor.com/agents/bc-630cb619-cef4-5073-b04b-c1eefa8b367c
-- 2026-12-03 13:22 sync: CLOSED. Evidence: [verified GitHub] PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 2026-12-02 23:25 Israel (482050cd); PR #411 "Show a saved JV partner fee in the flip total on any payout" merged 23:39 (457e8b60). Site-only. The owner's merge approval itself is not visible in the sources this run could read.
+- 2026-12-03 13:22 sync: CLOSED. Evidence: [verified GitHub] PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 2026-12-02 23:25 Israel (482050cd); PR #411 "Show a saved JV partner fee in the flip total on any payout" merged 23:39 (457e8b60). Site-only. ~~The owner's merge approval itself is not visible in the sources this run could read.~~ [stale 2026-12-03 13:40: replaced below]
+- 2026-12-03 13:40 follow-up: [verified, Grok Bot chat 2 Dec 23:40] PR #411 (457e8b6) was merged after Eran's explicit approval. Approval evidence confirmed; stays closed.
 
 ### OI-1618-OFFER-0212 — 1618 Iowa: reply to Jessica on the $65k offer; contractor bid decides
 - Owner agent: Grok Bot / Tal
@@ -592,6 +599,16 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: Eran decides whether to offer. No layout passes at ask or 15% off. As-is 3/3 is the best flip (official MAO $191,800, $15k flip $208,300); 4/3 and 5/3 add no ARV. BRRRR upside needs a LEASED rent comp for 4–5 beds. Any offer email needs Eran's approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-03/1606-ringgold-4-3/1606-ringgold-4-3.md`, `.../1606-ringgold-5-3/1606-ringgold-5-3.md`; [[1606 Ringgold Ave]]
+- 2026-12-03 13:40 follow-up: [decision, Grok Bot chat 13:24] Eran: the goal is a long-term hold via BRRRR ("המטרה היא להחזיר לטווח ארוך ולעשות brrr"). BRRRR MAOs: 5/3 $152,200 (highest), 4/3 $142,400, 3/3 $125,300 vs ask $229,900 (needed discounts 33.8% / 38.1% / 45.5%). All rents asking-based, zero LEASED comps; at a $2,250 5/3 rent the MAO drops to $113,600. Grok Bot asked Eran whether Deal Analysis should get a property-manager rent opinion or leased comps for 4–5 bed homes nearby.
+  - **Next action (updated):** Eran confirms the rent-verification request; the offer decision depends on the verified rent. Any offer email needs Eran's approval.
+
+### OI-PRIVY-0312 — Privy: get an account? manual workflow vs bot use
+- Owner agent: Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-03 13:40
+- Next action: Eran decides (a) whether to get Privy and (b) manual workflow (he searches Privy, sends addresses/screenshots, the bot analyzes) vs letting the bot use the account (his call; low pace, stop at first warning). Privy Terms (updated 5 Jun 2026) explicitly prohibit bots/automated access; account can be suspended/closed without refund; auto-renew; own use only.
+- Needs owner approval: yes (decision)
+- Source: Grok Bot chat 3 Dec 10:40–10:41; [[Privy]]
 
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).

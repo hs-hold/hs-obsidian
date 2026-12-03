@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-03 13:26 Asia/Jerusalem from commit a32ff3b 2026-12-03 09:53 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-03 13:28 Asia/Jerusalem from commit e03380b 2026-12-03 13:26 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
@@ -190,6 +190,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Closed: OI-JVFEE-0212 (PRs #410/#411 merged). Staled: OI-INDY-TUE-MEETINGS (trip window over). — [[2026-12-03]]
 - Still waiting on Eran: reply to Jessica on 1618 Iowa $65k (OI-1618-OFFER-0212), Steele terms, Terrance reply, remove the paused Indy meeting-replies routine. — [[2026-12-03]]
 - Drive: 1 owner doc filed in עסקאות (see [[Drive Library]]). — [[2026-12-03]]
+- New: OI-PRIVY-0312. Notes added: OI-RINGGOLD-0312, OI-ATL-ENDBUYER-2611, OI-JVFEE-0212 (approval evidence), OI-DAILY-SEARCH-INTERRUPT. — [[2026-12-03]]
 - New: OI-STEELE-TERMS-0212, OI-GOODPOT-0212. — [[2026-12-02]]
 - Notes added: OI-URGENT-RULE-0112, OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-DAILY-SEARCH-INTERRUPT, OI-NEWCONTACTS-0112. — [[2026-12-02]]
 - Closed: none. Staled: none. See [[Open Items]]. — [[2026-12-02]]
@@ -260,7 +261,9 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ## Key recent outcomes (last 7 days, newest first; D=decision, Owner=owner info, C=conclusion, H=happened, A=agent work)
 ### [[2026-12-03]]
 - D: [verified GitHub] The 2 Dec 23:06 JV-fee decision is now live on the site: PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 23:25 (482050cd) and PR #411 "Show a saved JV …
+- D: 13:24 (Eran) [decision] on [[1606 Ringgold Ave]]: "המטרה היא להחזיר לטווח ארוך ולעשות brrr" — the goal is a long-term hold via BRRRR.; Grok Bot's reply: for BRRRR, 5/3 gives the highest MAO $152,200 …
 - Owner: 12:13 / 12:56 (Eran, via Grok Bot, per the Deal Analysis files): asked what happens to [[1606 Ringgold Ave]] as a 5/3 and as a 4/3.
+- Owner: 10:40–10:41 (Eran) asked whether Grok Bot could use a Privy account if he gets one, and whether Privy might block access. [verified web] Grok Bot checked Privy's Terms (updated 5 Jun 2026): they …
 - C: ([[Deal Analysis]], ~12:30) [verified file] [[1606 Ringgold Ave]] 5/3 conversion (dining room + loft as bedrooms 4 and 5, baths unchanged), asked by Eran 12:13 "אם אני הופך אותו ל5/3?": לא עוברת at …
 - C: ([[Deal Analysis]], ~13:00) [verified file] [[1606 Ringgold Ave]] 4/3 conversion (dining room only), asked by Eran 12:56 "ואו זה 4/3": לא עוברת.; 4/3 (rent est. $2,450, rehab mid $36,917): official …
 - A: ([[Indianapolis Market Research]] 09:52) [verified a32ff3b + log] Final "Indy meeting replies watch" close-out: one Hebrew summary sent to Eran in its chat; routine (indy-range-replies-watch) paused …
@@ -268,6 +271,9 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - A: deals@ inbox since 23:16: new Atlanta pitches only (Keenan/GPC Mableton 3/2.5 and Lawrenceville 3/1.5 on 2 Dec; Onyekachi Lithonia 30058 $195k; Vlancia SW Atlanta 4/2 $195k; Sydney/supastar blasts …
 - A: No 3 Dec daily-funnel handoff file on the box as of 13:22 (last: deal-analysis-handoff-2026-12-02-funnel.md). [reported gap; the run may live only on the site]
 - A: Deals calendar 2–12 Dec: empty.
+- A: 08:08 (Grok Bot) status summary to Eran: listed OI-JVFEE-0212 as done and OI-DAILY-SEARCH-INTERRUPT as still open (consistent with [[Open Items]]).
+- A: 08:57 (Grok Bot) handed [[Deal Inbox]] the [[Terrance Shelton]] reply (thread 1a21958fe29260cc, received 2 Dec 15:41: confirms price and permission to share address/photos/condition, offers a copy of …
+- A: Evidence for OI-JVFEE-0212: Grok Bot chat 2 Dec 23:40 records PR #411 (457e8b6) merged after Eran's explicit approval.
 ### [[2026-12-02]]
 - D: 07:56 [decision, verified file]: Eran on [[3457 N Hartman Dr]]: "analyze and upload". Deal Analysis posted it at 08:11 to existing site deal `03b469b0` (regular list). Source …
 - D: 08:19 [decision, verified file]: one-time owner approval to also put Hartman on Urgent Indy Deals, "No standing rule". Re-POST at 08:20 with manualRequest true, HTTP 200. Source …

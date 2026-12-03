@@ -209,3 +209,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 22:12 (Eran) [decision]: the extra-bath adjustment value must first be checked against real Indy paired sales (research says ~$20k; rules not changed yet). Source: Grok Bot chat t1138s4769.
 - 22:40 (Eran) [decision]: approved overwriting all 1618 Iowa site fields with the re-analysis numbers. Posted 22:47. Source: Grok Bot chat t1148u.
 - 23:06–23:09 (Eran, Deal Analysis chat, relayed) [decision]: a JV partner fee is a transaction expense, including in the site calculation. Source: Deal Analysis handoff 23:09.
+
+## 2026-12-03 (Grok Bot chat; added by the 13:40 midday sync follow-up)
+- 13:24 (Eran) [decision]: [[1606 Ringgold Ave]] — "המטרה היא להחזיר לטווח ארוך ולעשות brrr": the goal is a long-term hold via BRRRR. Source: Grok Bot chat 13:24. Follow-up (rent verification before any offer) in [[Open Items]] OI-RINGGOLD-0312.
