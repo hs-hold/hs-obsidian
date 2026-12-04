@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [project, drive]
 ---
 # Drive Library
@@ -120,3 +120,4 @@ When a bot produces something to store in Drive:
 - 2026-12-02 23:16: the evening sync filed 3 Google Docs: in עסקאות "1618 Iowa St — ניתוח מחדש מדויק + עמלת JV (2.12.2026)" (1FzmEyeLcul_K8wR1e9bactHtQwhITiD0BRhWqGtSWRQ), replacing the 1.12 full analysis (1XUVsJIiX_xN_JnEQET2K7hZfY71Z_7nu-suobYzo4Bk), which moved to the archive's ניתוחי-עסקאות; in דוחות ומחקר the Indy extra-bath paired-sales study (1hrpRI6KQ1iJgtSHzjPHnonYHoJmn9E0VMyvu0CFDF8k); in אנשי קשר the property managers near 1618 Iowa (1HJVCfiC5VRLu0MnvqaNjJFRO7lG0CxxJGmixe624Ua8). Added 3 index lines. Raw files stay on the box.
 - 2026-12-03 13:22 midday sync: filed 1 Google Doc in עסקאות, linked in the index: [1606 Ringgold Ave — תרחישי 4/3 ו-5/3 (3.12.2026) — לא עוברים](https://docs.google.com/document/d/1aHDo3gsCY6l2VMxvWUL5ZSCf5iEXCPGd4XKdDYODLqk/edit) (both scenario files combined, Hebrew summary on top). Nothing replaced or archived (the 2.12 multi-deal doc covers other deals too and stays). Raw files stay on the box. Nothing shared.
 - 2026-12-03 23:20 evening sync: filed 1 Google Doc in עסקאות, linked in the index: [1606 Ringgold Ave — ARV מחודד $319,800 (3.12.2026) — לא עובר](https://docs.google.com/document/d/1iQMn8C9ZfgqYhWEO5f0O9bKU0zueS0tgPOGh6maBz5w/edit). Kept the 4/3+5/3 doc (different scenarios); nothing archived, moved or shared.
+- 2026-12-04 13:25 midday sync: filed 2 Google Docs in עסקאות, linked in the index: [1618 Iowa St — הצעת ZBZ $75,480 — חישוב מחדש + בדיקת הצעה (4.12.2026) — לא עוברת](https://docs.google.com/document/d/1Z4X1xzFWHtRmAI4OOV2bmE6ZcIfASN3vLtyvKqoZlrI/edit) (recompute + bid review, Hebrew summary on top), replacing the 2.12 re-analysis + JV doc (1FzmEyeLcul_K8wR1e9bactHtQwhITiD0BRhWqGtSWRQ), which moved to the archive's ניתוחי-עסקאות; and [5976 S Randolph St (46227) — ניתוח 4.12.2026 — פליפ גבולי, ממתין להחלטה](https://docs.google.com/document/d/15efdC6fo0ZGAH2oPC2RV9qXnTDz_J2bdEw92YGWQU1E/edit). Raw files stay on the box. Nothing shared.

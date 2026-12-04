@@ -103,3 +103,7 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - JV fee on the site: PRs #410 (482050cd) and #411 (457e8b60) merged 2 Dec 23:25/23:39 Israel.
 
 - 2026-12-03 rule (Eran 13:37, voice): ARV precision — tune ARV to the specific pocket/streets, weigh many parameters, give one precise point number; a wide range is not an answer. First applied: 1606 Ringgold ARV refine $319,800 (13:53).
+
+### 2026-12-04 (sync 13:25; from /home/box/shared)
+- 04:13 [[1618 Iowa St]] ZBZ-bid recompute (Eran approved 04:10): לא עוברת at $90k/$65k; official MAO $55,100; site 5c2e06f6 updated. 04:16 bid review ($75,480 fair for written scope; all-in $80–120k).
+- 08:54 daily-search queue (46227): [[5976 S Randolph St]] single-comp flip-only marginal pass, held for owner decision; 1462 Standish (sold) and 3618 Ferncliff (already analyzed) dropped.

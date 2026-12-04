@@ -158,3 +158,6 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 
 ### ARV precision (2026-12-03; added by the 23:20 evening sync)
 - 13:37 (voice, re 1606 Ringgold): ARV must be tuned to the specific pocket and streets and weigh many parameters to give one precise number; a wide range is not acceptable.
+
+### 1618 Iowa ZBZ bid (2026-12-04; added by the 13:25 midday sync)
+- SETTLED (04:10): rerun 1618 Iowa on the ZBZ bid ($75,480) and update site record 5c2e06f6 only (no Urgent Indy, stays rejected). Result: $65k still does not pass on the bid; official MAO $55,100.

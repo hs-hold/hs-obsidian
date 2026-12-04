@@ -2,10 +2,16 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-03
+updated: 2026-12-04
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-04 13:25 Israel (midday brain sync). No transcript tool (memory.searchTranscripts / readTranscript) was exposed to this executor run, so the Grok Bot chat and all 8 teammate transcripts were not searched. Fallback: vault commits (none since ba52eb6), /home/box/shared since 3 Dec 23:15, deals@ Gmail, deals calendar and GitHub (read only).
+- Closed: none. Staled: none.
+- New: OI-5976-RANDOLPH-0412.
+- Notes added: OI-1618-OFFER-0212 (ZBZ bid $75,480 + recompute; Levi estimate requested), OI-DAILY-SEARCH-INTERRUPT (4 Dec run), OI-C-WATCH (09:00 run), OI-DEVONTE-0312 (still unanswered).
+- PRs: none merged/updated since #411. Deals calendar 3–14 Dec: empty. Decisions Log / Eran Decisions by Topic: only the 4 Dec 04:10 1618 rerun approval added; it does not close OI-1618-OFFER-0212 (the Jessica reply / offer is still Eran's call). All other open items re-checked: no closing evidence; left open. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-03 23:20 Israel (evening brain sync; Grok Bot chat 13:24–23:17 read; all 8 teammate transcripts (Deal Analysis, Atlanta Market Research, Contract Desk, Zip Intel, מזכירה, Content Insights, Indianapolis Market Research, Deal Inbox) FAILED this run with "Only your own transcript is readable here"; covered by the Grok Bot chat, /home/box/shared outputs, deals@ mail, deals calendar and GitHub (read only)): closed OI-PAUL-SCHERRER (Paul email 3 Dec 19:48, msg 1a23d0601dd94ee6: met Tal Tue 1 Dec); staled OI-ATL-ENDBUYER-2611 (Terrance withdrew 3 Dec 19:08, msg 1a23ce0a8199d18a); new OI-DEVONTE-0312; note added OI-RINGGOLD-0312 (ARV refine $319,800). PRs: none merged/updated since #411. Deals calendar 3–13 Dec: empty. Decisions Log / Eran Decisions by Topic: only the 13:37 ARV-precision rule added; no other item has closing evidence; left open. OI-BIGGERPOCKETS untouched.
 
@@ -99,6 +105,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 - 2026-12-02 23:16 sync: Eran 21:08 "תשאיר מעקב". The Indy outreach replies watch now runs with no end date (4 checks a day). Its 21:52 run found no new replies, and the check is now a saved script. C-4 stop-reporting messages are still unconfirmed, so this stays open.
 - 2026-12-03 13:22 sync: [verified a32ff3b] the separate "Indy meeting replies watch" (indy-range-replies-watch) was paused 09:52 after a final summary; Eran can delete it from his routines. The outreach watch (no end date) continues. C-4 still unconfirmed; left open.
+- 2026-12-04 13:25 sync: [verified log] 09:00 watch run logged Zac, DeVonte, Steele→Levi, Keon (ZBZ), Terrance. Watch running. C-4 still unconfirmed; left open.
 
 ### OI-NOLAN-CALL — Tal / Nolan call
 - Owner agent: Grok Bot (coordinate only; Tal calls)
@@ -369,6 +376,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-02 13:15 sync: [verified file] 2 Dec run: 46123 screened 30/30 with 2 queued (both לא עוברים); 46142 screened 15/15 with 0 queued; **46140 timed out**. Source: `deal-analysis-handoff-2026-12-02-funnel.md`. Left open (timeouts continue).
 - 2026-12-03 13:22 sync: no 3 Dec funnel handoff on the box (last is deal-analysis-handoff-2026-12-02-funnel.md). Unclear whether the 08:00 run ran and wrote only to the site. Left open.
 - 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:08] Grok Bot's status summary to Eran listed this item as still open (and OI-JVFEE-0212 as done). Consistent; left open.
+- 2026-12-04 13:25 sync: [verified file] 4 Dec 08:00 run 8510fdcd queued 3 rows from 46227 (funnel-queue-2026-12-04.json, 08:31); Deal Analysis worked them by 08:55 (1 analyzed, 2 dropped; 1462 Standish was already sold = stale queue row). No funnel handoff file; whether the routine finished on its own is not shown. Left open.
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
@@ -595,6 +603,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes
 - Source: deals@ thread "Re: Coming to Indy, and we're buying" (msg 1a23806ce3840f3c); /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-reanalysis/1618-iowa-reanalysis.md
 - 2026-12-03 13:22 sync: no deals@ reply to Jessica since her 2 Dec 20:31 email. Left open.
+- 2026-12-04 13:25 sync: [verified email+file] ZBZ estimate 932 ($75,480, 3 Dec) received; Eran approved the rerun 04:10. On the bid with the JV fee, $65k still does not pass (profit $18,902); official MAO $55,100, all pass at $55k. Steele asked [[Levi Jacobs]] for a second estimate (4 Dec 01:27); Tal told Keon he will reply after hearing from the landlord's broker. No deals@ reply to Jessica yet. Still waiting-owner.
 
 ### OI-RINGGOLD-0312 — 1606 Ringgold: offer or pass (4/3, 5/3 checked)
 - Owner agent: Grok Bot / Deal Analysis (Eran, Tal decide)
@@ -622,6 +631,15 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: Eran says whether Near Eastside Indianapolis (ARV ~$140–150k per DeVonte) is in our buy box; then Deal Inbox drafts a reply from deals@ for Eran's approval. Nothing sent.
 - Needs owner approval: yes
 - Source: deals@ msg 1a23da6a1a529bed (3 Dec 22:44 Israel), thread 1a22d8c0b333b05c; [[DeVonte Harris]]
+- 2026-12-04 13:25 sync: [verified email] no deals@ reply to DeVonte since 3 Dec 22:44. Left open.
+
+### OI-5976-RANDOLPH-0412 — 5976 S Randolph St: upload or not (single-comp flip)
+- Owner agent: Deal Analysis (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-04 13:25
+- Next action: Eran decides whether to upload [[5976 S Randolph St]]. Flip passes at the $150k ask only on a 1-comp ARV ($272k; $500 cushion); trial/BRRRR do not pass; goodPotential no. Engine auto-post blocked (single_comp); uploads paused. Note the 23 Nov rule (passes at ask → upload) vs the single-comp block.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-04.md`; `/home/box/shared/deal-outcomes/analyses/2026-12-04/5976-s-randolph-st/5976-s-randolph-st.md`
 
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).

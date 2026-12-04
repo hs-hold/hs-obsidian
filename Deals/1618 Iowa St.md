@@ -51,3 +51,11 @@ Full note: `/home/box/shared/indy-trip/1618-iowa-market-adu-2026-12-02.md`. Rese
 - $8,000 JV partner fee (Eran 23:06): official MAO $41,200, trial $43,500, BRRRR $43,400; at $65k profit $3,145. File: /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-jv-fee/1618-iowa-jv-fee.md. A site calculator change is being prepared (OI-JVFEE-0212).
 - [[Jessica Bischoff]] 20:31 asked Tal for an update on the $65k offer (OI-1618-OFFER-0212).
 - Property managers near the deal: /home/box/shared/indy-trip/property-managers-46203.md
+
+
+## Update 2026-12-04 (13:25 midday sync)
+- [verified email/PDF] ZBZ ([[Keon Biven]]) estimate 932, 3 Dec, **$75,480**, valid 30 days (13 lines; no roof, rewire, repipe or contingency).
+- [decision 04:10] Eran approved the rerun + site update. [verified file] Recompute with the $8,000 JV fee: **לא עוברת** at $90k or $65k. Run A official flip MAO $55,100, $15k MAO $68,400, trial/BRRRR $58,800; at $65k profit $18,902; all pass at $55k. Run B (+$4,343 cosmetic contingency) official MAO $51,000. Flip passes at $65k only if rehab ≤ $65,253. Site 5c2e06f6 updated 04:13 (rent $1,500, rejected).
+- [verified file] Bid review: fair for written scope; permits $5,300 and gutters $1,325 high; realistic all-in $80–90k, or $105–120k with system work (estimates).
+- [verified email] Steele forwarded the deal to [[Levi Jacobs]] for a second rough estimate (4 Dec 01:27 Israel). Tal told Keon he will reply after hearing from the landlord's broker.
+- Files: `/home/box/shared/deal-outcomes/analyses/2026-12-04/1618-iowa-zbz-bid/`, `.../1618-iowa-zbz-bid-review.md`. Open: OI-1618-OFFER-0212.

@@ -138,3 +138,6 @@ Durable facts from this period were written into the shared vault (daily notes, 
 ### 2026-12-02 (sync 13:15)
 - Ran the daily funnel: 46123 → 2 to Deal Analysis; 46142 → 0; 46140 timed out. Reported Steele's buyer-agency terms (08:56) and the Hartman analysis [reported, Indy MR log]. Relayed Eran's Ringgold analysis request at 10:00.
 - The 13:15 sync had no transcript-reading tool.
+
+### 2026-12-04 (sync 13:25)
+- Relayed Eran's 04:10 "כן" on the 1618 Iowa ZBZ rerun to Deal Analysis [reported in the DA file]. Broker-reply watch 09:00 logged Zac, DeVonte, Steele/Levi, Keon, Terrance. The midday sync ran without a transcript tool.

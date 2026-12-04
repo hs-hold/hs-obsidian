@@ -16,3 +16,5 @@ tags: [contact, indy-trip]
 - Links: [[Indy Brokers]], [[Indy Trip Nov 2026]], [[2026-11-30]]
 
 - 2026-12-02 14:35 Israel: Tal (deals@) asked to move the Wednesday meeting to 9:30 instead of 9:00.
+
+- 2026-12-04 [verified email] Tal 00:13 Israel asked Zac to look at a property and give thoughts on the reno (msg 1a23df86bd15b6e9). Zac 03:40 Israel: in Phoenix, can do a call Fri 5 Dec, asks for the property info (msg 1a23eb6684a6f408).
