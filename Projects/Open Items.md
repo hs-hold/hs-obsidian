@@ -7,6 +7,9 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-04 23:20 Israel (evening brain sync). Transcripts not read: this executor run had no TS/code cell, so `searchTranscripts` / `readTranscript` (bot/memory) were not callable for Grok Bot or any of the 8 teammate ids. Fallback: vault commits (none since 6602c19), /home/box/shared (no new files since 13:20), deals@ Gmail (inbox + sent since 3 Dec 20:00), deals calendar 4–14 Dec (empty), GitHub (no PR since #411), Decisions Log / Eran Decisions by Topic (unchanged since 4 Dec 04:10).
+- Closed: none. Staled: none. New: none. Every open item re-checked; no closing evidence. No deals@ reply yet to Jessica (OI-1618-OFFER-0212), DeVonte (OI-DEVONTE-0312) or Keon; no Levi estimate yet. OI-BIGGERPOCKETS untouched.
+
 Verification 2026-12-04 13:25 Israel (midday brain sync). No transcript tool (memory.searchTranscripts / readTranscript) was exposed to this executor run, so the Grok Bot chat and all 8 teammate transcripts were not searched. Fallback: vault commits (none since ba52eb6), /home/box/shared since 3 Dec 23:15, deals@ Gmail, deals calendar and GitHub (read only).
 - Closed: none. Staled: none.
 - New: OI-5976-RANDOLPH-0412.

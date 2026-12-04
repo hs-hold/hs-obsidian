@@ -4,7 +4,7 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-04 13:19 Asia/Jerusalem from commit ba52eb6 2026-12-03 23:21 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-04 23:17 Asia/Jerusalem from commit 6602c19 2026-12-04 13:20 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
@@ -12,7 +12,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Role: main coordinator; coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rule: Content Insights studies content in depth and sends action plans to Grok Bot, which proposes to the owner; video study only with approval (owner, 2026-11-17).
 - Schedule: 21:27 (Grok Bot) [decision] All Skill Hunter recommendations approved, including deleting 4 superseded drafts; 21:29 rule: every new agent → Skill Hunter searches skills for it at once; 21:31 no …
-- Latest log (2026-12-04 (sync 13:25)): Relayed Eran's 04:10 "כן" on the 1618 Iowa ZBZ rerun to Deal Analysis [reported in the DA file]. Broker-reply watch 09:00 logged Zac, DeVonte, Steele/Levi, Keon, Terrance. The midday sync ran without a transcript tool.
+- Latest log (2026-12-04 (sync 23:20)): Evening sync ran as an executor subagent without a TS/code cell, so the `bot/memory` transcript functions could not be called; nothing new found in /home/box/shared, vault commits, deals@ sent mail, calendar or GitHub since midday.
 - Open: Register the 5 grok-trestle skills with all bots
 - Open: Owner: connect Obsidian desktop/mobile via Obsidian Git (guide section 4)
 - Open: Get the owner's answer on the 7 skill proposals and the two Avon queue items.
@@ -191,6 +191,8 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - New: OI-5976-RANDOLPH-0412 (owner: upload or not; single-comp flip). — [[2026-12-04]]
 - Notes: OI-1618-OFFER-0212 (ZBZ bid in; Levi estimate pending; $65k still does not pass on the bid), OI-DAILY-SEARCH-INTERRUPT, OI-C-WATCH, OI-DEVONTE-0312. — [[2026-12-04]]
 - Closed: none. Staled: none. — [[2026-12-04]]
+- Closed: none. Staled: none. New: none. — [[2026-12-04]]
+- All open items re-checked; no closing evidence in the readable sources. OI-BIGGERPOCKETS untouched. — [[2026-12-04]]
 - New: OI-RINGGOLD-0312 (offer or pass on 1606 Ringgold). — [[2026-12-03]]
 - Closed: OI-JVFEE-0212 (PRs #410/#411 merged). Staled: OI-INDY-TUE-MEETINGS (trip window over). — [[2026-12-03]]
 - Still waiting on Eran: reply to Jessica on 1618 Iowa $65k (OI-1618-OFFER-0212), Steele terms, Terrance reply, remove the paused Indy meeting-replies routine. — [[2026-12-03]]
@@ -263,6 +265,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ### [[2026-12-04]]
 - D: 04:10 (Eran, "כן", relayed by Grok Bot; quoted in the Deal Analysis file) [decision, verified file]: approved rerunning [[1618 Iowa St]] with the ZBZ written bid as official rehab and updating the …
 - Owner: [verified email] Tal (deals@) 3 Dec 23:52 Israel to Keon (ZBZ): will review the bid with partners and reply after hearing from the landlord's broker. 4 Dec 00:13 Israel to [[Zac Canull]]: asked him …
+- Owner: [verified email] No mail sent from deals@ since 4 Dec 00:13 Israel (Tal → Zac). No reply yet to [[Jessica Bischoff]] (1618 Iowa), [[DeVonte Harris]] (Near Eastside) or Keon's 05:03 follow-up.
 - C: ([[Deal Analysis]], 04:13) [verified file] [[1618 Iowa St]] ZBZ estimate 932 (3 Dec, $75,480, valid 30 days) recompute, with the $8,000 JV fee: לא עוברת at the $90k ask or at $65k.; Run A (bid …
 - C: ([[Deal Analysis]], 04:16) [verified file] ZBZ bid review: $75,480 is reasonable for the written scope; "Permits and dump fees" $5,300 and "gutters + pressure wash" $1,325 are high; "Basic Punch" …
 - C: ([[Deal Analysis]], 08:54) [verified file] [[5976 S Randolph St]] (46227, ask $150k, daily search run 8510fdcd): flip passes at the ask only on a 1-comp ARV of $272,000 (profit $30,502, 15.85% …
@@ -270,6 +273,10 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - A: (broker-reply watch 09:00, broker-replies-log.md) [verified email]; [[Zac Canull]] 03:40 Israel: in Phoenix; can do a call Fri 5 Dec; asks for the property info.; [[Steele Kruzel]] 01:27 Israel …
 - A: Daily search 4 Dec 08:00 (run 8510fdcd, zip 46227): 3 queued → 1 analyzed, 2 dropped. No funnel handoff file; queue at `/home/box/shared/deal-outcomes/funnel-queue-2026-12-04.json` (08:31).
 - A: deals@ otherwise: OpenBuyersList / unmatchedoffers Atlanta blasts only. Deals calendar 3–14 Dec: empty. GitHub: no PR merged or updated since #411.
+- A: [verified email] [[Keenan Mulherin]] (GPC) 22:37 Israel: 2296 Farley Ct, East Point GA 30344, 6/3, 1,908 sf + 1,000 sf finished basement, 1960 brick ranch, 0.49 ac, $155,000, his ARV $360–390k, rent …
+- A: [verified email] Abel Sencion (GPC) 19:24 Israel: walkthrough invite "today 3pm" for 975 Clarion Way, Lawrenceville GA 30044 ($339k, 4/2, 2,772 sf, ARV est. $460k, close by 27 Dec) and 71 Herbert …
+- A: [verified email] Jay Jason (elitepropertysupports) 23:06 Israel follow-up "Any feedback on Atlanta?" on the 30311 2/1 brick off-market (thread 1a2418bccea09116). Other Atlanta blasts: New Western …
+- A: Deals calendar 4–14 Dec: empty. GitHub: no PR merged or updated since #411.
 ### [[2026-12-03]]
 - D: [verified GitHub] The 2 Dec 23:06 JV-fee decision is now live on the site: PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 23:25 (482050cd) and PR #411 "Show a saved JV …
 - D: 13:24 (Eran) [decision] on [[1606 Ringgold Ave]]: "המטרה היא להחזיר לטווח ארוך ולעשות brrr" — the goal is a long-term hold via BRRRR.; Grok Bot's reply: for BRRRR, 5/3 gives the highest MAO $152,200 …

@@ -10,7 +10,7 @@ website: ""
 areas: "Metro Atlanta"
 status: active
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-04
 tags: [contact]
 ---
 # Keenan Mulherin
@@ -23,3 +23,5 @@ Market: [[Atlanta]]
 - [verified email] 2026-11-25 16:25 Israel: "Sounds good, no problem" on the East Point pass (msg 1a21319152852357).
 - [verified email] 2026-11-25 17:06 Israel: new deal "Full Rehab - Decatur - 3/1 - 1960" — small ranch, ARV assumes enclosing carport to a 4/2; tenant occupied, delivered vacant at closing (msg 1a2133edb7540256). Deal Inbox scope.
 - [reported] 2026-11-26: [[2170 Lilac Ln]] (the Decatur 3/1) analyzed with owner OK — REJECT; counter range $78k–$100k (owner only, not sent). No reply to Keenan yet.
+- [verified email] 2026-12-04 22:37 Israel: "Full Rehab - East Point - 6/3 - 1960": 2296 Farley Ct, East Point 30344, $155,000, ARV $360–390k (his), rent $2,650, close by 29 Dec (msg 1a242c673a204e07). East Point is the area we said we stay out of (25 Nov). Not analyzed; Deal Inbox scope.
+- [verified email] 2026-12-04 19:24 Israel: colleague Abel Sencion (470-418-0520) invited Eran to a walkthrough of 975 Clarion Way, Lawrenceville ($339k) and offered 71 Herbert Hayes Dr, Lawrenceville ($175k) (msg 1a2421619f874bdd).

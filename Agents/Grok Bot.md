@@ -141,3 +141,6 @@ Durable facts from this period were written into the shared vault (daily notes, 
 
 ### 2026-12-04 (sync 13:25)
 - Relayed Eran's 04:10 "כן" on the 1618 Iowa ZBZ rerun to Deal Analysis [reported in the DA file]. Broker-reply watch 09:00 logged Zac, DeVonte, Steele/Levi, Keon, Terrance. The midday sync ran without a transcript tool.
+
+### 2026-12-04 (sync 23:20)
+- Evening sync ran as an executor subagent without a TS/code cell, so the `bot/memory` transcript functions could not be called; nothing new found in /home/box/shared, vault commits, deals@ sent mail, calendar or GitHub since midday.
