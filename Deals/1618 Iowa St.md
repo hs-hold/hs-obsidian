@@ -59,3 +59,5 @@ Full note: `/home/box/shared/indy-trip/1618-iowa-market-adu-2026-12-02.md`. Rese
 - [verified file] Bid review: fair for written scope; permits $5,300 and gutters $1,325 high; realistic all-in $80–90k, or $105–120k with system work (estimates).
 - [verified email] Steele forwarded the deal to [[Levi Jacobs]] for a second rough estimate (4 Dec 01:27 Israel). Tal told Keon he will reply after hearing from the landlord's broker.
 - Files: `/home/box/shared/deal-outcomes/analyses/2026-12-04/1618-iowa-zbz-bid/`, `.../1618-iowa-zbz-bid-review.md`. Open: OI-1618-OFFER-0212.
+
+- 2026-12-05 19:27 [decision] Eran: ZBZ estimate 932 kept as ZBZ's price list for future Indy analyses ([[Indy Rehab Costs]]; commit 36e988e). 16:58 PR #419 (b46302c2) live click-test on this deal: site score badge shows a single 3.3/10. No deals@ reply to Jessica yet (OI-1618-OFFER-0212). [[2026-12-05]]

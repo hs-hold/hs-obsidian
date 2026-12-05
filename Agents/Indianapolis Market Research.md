@@ -90,3 +90,6 @@ First metro ranking 2026-11-09. Territory research and `/home/box/shared/indy-ar
 - אחרי 2 בדצמבר נשלח לערן סיכום סופי אחד בעברית, לפי הוראת הרוטינה. לא נשלחה ולא הוכנה טיוטת תשובה מכאן.
 - הרוטינה "Indy meeting replies watch" (indy-range-replies-watch) הושהתה; אי אפשר היה למחוק אותה בסיבוב הזה (רק הבעלים מוחק רוטינה לפי לוח זמנים). ערן יכול להסיר אותה מרשימת הרוטינות.
 - בסיכום: אין תשובות אנושיות מהמטווחים; סטיל (תנאי סוכן קונה ו-Hartman), זאק (פגישה נקבעה ל-2.12 ב-Hubbard & Cravens), פרנק פייל, נולן לאמקין, ג'ייק פוריצ'יה, ג'סיקה Bischoff (נפגשו ב-Iowa ב-1.12; שאלה ב-20:31 על הצעת $65k — כבר דווח), טרנט קיסטר, ומיילי מלאי מ-Invest With Ben. שתי חזרות מוקדמות: kkbuysindyhomes ו-Stacy@indypropertiesrus.
+
+### 2026-12-05 — brain sync 23:15 (from shared outputs / vault / GitHub)
+- 08:56 broker-reply watch logged Steele Kruzel / 1536 N Chester walk (`indy-trip/broker-replies-log.md`).

@@ -2,10 +2,15 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-04
+updated: 2026-12-05
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-05 23:15 Israel (evening brain sync). Transcripts not read: no transcript tool (bot/memory searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits dc902ef + 36e988e, /home/box/shared since 4 Dec 23:20 (deal-outcomes 2026-12-05 handoff, analyses, site-upload-queue; indy-trip/broker-replies-log.md; contractor-bids/zbz), deals@ Gmail since 4 Dec, deals calendar 4–16 Dec (empty), GitHub PRs #412–#417 and #419 merged 5 Dec, Decisions Log / Eran Decisions by Topic (5 Dec 11:02 and 19:27 added).
+- Closed: none. Staled: none. Every open item re-checked; none has closing evidence (merged PRs touch site BRRRR/JV/funnel display only; no deals@ reply to Jessica, DeVonte or Keon; no offers sent).
+- New: OI-PEAR-0512, OI-CHESTER-0512, OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512.
+- Notes added: OI-1618-OFFER-0212, OI-URGENT-INDY-3011, OI-DAILY-SEARCH-INTERRUPT, OI-C-WATCH. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-04 23:20 Israel (evening brain sync). Transcripts not read: this executor run had no TS/code cell, so `searchTranscripts` / `readTranscript` (bot/memory) were not callable for Grok Bot or any of the 8 teammate ids. Fallback: vault commits (none since 6602c19), /home/box/shared (no new files since 13:20), deals@ Gmail (inbox + sent since 3 Dec 20:00), deals calendar 4–14 Dec (empty), GitHub (no PR since #411), Decisions Log / Eran Decisions by Topic (unchanged since 4 Dec 04:10).
 - Closed: none. Staled: none. New: none. Every open item re-checked; no closing evidence. No deals@ reply yet to Jessica (OI-1618-OFFER-0212), DeVonte (OI-DEVONTE-0312) or Keon; no Levi estimate yet. OI-BIGGERPOCKETS untouched.
@@ -109,6 +114,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-02 23:16 sync: Eran 21:08 "תשאיר מעקב". The Indy outreach replies watch now runs with no end date (4 checks a day). Its 21:52 run found no new replies, and the check is now a saved script. C-4 stop-reporting messages are still unconfirmed, so this stays open.
 - 2026-12-03 13:22 sync: [verified a32ff3b] the separate "Indy meeting replies watch" (indy-range-replies-watch) was paused 09:52 after a final summary; Eran can delete it from his routines. The outreach watch (no end date) continues. C-4 still unconfirmed; left open.
 - 2026-12-04 13:25 sync: [verified log] 09:00 watch run logged Zac, DeVonte, Steele→Levi, Keon (ZBZ), Terrance. Watch running. C-4 still unconfirmed; left open.
+- 2026-12-05 23:15 sync: [verified log] 08:56 watch entry logged Steele/Chester. Watch running; C-4 still unconfirmed; left open.
 
 ### OI-NOLAN-CALL — Tal / Nolan call
 - Owner agent: Grok Bot (coordinate only; Tal calls)
@@ -380,6 +386,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-03 13:22 sync: no 3 Dec funnel handoff on the box (last is deal-analysis-handoff-2026-12-02-funnel.md). Unclear whether the 08:00 run ran and wrote only to the site. Left open.
 - 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:08] Grok Bot's status summary to Eran listed this item as still open (and OI-JVFEE-0212 as done). Consistent; left open.
 - 2026-12-04 13:25 sync: [verified file] 4 Dec 08:00 run 8510fdcd queued 3 rows from 46227 (funnel-queue-2026-12-04.json, 08:31); Deal Analysis worked them by 08:55 (1 analyzed, 2 dropped; 1462 Standish was already sold = stale queue row). No funnel handoff file; whether the routine finished on its own is not shown. Left open.
+- 2026-12-05 23:15 sync: no 5 Dec funnel-queue or funnel handoff file on the box (the 07:57 handoff is the Deal Inbox scan; DA worked only Hoosier + Pear). Whether the 08:00 daily search ran is not shown. Left open.
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
@@ -499,6 +506,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
   - No offer emails from deals@. Left open.
 
 - 2026-12-02 23:16 sync: 1618 Iowa re-analyzed and site deal 5c2e06f6 overwritten 22:47 (Eran approved 22:40); doesn't pass at ask. Jessica asked about the $65k offer (see OI-1618-OFFER-0212).
+- 2026-12-05 23:15 sync: [verified email] Chester: Steele walked it 4 Dec (near-gut, ~$100k rehab), ask cut to $74,990 OBO, offers due Mon 7 Dec 12:00 ET → tracked in OI-CHESTER-0512. Left open.
+
 ### OI-BATCH2-REPLIES-3011 — Replies to the 169 batch-2 outreach emails (30 Nov)
 - Owner agent: Deal Inbox & Outreach (log: Grok Bot reply watch)
 - Status: open
@@ -607,6 +616,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: deals@ thread "Re: Coming to Indy, and we're buying" (msg 1a23806ce3840f3c); /home/box/shared/deal-outcomes/analyses/2026-12-02/1618-iowa-reanalysis/1618-iowa-reanalysis.md
 - 2026-12-03 13:22 sync: no deals@ reply to Jessica since her 2 Dec 20:31 email. Left open.
 - 2026-12-04 13:25 sync: [verified email+file] ZBZ estimate 932 ($75,480, 3 Dec) received; Eran approved the rerun 04:10. On the bid with the JV fee, $65k still does not pass (profit $18,902); official MAO $55,100, all pass at $55k. Steele asked [[Levi Jacobs]] for a second estimate (4 Dec 01:27); Tal told Keon he will reply after hearing from the landlord's broker. No deals@ reply to Jessica yet. Still waiting-owner.
+- 2026-12-05 23:15 sync: [verified commit 36e988e] Eran 19:27 kept the ZBZ bid as ZBZ's price list (does not decide the Jessica reply). No deals@ reply to Jessica, no Levi estimate in deals@. Still waiting-owner.
 
 ### OI-RINGGOLD-0312 — 1606 Ringgold: offer or pass (4/3, 5/3 checked)
 - Owner agent: Grok Bot / Deal Analysis (Eran, Tal decide)
@@ -643,6 +653,46 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: Eran decides whether to upload [[5976 S Randolph St]]. Flip passes at the $150k ask only on a 1-comp ARV ($272k; $500 cushion); trial/BRRRR do not pass; goodPotential no. Engine auto-post blocked (single_comp); uploads paused. Note the 23 Nov rule (passes at ask → upload) vs the single-comp block.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-04.md`; `/home/box/shared/deal-outcomes/analyses/2026-12-04/5976-s-randolph-st/5976-s-randolph-st.md`
+
+### OI-PEAR-0512 — 131 Pear St SE (Atlanta): offer / upload or pass
+- Owner agent: Deal Analysis (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-05 23:15
+- Next action: Eran decides on [[131 Pear St SE]] ($104,450 ask): flip doesn't pass (MAO $96,800); trial/BRRRR pass thin at the ask (CF $310/$250); goodPotential true (fragile) — confirm Eran was told per the 25 Nov good-potential rule. Offers due Mon 7 Dec 6 PM ET. Foreclosure notice + rail + schools risks. Upload would be an Atlanta deal while uploads are paused and the engine single-comp block applies. Any email to Matthew Gioia needs approval.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-05.md`; `/home/box/shared/deal-outcomes/analyses/2026-12-05/131-pear-st-se/131-pear-st-se.md`
+
+### OI-CHESTER-0512 — 1536 N Chester Ave: reduced ask $74,990, offers due Mon 7 Dec noon ET
+- Owner agent: Grok Bot / Tal (Eran, Dvir, Tal decide)
+- Status: waiting-owner
+- Updated: 2026-12-05 23:15
+- Next action: partners decide offer or pass on [[1536 N Chester Ave]] after Steele's walk (near-gut, up to ~$100k rehab; our 30 Nov flip MAO $41.4k on $58.1k rehab). Deadline Mon 7 Dec 12:00 PM ET (19:00 Israel). Re-run analysis only if Eran asks.
+- Needs owner approval: yes
+- Source: deals@ thread 1a243f4b05a94de3 (Steele 5 Dec 04:07/04:23 Israel; Tal 04:18/04:25); `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-12-05.md`
+
+### OI-SUPABASE-IO-0512 — Supabase hsdeals-claude-code running out of Disk IO budget
+- Owner agent: Grok Bot
+- Status: open
+- Updated: 2026-12-05 23:15
+- Next action: check Supabase usage (what drives Disk IO: funnel/screen writes, realtime retries such as the deal_messages 404 loop fixed in #419) and propose a fix or plan change to Eran. Any plan/billing change needs approval.
+- Needs owner approval: yes (plan change)
+- Source: deals@ email from Supabase 5 Dec 17:15 Israel (msg 1a246c695830c9c8)
+
+### OI-DEALMSG-TABLE-0512 — `deal_messages` table missing on the live database
+- Owner agent: Grok Bot (cloud agent)
+- Status: open
+- Updated: 2026-12-05 23:15
+- Next action: decide whether to apply the create-table migration for `deal_messages` (PGRST205 404 on live). PR #419 stopped the realtime channel after the failed read; migration not applied. Needs Eran's approval for a live DB migration.
+- Needs owner approval: yes
+- Source: PR #419 body (merged 5 Dec 16:58 Israel, b46302c2)
+
+### OI-SITE-VIEWS-0512 — Deals site two views (Claude old view vs Grok view)
+- Owner agent: Grok Bot (cloud agents)
+- Status: in-progress (verify)
+- Updated: 2026-12-05 23:15
+- Next action: confirm with Eran in a real browser that the old view is exactly Claude's latest site and the Grok view's top search returns only Grok-uploaded deals; formulas checked end to end (decision 11:02). [verified GitHub] PR #416 2020b8b3 + #417 df54a006 (11:43) and #419 b46302c2 (16:58, live click-tested) merged. Close when Eran confirms or a browser test report shows both views.
+- Needs owner approval: no (confirmation only)
+- Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 
 ## History (closed, keep)
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).

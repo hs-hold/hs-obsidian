@@ -26,3 +26,5 @@ Market: [[Indianapolis]] · Zip: [[46201]] · Daily note: [[2026-11-30]]
 - 2026-12-01 16:05 [verified file] [[Deal Analysis]] comps refresh: ARV $156,600, unchanged (2 comps, low confidence).
   - The offer deadline was 1 Dec 12:00 ET (19:00 Israel). No offer email from deals@ was found (sent search 23:20).
   - File: `/home/box/shared/deal-outcomes/analyses/2026-12-01/1536-n-chester-ave/1536-n-chester-ave-comps.md`.
+
+- 2026-12-05 04:07 Israel [verified email, msgs 1a243f4b05a94de3 / 1a24403b86bde03a] [[Steele Kruzel]] walked it: near-gut — foundation wall bowing, leak, crack, mold; sloping floors, subfloors shot, joists need jacking; full drywall gut, likely full rewire; older furnace works; all new windows; roof sag, soffits; rough garage. Steele: up to ~$100k rehab. Photos https://photos.app.goo.gl/wUyi9fS8WUTn7yRN8 . IBM reduced ask to **$74,990 OBO; offers due Mon 7 Dec 12:00 PM ET**, COE 5 Jan 2027, $5k non-refundable EMD. Tal: will review with partners. Our 30 Nov verdict (ARV $156.6k, rehab $58.1k, flip MAO $41.4k) predates the walk; re-run only if Eran asks. → [[Open Items]] OI-CHESTER-0512. [[2026-12-05]]

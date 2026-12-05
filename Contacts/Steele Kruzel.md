@@ -43,3 +43,4 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
   - He offers to send a buyer's agency agreement. Owner decision pending → OI-STEELE-TERMS-0212.
 - 2026-12-02 04:22 Israel [verified email, msg 1a2348f881ebd6d4]: forwarded [[3457 N Hartman Dr]] (walkthrough 2 PM ET), proposing Hartman first and then [[1618 Iowa St]].
 - 2026-12-04 01:27 Israel [verified email, msg 1a23e3c2d3e9eee7]: forwarded [[1618 Iowa St]] to contractor [[Levi Jacobs]] for a rough estimate for Tal.
+- 2026-12-05 04:07 Israel: walked [[1536 N Chester Ave]] (near-gut, ~$100k rehab estimate), sent photos 04:23; Tal will review with partners. [verified email]

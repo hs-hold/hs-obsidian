@@ -144,3 +144,8 @@ Durable facts from this period were written into the shared vault (daily notes, 
 
 ### 2026-12-04 (sync 23:20)
 - Evening sync ran as an executor subagent without a TS/code cell, so the `bot/memory` transcript functions could not be called; nothing new found in /home/box/shared, vault commits, deals@ sent mail, calendar or GitHub since midday.
+
+### 2026-12-05 — brain sync 23:15 (from shared outputs / vault / GitHub)
+- 11:02 logged Eran's two-view site decision (dc902ef); cloud-agent PRs #412–#417, #419 merged (BRRRR edit restore, Grok view separation, funnel queue fixes); lesson: click-test site fixes in a real browser before asking to merge.
+- 19:27 saved ZBZ price list (36e988e).
+- 23:15 evening brain sync: no transcript tool again; 5 new OIs; 3 Drive items filed.

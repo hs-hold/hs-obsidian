@@ -107,3 +107,8 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 ### 2026-12-04 (sync 13:25; from /home/box/shared)
 - 04:13 [[1618 Iowa St]] ZBZ-bid recompute (Eran approved 04:10): לא עוברת at $90k/$65k; official MAO $55,100; site 5c2e06f6 updated. 04:16 bid review ($75,480 fair for written scope; all-in $80–120k).
 - 08:54 daily-search queue (46227): [[5976 S Randolph St]] single-comp flip-only marginal pass, held for owner decision; 1462 Standish (sold) and 3618 Ferncliff (already analyzed) dropped.
+
+### 2026-12-05 — brain sync 23:15 (from shared outputs / vault / GitHub)
+- Analyzed 3 Hoosier Indy deals (3477 Birchwood, 3601 N Kenwood, 252 Hendricks): all לא עוברות, no payload.
+- ~22:48 analyzed [[131 Pear St SE]] (Atlanta) on Eran's request: flip fails, trial/BRRRR pass thin, goodPotential fragile; not uploaded, owner decision (OI-PEAR-0512).
+- Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-05.md` (transcript not readable this run).

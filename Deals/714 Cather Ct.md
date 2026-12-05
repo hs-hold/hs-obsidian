@@ -51,3 +51,5 @@ Property: 4 bd / 2 ba, 1,788 sf total finished (bi-level / split-foyer, above/be
 ## Log
 - 2026-11-20: lead from wholesaler Adam (WhatsApp to Eran), relayed by Deal Inbox.
 - 2026-11-20: analysis `/home/box/shared/deal-outcomes/analyses/2026-11-20/714-cather-ct-stone-mountain-ga-30088.md` (+ `.payload.json`, raw in `cather-raw/`).
+
+- 2026-12-05 15:08 Israel [verified email, msg 1a2465254a67baed] re-offered by Jazmin Lewis (jazmin@jazzyoutflipping.com) at **$142,000** ("in your ZIP box 30088"). Previously rejected 20 Nov at $143k (ARV $225k, rehab $87.4k). Not re-analyzed. [[2026-12-05]]
