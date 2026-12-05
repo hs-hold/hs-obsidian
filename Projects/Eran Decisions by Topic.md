@@ -161,3 +161,6 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 
 ### 1618 Iowa ZBZ bid (2026-12-04; added by the 13:25 midday sync)
 - SETTLED (04:10): rerun 1618 Iowa on the ZBZ bid ($75,480) and update site record 5c2e06f6 only (no Urgent Indy, stays rejected). Result: $65k still does not pass on the bid; official MAO $55,100.
+
+### Deals site views (2026-12-05)
+- SETTLED (11:02): deals site gets a display setting with two separate views: old view = exactly Claude's latest site; Grok view = Grok Deals, Hot Deals etc. improved, whose top search finds only Grok-uploaded deals, fully separate. Site to be tested locally end to end, formulas checked, and improved for ease, accuracy and smoothness.

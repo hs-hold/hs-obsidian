@@ -2,7 +2,7 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-11-25
+updated: 2026-12-05
 tags: [project, decisions]
 ---
 # Decisions Log
@@ -217,3 +217,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 ## 2026-12-04 (added by the 13:25 midday brain sync)
 - 2026-12-04 04:10 — [decision] [[1618 Iowa St]]: Eran "כן" — rerun with the ZBZ written bid (estimate 932, $75,480) as official rehab and update the existing site record 5c2e06f6 only; no Urgent Indy, status stays rejected. Source: Eran via Grok Bot, quoted in `/home/box/shared/deal-outcomes/analyses/2026-12-04/1618-iowa-zbz-bid/1618-iowa-zbz-bid.md`; posted 04:13:47 (HTTP 200).
+
+## 2026-12-05
+- 2026-12-05 11:02 — [decision] Eran: deals site gets a display setting with two separate views: old view = exactly Claude's latest site; Grok view = Grok Deals, Hot Deals etc. improved, whose top search finds only Grok-uploaded deals, fully separate. Site to be tested locally end to end, formulas checked, and improved for ease, accuracy and smoothness. Source: Eran, Grok Bot chat t1192u (Asia/Jerusalem).
