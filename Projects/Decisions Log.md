@@ -220,3 +220,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 ## 2026-12-05
 - 2026-12-05 11:02 — [decision] Eran: deals site gets a display setting with two separate views: old view = exactly Claude's latest site; Grok view = Grok Deals, Hot Deals etc. improved, whose top search finds only Grok-uploaded deals, fully separate. Site to be tested locally end to end, formulas checked, and improved for ease, accuracy and smoothness. Source: Eran, Grok Bot chat t1192u (Asia/Jerusalem).
+- 2026-12-05 19:27 — [decision] Eran: keep ZBZ (Keon Biven) estimate 932 prices ($75,480, 1618 Iowa, 3 Dec 2026) as this contractor's price list and use them in future analyses. Saved in [[Indy Rehab Costs]] "ZBZ actual bid prices". Source: Grok Bot chat t1196u.
