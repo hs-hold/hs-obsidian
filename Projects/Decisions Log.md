@@ -228,3 +228,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-06 17:46 (Eran, voice call via Grok Bot) [decision] DealScore (dealscore.net) is not relevant and should be forgotten: no account, no alerts check, no monitoring, no use in analyses. Retracts the 17:43 entry (comp evaluation purpose). OI-DEALSCORE-2611 closed.
 
 - 2026-12-06 17:51 (voice): Indy broker+contractor reply watch routine ("Indy outreach replies watch", set Nov 29 to run 4x daily 9/12/15/18 Indiana time) changed to once daily, because Tal left Indianapolis and real-time monitoring is no longer needed.
+- 2026-12-06 17:53 (voice): Indy trip monitoring ended. Deleted the 3x-daily "Indy broker reply watch" routine (set Nov 23). The once-daily "Indy outreach replies watch" (Nov 29 blast) keeps running.
