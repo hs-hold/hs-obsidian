@@ -2,7 +2,7 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-05
+updated: 2026-12-06
 tags: [project, decisions]
 ---
 # Decisions Log
@@ -221,3 +221,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 ## 2026-12-05
 - 2026-12-05 11:02 — [decision] Eran: deals site gets a display setting with two separate views: old view = exactly Claude's latest site; Grok view = Grok Deals, Hot Deals etc. improved, whose top search finds only Grok-uploaded deals, fully separate. Site to be tested locally end to end, formulas checked, and improved for ease, accuracy and smoothness. Source: Eran, Grok Bot chat t1192u (Asia/Jerusalem).
 - 2026-12-05 19:27 — [decision] Eran: keep ZBZ (Keon Biven) estimate 932 prices ($75,480, 1618 Iowa, 3 Dec 2026) as this contractor's price list and use them in future analyses. Saved in [[Indy Rehab Costs]] "ZBZ actual bid prices". Source: Grok Bot chat t1196u.
+
+## 2026-12-06
+- 2026-12-06 10:19 — [decision] Eran (voice call): Tal is back from Indianapolis and is no longer there. All Indy deals, contractors, interns, wholesalers and everything that happened in Indy is handled. Named examples included 1536 N Chester, 3457 N Hartman, contractors ranked 16–30, wholesalers, and active properties. In [[Open Items]], 16 Indy trip deal/outreach/property/meeting items were closed (status change only, text kept, moved to History): OI-NOLAN-CALL, OI-BOUNCE, OI-EDWIN-1621, OI-FRANKLIN-60K, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-CONTRACTORS-1630-3011, OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011, OI-MITTHOEFER-0112, OI-NEWCONTACTS-0112, OI-1618-OFFER-0212, OI-RINGGOLD-0312, OI-5976-RANDOLPH-0412, OI-CHESTER-0512, OI-NORWICH-2811. Left open (not a settled trip task): OI-C-WATCH (standing outreach-replies watch; Eran 2 Dec “תשאיר מעקב”), OI-URGENT-RULE-0112 (standing Urgent Indy Deals posting rule), OI-STEELE-TERMS-0212 (forward-looking buyer’s agency terms), OI-DEVONTE-0312 (forward-looking Near Eastside buy-box), OI-IWB-2811 (narrowed to tax district 701 canonical source only). No text was deleted. Source: Eran, voice call 6 Dec 2026 ~10:19 Asia/Jerusalem.
