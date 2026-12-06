@@ -109,6 +109,8 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ## Open
 
+Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) and OI-PRIVY-0312 (Eran opens Privy himself, no bot use), per Eran's voice call.
+
 ### OI-C-WATCH — Widen and verify the Indy broker reply watch
 - Owner agent: Grok Bot
 - Status: waiting-verification
@@ -203,17 +205,6 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 - 2026-12-02 23:16 sync: Tal (deals@, 14:35 Israel) asked Zac to move the Wed meeting to 9:30. Whether the meetings happened is not recorded.
 - [stale] 2026-12-03 13:22 sync: the 1–2 Dec meeting dates passed and the trip ended (return Thu 3 Dec, OI-TRIP-FLIGHTS); Indy MR closed its meeting-replies watch at 09:52 (a32ff3b). Meeting outcomes (Zac, Steele) are not recorded anywhere; follow-ups live in OI-STEELE-TERMS-0212.
-
-### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
-- Owner agent: Deal Analysis
-- Status: waiting-owner
-- Updated: 2026-11-25
-- Next action: [reported, files] engine v3 research re-run (~21:44–23:10) shows 1318 Bacon St FAIL at ask and 15% off, 10160 Park Stream FAIL at both, 3667 Cedar Pine PASS at 15% off. Reconcile which verdict stands and whether Bacon / Park Stream stay on the site; tell the owner.
-- Needs owner approval: yes for removing anything from the site
-- Source: /home/box/shared/deal-engine/reports/2026-11-23-rerun/summary.md; /home/box/shared/deal-outcomes/analyses/2026-11-23/rerun-v3/REPORT.md
-- Notes: 25 Nov voice review — Eran decided to remove all three (1318 Bacon St, 10160 Park Stream Dr, 3667 Cedar Pine Pl) from the site. Verified via read-only `deal-analysis-ingest?resolve=` that all three remain in `deals` (`analysis_source: deal analysis bot`), even though `post_results.json` (Nov 23) already posted `outcome: rejected`. `deal-analysis-ingest` has no delete/hide endpoint and `classifyAnalyst` uses a 25% band ignoring `outcome`, so Park Stream (21.2% off) and Cedar Pine (0.4% off in DB; 17.0% off after Nov 24 S44 $20K bath update) still render on Relevant. Removal requires either a direct Supabase DB write (delete/un-source the 3 rows on `ywvdyogbdptfyclgjbpf`) or a site-code filter/15%-band change; nothing modified directly.
-- [verified] 2026-11-25 13:20 sync: Cedar Pine re-POSTed 11:23 as `rejected`, `worksWithDiscount: false` (post_result.json). PR #398 (open) makes rows with outcome rejected or > 15% off render as Rejected, which would cover Park Stream and Cedar Pine once merged; 1318 Bacon St (was "passed") still needs the removal method chosen. Note: Cedar Pine is flagged good potential ($148/mo at 15% off) under the 10:56 rule — owner may want to reconsider removing it.
-- 2026-11-27 13:15 sync: [verified] PR #398 merged 11:36 (98eaef97) — per its rules, Park Stream and Cedar Pine (outcome rejected / >15% off) should now render as Rejected on the site; 1318 Bacon St (posted passed) still needs the removal method chosen. Not checked on the live site. Left open.
 
 ### OI-REPO-TEMPLATES — Templates from hoangtng/real-estate-agents
 - Owner agent: Grok Bot
@@ -451,14 +442,6 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-03 13:22 sync: CLOSED. Evidence: [verified GitHub] PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 2026-12-02 23:25 Israel (482050cd); PR #411 "Show a saved JV partner fee in the flip total on any payout" merged 23:39 (457e8b60). Site-only. ~~The owner's merge approval itself is not visible in the sources this run could read.~~ [stale 2026-12-03 13:40: replaced below]
 - 2026-12-03 13:40 follow-up: [verified, Grok Bot chat 2 Dec 23:40] PR #411 (457e8b6) was merged after Eran's explicit approval. Approval evidence confirmed; stays closed.
 
-### OI-PRIVY-0312 — Privy: get an account? manual workflow vs bot use
-- Owner agent: Grok Bot
-- Status: waiting-owner
-- Updated: 2026-12-03 13:40
-- Next action: Eran decides (a) whether to get Privy and (b) manual workflow (he searches Privy, sends addresses/screenshots, the bot analyzes) vs letting the bot use the account (his call; low pace, stop at first warning). Privy Terms (updated 5 Jun 2026) explicitly prohibit bots/automated access; account can be suspended/closed without refund; auto-renew; own use only.
-- Needs owner approval: yes (decision)
-- Source: Grok Bot chat 3 Dec 10:40–10:41; [[Privy]]
-
 ### OI-PEAR-0512 — 131 Pear St SE (Atlanta): offer / upload or pass
 - Owner agent: Deal Analysis (Eran decides)
 - Status: waiting-owner
@@ -492,6 +475,29 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 
 ## History (closed, keep)
+
+### OI-PRIVY-0312 — Privy: get an account? manual workflow vs bot use
+- Owner agent: Grok Bot
+- Status: closed
+- Updated: 2026-12-06 17:57
+- Next action: Eran decides (a) whether to get Privy and (b) manual workflow (he searches Privy, sends addresses/screenshots, the bot analyzes) vs letting the bot use the account (his call; low pace, stop at first warning). Privy Terms (updated 5 Jun 2026) explicitly prohibit bots/automated access; account can be suspended/closed without refund; auto-renew; own use only.
+- Needs owner approval: yes (decision)
+- Source: Grok Bot chat 3 Dec 10:40–10:41; [[Privy]]
+- Closed 2026-12-06 17:57 (Eran, voice): Eran opens Privy himself as a personal action; bots never connect to or use Privy (terms prohibit bots). He will send screenshots/results to use in deal analysis. Decisions Log 2026-12-06 17:57.
+
+
+### OI-V3-RECHECK — v3 re-run contradicts 20:56 uploads
+- Owner agent: Deal Analysis
+- Status: closed
+- Updated: 2026-12-06 17:57
+- Next action: [reported, files] engine v3 research re-run (~21:44–23:10) shows 1318 Bacon St FAIL at ask and 15% off, 10160 Park Stream FAIL at both, 3667 Cedar Pine PASS at 15% off. Reconcile which verdict stands and whether Bacon / Park Stream stay on the site; tell the owner.
+- Needs owner approval: yes for removing anything from the site
+- Source: /home/box/shared/deal-engine/reports/2026-11-23-rerun/summary.md; /home/box/shared/deal-outcomes/analyses/2026-11-23/rerun-v3/REPORT.md
+- Notes: 25 Nov voice review — Eran decided to remove all three (1318 Bacon St, 10160 Park Stream Dr, 3667 Cedar Pine Pl) from the site. Verified via read-only `deal-analysis-ingest?resolve=` that all three remain in `deals` (`analysis_source: deal analysis bot`), even though `post_results.json` (Nov 23) already posted `outcome: rejected`. `deal-analysis-ingest` has no delete/hide endpoint and `classifyAnalyst` uses a 25% band ignoring `outcome`, so Park Stream (21.2% off) and Cedar Pine (0.4% off in DB; 17.0% off after Nov 24 S44 $20K bath update) still render on Relevant. Removal requires either a direct Supabase DB write (delete/un-source the 3 rows on `ywvdyogbdptfyclgjbpf`) or a site-code filter/15%-band change; nothing modified directly.
+- [verified] 2026-11-25 13:20 sync: Cedar Pine re-POSTed 11:23 as `rejected`, `worksWithDiscount: false` (post_result.json). PR #398 (open) makes rows with outcome rejected or > 15% off render as Rejected, which would cover Park Stream and Cedar Pine once merged; 1318 Bacon St (was "passed") still needs the removal method chosen. Note: Cedar Pine is flagged good potential ($148/mo at 15% off) under the 10:56 rule — owner may want to reconsider removing it.
+- 2026-11-27 13:15 sync: [verified] PR #398 merged 11:36 (98eaef97) — per its rules, Park Stream and Cedar Pine (outcome rejected / >15% off) should now render as Rejected on the site; 1318 Bacon St (posted passed) still needs the removal method chosen. Not checked on the live site. Left open.
+- Closed 2026-12-06 17:57 (Eran, voice): removing 1318 Bacon St from the site is not needed; do not do it. Park Stream / Cedar Pine already render as Rejected via PR #398. Decisions Log 2026-12-06 17:57.
+
 
 ### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
 - Owner agent: Grok Bot
