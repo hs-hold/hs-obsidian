@@ -248,7 +248,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 ### OI-SCREEN-QUALITY-2511 — Quick-screen findings: 5-per-run cap and low_comps hold
 - Owner agent: Grok Bot (site quick screen only — never the Deal Analysis agent, per 24 Nov separation rule)
 - Status: waiting-owner
-- Updated: 2026-11-30 13:25
+- Updated: 2026-12-06 17:55
 - Next action: owner decides whether to (a) let screen passes beyond the 5-per-run cap reach Deal Analysis (4515 Primrose Ave, 4532 Indianola Ave, 4846 Crittenden Ave, 5153 Kingsley Dr — all 13–16% off, inside the 15% rule) and (b) relax/review the `low_comps` hold (3369 Broadway St $135k ask, screen ARV $353k; 3745 Winthrop Ave). Also check the possible 30-s health polling loop on 46201/46205 (API waste watch only) and the screen missing already-renovated homes. Read-only report; nothing changed.
 - Needs owner approval: yes (any screen change / sending those houses to analysis)
 - Source: `/workspace/exports/screening-quality-25-11.txt` (20:02); Drive דוחות ומחקר "דוח איכות הסינון — 24 שעות עד 25.11.2026"; [[Deal Pipeline]]; [[2026-11-25]]
@@ -259,6 +259,7 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-11-28 13:30 sync: PR #399 still open, not merged (GitHub, last update 27 Nov 14:50 Israel). Cap / tax cards: no answer found. Left open.
 - 2026-11-29 23:17 evening sync: [verified GitHub] PR #399 (low_comps exception) still open, not merged; no merges since #398 except #400 (unrelated timeout fix). Left open.
 - 2026-11-30 13:25 sync: [verified GitHub] PR #399 still open, not merged. Merged since: #401/#402 (Grok time filters), #403 (Analyzed status) — unrelated. Left open.
+- 2026-12-06 17:55 [owner rule, voice]: the low_comps block must have an exception: do NOT skip/block a house that has at least 2 very relevant comps sold in the last 6 months within 0.5 mi when the deal shows very high potential, even if the comp-count threshold would otherwise block it. Rule capture only; filter code not changed yet. Check PR #399 against this rule before any merge (Decisions Log 2026-12-06 17:55).
 
 ### OI-PAUL-SCHERRER — Call with Paul Scherrer (Indy broker, GPC intro)
 - Owner agent: Grok Bot (track only)
