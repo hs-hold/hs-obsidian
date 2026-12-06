@@ -236,3 +236,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-06 17:58 (voice): Privy addition: Deal Analysis (or any agent analyzing deals) that needs Privy information asks Eran for it, and he sends a screenshot.
 - 2026-12-06 18:00 (voice): Owner preference: when Grok Bot makes a code change and merges it, do the whole change and merge in one single step, not several separate stages. Applies to all future code changes and merges.
 - 2026-12-06 18:02 (voice): Closed Indy items OI-C-WATCH (reply watch; now once daily) and OI-URGENT-RULE-0112, per Eran.
+- 2026-12-06 18:05 (voice): One combined funnel PR (#399): Dec 6 comp rule + timeout auto-resume (only stuck batches, max 2-3 retries) + remove 5-deals-per-day cap. Merge only after real-browser click test and Eran's approval in chat (one step); deploy only with his approval. Approval card posted in chat 18:07.
