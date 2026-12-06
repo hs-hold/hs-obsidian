@@ -10,6 +10,8 @@ tags: [project, tracker]
 Verification 2026-12-06 13:25 Israel (midday brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits 8a7d2da + 9dab58b, /home/box/shared since 5 Dec 23:15 (no new outputs outside the vault), agent-rules git (no commits), deals@ Gmail since 5 Dec (only a Pathwaize promo after the last sync; Ramundo Dr / 1111 MLK already logged), deals calendar 6–20 Dec (empty), GitHub (no PR merged/updated since #419).
 - Closed: none. Staled: OI-GOODPOT-3011, OI-GOODPOT-0112, OI-GOODPOT-0212 (Indy good-potential flags made moot by Eran 6 Dec 10:19 decision that all Indy deals are handled; 9dab58b). Every other open item re-checked: no closing evidence; left open (OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512, OI-PEAR-0512 still await Eran). New: none. OI-BIGGERPOCKETS untouched.
 
+Verification 2026-12-06 17:46 Israel (owner voice call via Grok Bot): [decision] Eran: DealScore not relevant, forget it. Closed OI-DEALSCORE-2611 (moved to History, text kept). No other open item references DealScore. No deletions.
+
 Verification 2026-12-06 17:42 Israel (owner voice call via Grok Bot): [decision] Eran: all open Indy deals, Indy contacts and secretary Indy tasks are handled. Closed and moved to History (status only, text kept): OI-STEELE-TERMS-0212, OI-DEVONTE-0312, OI-IWB-2811. Left open pending Eran's word: OI-C-WATCH (he said 2 Dec to keep the watch; the 'Indy broker reply watch' routine still runs), OI-URGENT-RULE-0112 (standing posting rule, not a task). No deletions.
 
 Verification 2026-12-06 10:19 Israel (owner voice call, מזכירה): [decision] Eran: Tal is back from Indianapolis; all Indy deals, contractors, interns, wholesalers and everything that happened in Indy is handled. Closed and moved to History (status change only, text kept): OI-NOLAN-CALL, OI-BOUNCE, OI-EDWIN-1621, OI-FRANKLIN-60K, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-CONTRACTORS-1630-3011, OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011, OI-MITTHOEFER-0112, OI-NEWCONTACTS-0112, OI-1618-OFFER-0212, OI-RINGGOLD-0312, OI-5976-RANDOLPH-0412, OI-CHESTER-0512, OI-NORWICH-2811 (16). Left open, Indy-related but not a closed trip task: OI-C-WATCH (standing outreach watch, Eran 2 Dec “תשאיר מעקב”), OI-URGENT-RULE-0112 (standing Urgent Indy Deals posting rule), OI-STEELE-TERMS-0212 (forward-looking buyer’s agency terms), OI-DEVONTE-0312 (forward-looking Near Eastside buy-box), OI-IWB-2811 (narrowed to tax district 701 canonical source only). Already stale/done untouched (OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-JVFEE-0212). OI-BIGGERPOCKETS untouched. No deletions.
@@ -305,15 +307,6 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:57] Terrance replied 2 Dec 15:41 (thread 1a21958fe29260cc). Grok Bot handed it to Deal Inbox to draft our reply for Eran's approval only; nothing sent. Contract Desk to be flagged if the buyer disclosure agreement needs review. Status: our reply draft pending with Deal Inbox → Eran approval.
 - [stale] 2026-12-03 23:20: moot — [verified email] Terrance sent a property sheet 18:27 (Atlanta 3/2.5, ask $160k) and at 19:08 Israel (msg 1a23ce0a8199d18a) wrote the offer deadline passed and they will not move forward. The Deal Inbox reply draft is no longer needed; nothing was sent.
 
-### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
-- Owner agent: Grok Bot
-- Status: waiting-owner
-- Updated: 2026-11-27 13:40
-- Next action: [reported] 16:51 Israel Eran sent https://dealscore.net/off-market-deals (wholesaler off-market deal marketplace that grades deals, no fee; listings load dynamically). Grok Bot asked whether to (1) check its Indy deals now, (2) evaluate it as a regular deal source, or (3) keep it as reference only. No answer yet. Do nothing beyond that until Eran decides.
-- Needs owner approval: yes (owner decision)
-- Source: Grok Bot chat transcript 2026-11-26 16:51; [[2026-11-26]]
-- 2026-11-27 13:40 follow-up: asked 26–27 Nov, unanswered. At 11:10 Eran replied to the DealScore card with a different question. Still open.
-
 ### OI-GOODPOT-2711 — Good-potential flags from 27 Nov funnel: confirm Eran was told
 - Owner agent: Grok Bot
 - Status: open
@@ -498,6 +491,17 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 
 ## History (closed, keep)
+
+### OI-DEALSCORE-2611 — dealscore.net off-market marketplace: how to use it
+- Owner agent: Grok Bot
+- Status: closed
+- Updated: 2026-12-06 17:46
+- Next action: [reported] 16:51 Israel Eran sent https://dealscore.net/off-market-deals (wholesaler off-market deal marketplace that grades deals, no fee; listings load dynamically). Grok Bot asked whether to (1) check its Indy deals now, (2) evaluate it as a regular deal source, or (3) keep it as reference only. No answer yet. Do nothing beyond that until Eran decides.
+- Needs owner approval: yes (owner decision)
+- Source: Grok Bot chat transcript 2026-11-26 16:51; [[2026-11-26]]
+- 2026-11-27 13:40 follow-up: asked 26–27 Nov, unanswered. At 11:10 Eran replied to the DealScore card with a different question. Still open.
+- Closed 2026-12-06 17:46 Israel — [decision] Eran (voice call): DealScore is not relevant and should be forgotten. No account, no alerts check, no monitoring. Status change only; text kept.
+
 
 ### OI-IWB-2811 — Owner decisions on 28 Nov IWB deals (Stratford conditions, Fleming, tax district 701)
 - Owner agent: Deal Analysis (owner decides)
