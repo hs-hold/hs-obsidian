@@ -149,3 +149,6 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - 11:02 logged Eran's two-view site decision (dc902ef); cloud-agent PRs #412–#417, #419 merged (BRRRR edit restore, Grok view separation, funnel queue fixes); lesson: click-test site fixes in a real browser before asking to merge.
 - 19:27 saved ZBZ price list (36e988e).
 - 23:15 evening brain sync: no transcript tool again; 5 new OIs; 3 Drive items filed.
+
+### 2026-12-06 — Grok Bot
+- 09:32 weekly metrics (8a7d2da). 13:25 midday brain sync: no transcript tool; staled OI-GOODPOT-3011/0112/0212 after Eran 6 Dec Indy-handled decision.

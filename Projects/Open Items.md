@@ -7,6 +7,9 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-06 13:25 Israel (midday brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits 8a7d2da + 9dab58b, /home/box/shared since 5 Dec 23:15 (no new outputs outside the vault), agent-rules git (no commits), deals@ Gmail since 5 Dec (only a Pathwaize promo after the last sync; Ramundo Dr / 1111 MLK already logged), deals calendar 6–20 Dec (empty), GitHub (no PR merged/updated since #419).
+- Closed: none. Staled: OI-GOODPOT-3011, OI-GOODPOT-0112, OI-GOODPOT-0212 (Indy good-potential flags made moot by Eran 6 Dec 10:19 decision that all Indy deals are handled; 9dab58b). Every other open item re-checked: no closing evidence; left open (OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512, OI-PEAR-0512 still await Eran). New: none. OI-BIGGERPOCKETS untouched.
+
 Verification 2026-12-06 10:19 Israel (owner voice call, מזכירה): [decision] Eran: Tal is back from Indianapolis; all Indy deals, contractors, interns, wholesalers and everything that happened in Indy is handled. Closed and moved to History (status change only, text kept): OI-NOLAN-CALL, OI-BOUNCE, OI-EDWIN-1621, OI-FRANKLIN-60K, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-CONTRACTORS-1630-3011, OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011, OI-MITTHOEFER-0112, OI-NEWCONTACTS-0112, OI-1618-OFFER-0212, OI-RINGGOLD-0312, OI-5976-RANDOLPH-0412, OI-CHESTER-0512, OI-NORWICH-2811 (16). Left open, Indy-related but not a closed trip task: OI-C-WATCH (standing outreach watch, Eran 2 Dec “תשאיר מעקב”), OI-URGENT-RULE-0112 (standing Urgent Indy Deals posting rule), OI-STEELE-TERMS-0212 (forward-looking buyer’s agency terms), OI-DEVONTE-0312 (forward-looking Near Eastside buy-box), OI-IWB-2811 (narrowed to tax district 701 canonical source only). Already stale/done untouched (OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-JVFEE-0212). OI-BIGGERPOCKETS untouched. No deletions.
 
 Verification 2026-12-05 23:15 Israel (evening brain sync). Transcripts not read: no transcript tool (bot/memory searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits dc902ef + 36e988e, /home/box/shared since 4 Dec 23:20 (deal-outcomes 2026-12-05 handoff, analyses, site-upload-queue; indy-trip/broker-replies-log.md; contractor-bids/zbz), deals@ Gmail since 4 Dec, deals calendar 4–16 Dec (empty), GitHub PRs #412–#417 and #419 merged 5 Dec, Decisions Log / Eran Decisions by Topic (5 Dec 11:02 and 19:27 added).
@@ -399,20 +402,22 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ### OI-GOODPOT-3011 — Good-potential flags from 30 Nov daily funnel (46226): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
-- Status: waiting-verification
-- Updated: 2026-11-30 13:25
+- Status: [stale] 2026-12-06
+- Updated: 2026-12-06 13:25
 - Next action: both 46226 analyses FAIL but set goodPotential (weak): [[4452 N Campbell Ave]] trial CF +$138/mo at 15% off ($106,165), +$12 at ask; [[3642 Tiffany Dr]] +$148 at ask, +$232 at 15% off (single-comp ARV). Rule says report immediately; confirm in the Grok Bot chat that Eran got it.
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-11-30/BATCH-SUMMARY.md`
 - 2026-12-01 13:15 midday sync: no new evidence (no transcript tool this run). Left open.
+- [stale] 2026-12-06 13:25 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (מזכירה, [[Decisions Log]] 2026-12-06): all Indy deals handled, Tal back from Indy (3457 N Hartman named explicitly). Evidence: vault commit 9dab58b. Text kept.
 
 ### OI-GOODPOT-0112 — Good-potential flags from 1 Dec daily funnel (46113): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
-- Status: waiting-verification
-- Updated: 2026-12-01 13:15
+- Status: [stale] 2026-12-06
+- Updated: 2026-12-06 13:25
 - Next action: all 5 Camby analyses לא עוברים but set goodPotential: 6210 E Ayrshire Cir (CF $351 trial / $235 old at ask; rent $1,940 from 7 verified asks) firm; 7414 Trotter ($251/$145), 7648 Firecrest ($236/$131), 9103 Bainbridge ($163/$31) conditional on estimated rent. Rule 25 Nov: report immediately, separately from pass/fail. Confirm Eran got it.
 - Needs owner approval: no (report)
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-01/funnel-46113-summary.md`; [[2026-12-01 Indy funnel 46113 (5)]]
+- [stale] 2026-12-06 13:25 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (מזכירה, [[Decisions Log]] 2026-12-06): all Indy deals handled, Tal back from Indy (3457 N Hartman named explicitly). Evidence: vault commit 9dab58b. Text kept.
 
 ### OI-EVE-SCREEN-0112 — Eve campaign: standing offers above our MAO; Burton needs full analysis
 - Owner agent: Eve Offer Replies / Deal Analysis (Eran decides)
@@ -454,14 +459,15 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ### OI-GOODPOT-0212 — Good-potential flags 2 Dec (Hartman, Arlington): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
-- Status: waiting-verification
-- Updated: 2026-12-02 13:15
+- Status: [stale] 2026-12-06
+- Updated: 2026-12-06 13:25
 - Next action:
   - [[3457 N Hartman Dr]]: goodPotential yes, trial CF $379 at ask.
   - [[2116 N Arlington Ave]]: goodPotential true by the literal rule (trial CF $410), but it is impractical, with $129k cash left in.
   - The Indy MR log says Grok Bot reported both analyses. Confirm the good-potential flag itself was stated separately (25 Nov rule).
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-02/` (3457-n-hartman-dr.md, 2116-n-arlington-ave.md)
+- [stale] 2026-12-06 13:25 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (מזכירה, [[Decisions Log]] 2026-12-06): all Indy deals handled, Tal back from Indy (3457 N Hartman named explicitly). Evidence: vault commit 9dab58b. Text kept.
 
 ### OI-JVFEE-0212 — JV partner fee as a deal expense in the site calculator
 - Owner agent: Grok Bot (cloud agent bc-630cb619)
