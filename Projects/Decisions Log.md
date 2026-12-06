@@ -235,3 +235,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-06 17:57 (voice): Removing 1318 Bacon St from the site is not needed; task canceled (OI-V3-RECHECK closed). Privy: Eran opens an account himself as a personal action; bots never connect to or use Privy (terms prohibit bots); his Privy screenshots/results are used in deal analysis (OI-PRIVY-0312 closed).
 - 2026-12-06 17:58 (voice): Privy addition: Deal Analysis (or any agent analyzing deals) that needs Privy information asks Eran for it, and he sends a screenshot.
 - 2026-12-06 18:00 (voice): Owner preference: when Grok Bot makes a code change and merges it, do the whole change and merge in one single step, not several separate stages. Applies to all future code changes and merges.
+- 2026-12-06 18:02 (voice): Closed Indy items OI-C-WATCH (reply watch; now once daily) and OI-URGENT-RULE-0112, per Eran.

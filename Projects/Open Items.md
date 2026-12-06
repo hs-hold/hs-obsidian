@@ -109,23 +109,9 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 
 ## Open
 
+Verification 2026-12-06 18:02: closed OI-C-WATCH and OI-URGENT-RULE-0112 per Eran's voice call.
+
 Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) and OI-PRIVY-0312 (Eran opens Privy himself, no bot use), per Eran's voice call.
-
-### OI-C-WATCH — Widen and verify the Indy broker reply watch
-- Owner agent: Grok Bot
-- Status: waiting-verification
-- Updated: 2026-12-03 13:22
-- Next action: coordinator already applied the widened watch prompt (old prompt + schedule snapshotted under `/home/box/shared/backups/2026-11-23/routine-snapshots/`; schedule unchanged 09/15/21). Eight "send now" specialist messages were sent (priority false); Deal Inbox and Indy Research were told to keep reporting until verification. A read-only dry run of checklist items 1–9 on 23 Nov 14:15 Israel **passed** (report: `artifacts/e-watch-verification-dry-run-2026-11-23.md`). No A/B/C subject gap. C-4 stop-reporting messages are still **not** sent — coordinator sends them after accepting this dry run, then watches one cycle for duplicate reports. Do not disturb the Steele 16:00 send or the Nolan 18:00 call.
-- Needs owner approval: no
-- Source: `/home/box/shared/indy-trip/broker-replies-log.md`; artifacts in `/home/box/shared/backups/2026-11-23/artifacts/`
-- Notes: 25 Nov 11:20 Israel full read-only Gmail audit (`deals@`, `after:2026/11/20`, `includeSpamTrash: true`) verified inventories A (30), B (17), C (5), Nov 23 32-broker batch, Cole Cooper, Scheetz Day 1 (Kristen Yazel & Rhonda Krebs), and Trading Post hard bounce; all deduped by Message ID in `/home/box/shared/indy-trip/broker-replies-log.md`. Found & logged previously unlogged Paul Scherrer / Welton Li intro thread (`1a20eaab39ad7504`, subject `"Paul / Eran Introduction - Indianapolis Real Estate"`) and Nolan deal-example outbound thread (`1a209d99d21b1e33`). Reported routine-prompt gaps to parent (subject filter misses Cole Cooper & Paul Scherrer; 25-msg pagination / GitHub noise; never send emails). Waiting on parent to update routine prompt.
-- 2026-11-25 23:25 sync: 21:05 run log shows the widened watch auto-enrolled new outreach (C21 Scheetz Faulkner/Laughner) and caught non-trip replies (Briana Lomax, Keenan), but did not yet log Paul Scherrer's 22:00 reply (arrived after the run). Whether the routine prompt was updated per the 11:20 gaps is unclear from files; left open.
-- 2026-11-29 23:17 evening sync: [verified log] new routine "Indy outreach replies watch (until Dec 1)" (16/19/22/01 IST, 33 contacts) runs alongside; broker-replies-log.md got the 21:05 Trent entry and the 29 Nov outreach inventory. C-4 stop-reporting messages still unconfirmed. Left open.
-
-- 2026-12-02 23:16 sync: Eran 21:08 "תשאיר מעקב". The Indy outreach replies watch now runs with no end date (4 checks a day). Its 21:52 run found no new replies, and the check is now a saved script. C-4 stop-reporting messages are still unconfirmed, so this stays open.
-- 2026-12-03 13:22 sync: [verified a32ff3b] the separate "Indy meeting replies watch" (indy-range-replies-watch) was paused 09:52 after a final summary; Eran can delete it from his routines. The outreach watch (no end date) continues. C-4 still unconfirmed; left open.
-- 2026-12-04 13:25 sync: [verified log] 09:00 watch run logged Zac, DeVonte, Steele→Levi, Keon (ZBZ), Terrance. Watch running. C-4 still unconfirmed; left open.
-- 2026-12-05 23:15 sync: [verified log] 08:56 watch entry logged Steele/Chester. Watch running; C-4 still unconfirmed; left open.
 
 ### OI-CRITERIA — Trial criteria review 25 Nov
 - Owner agent: Grok Bot / Deal Analysis
@@ -411,15 +397,6 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 
 - 2026-12-02 23:16 sync: full-bath part: Eran 22:12 said check real Indy paired sales first. The research (/home/box/shared/research/indy-bath-paired-sales-2026-12.md) found about $20k for 1→2 baths, which matches the engine and is 2–3 times comp-adjustments.md. agent-rules 565aa21 marks the bath-adjustment change as not approved. Waiting for Eran to choose; the expense % part is still open.
 
-### OI-URGENT-RULE-0112 — Does the "Urgent Indy Deals" rule (30 Nov 20:11) still apply?
-- Owner agent: Grok Bot
-- Status: waiting-owner
-- Updated: 2026-12-01 23:25
-- Next action: on 1 Dec 18:32 Eran approved posting [[1618 Iowa St]] to Urgent Indy as a one-time exception, "not a standing rule". That conflicts with the 30 Nov 20:11 rule (every address Eran requests goes there). Ask Eran which applies **before posting the next deal there**. Related: the 18:52 refinement (a deal Eran only asked about gets a full analysis only after he says yes).
-- Needs owner approval: yes
-- Source: [[Decisions Log]] 2026-11-30 20:11 and 2026-12-01 18:32/18:52; [[Eran Decisions by Topic]]
-- 2026-12-02 13:15 sync: [verified file] at 08:19 Eran gave a **second one-time** Urgent Indy approval, for [[3457 N Hartman Dr]] ("No standing rule"; re-posted 08:20). This is consistent with the case-by-case approach, but he still hasn't said whether the 30 Nov 20:11 rule is retired. Left open: ask before the next post.
-
 ### OI-GOODPOT-0212 — Good-potential flags 2 Dec (Hartman, Arlington): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
 - Status: [stale] 2026-12-06
@@ -475,6 +452,35 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 
 ## History (closed, keep)
+
+### OI-URGENT-RULE-0112 — Does the "Urgent Indy Deals" rule (30 Nov 20:11) still apply?
+- Owner agent: Grok Bot
+- Status: closed
+- Updated: 2026-12-06 18:02
+- Next action: on 1 Dec 18:32 Eran approved posting [[1618 Iowa St]] to Urgent Indy as a one-time exception, "not a standing rule". That conflicts with the 30 Nov 20:11 rule (every address Eran requests goes there). Ask Eran which applies **before posting the next deal there**. Related: the 18:52 refinement (a deal Eran only asked about gets a full analysis only after he says yes).
+- Needs owner approval: yes
+- Source: [[Decisions Log]] 2026-11-30 20:11 and 2026-12-01 18:32/18:52; [[Eran Decisions by Topic]]
+- 2026-12-02 13:15 sync: [verified file] at 08:19 Eran gave a **second one-time** Urgent Indy approval, for [[3457 N Hartman Dr]] ("No standing rule"; re-posted 08:20). This is consistent with the case-by-case approach, but he still hasn't said whether the 30 Nov 20:11 rule is retired. Left open: ask before the next post.
+- Closed 2026-12-06 18:02 (Eran, voice): closed with the Indy items. Per-deal approval before posting to Urgent Indy (1 Dec memory) still stands.
+
+
+### OI-C-WATCH — Widen and verify the Indy broker reply watch
+- Owner agent: Grok Bot
+- Status: closed
+- Updated: 2026-12-06 18:02
+- Next action: coordinator already applied the widened watch prompt (old prompt + schedule snapshotted under `/home/box/shared/backups/2026-11-23/routine-snapshots/`; schedule unchanged 09/15/21). Eight "send now" specialist messages were sent (priority false); Deal Inbox and Indy Research were told to keep reporting until verification. A read-only dry run of checklist items 1–9 on 23 Nov 14:15 Israel **passed** (report: `artifacts/e-watch-verification-dry-run-2026-11-23.md`). No A/B/C subject gap. C-4 stop-reporting messages are still **not** sent — coordinator sends them after accepting this dry run, then watches one cycle for duplicate reports. Do not disturb the Steele 16:00 send or the Nolan 18:00 call.
+- Needs owner approval: no
+- Source: `/home/box/shared/indy-trip/broker-replies-log.md`; artifacts in `/home/box/shared/backups/2026-11-23/artifacts/`
+- Notes: 25 Nov 11:20 Israel full read-only Gmail audit (`deals@`, `after:2026/11/20`, `includeSpamTrash: true`) verified inventories A (30), B (17), C (5), Nov 23 32-broker batch, Cole Cooper, Scheetz Day 1 (Kristen Yazel & Rhonda Krebs), and Trading Post hard bounce; all deduped by Message ID in `/home/box/shared/indy-trip/broker-replies-log.md`. Found & logged previously unlogged Paul Scherrer / Welton Li intro thread (`1a20eaab39ad7504`, subject `"Paul / Eran Introduction - Indianapolis Real Estate"`) and Nolan deal-example outbound thread (`1a209d99d21b1e33`). Reported routine-prompt gaps to parent (subject filter misses Cole Cooper & Paul Scherrer; 25-msg pagination / GitHub noise; never send emails). Waiting on parent to update routine prompt.
+- 2026-11-25 23:25 sync: 21:05 run log shows the widened watch auto-enrolled new outreach (C21 Scheetz Faulkner/Laughner) and caught non-trip replies (Briana Lomax, Keenan), but did not yet log Paul Scherrer's 22:00 reply (arrived after the run). Whether the routine prompt was updated per the 11:20 gaps is unclear from files; left open.
+- 2026-11-29 23:17 evening sync: [verified log] new routine "Indy outreach replies watch (until Dec 1)" (16/19/22/01 IST, 33 contacts) runs alongside; broker-replies-log.md got the 21:05 Trent entry and the 29 Nov outreach inventory. C-4 stop-reporting messages still unconfirmed. Left open.
+
+- 2026-12-02 23:16 sync: Eran 21:08 "תשאיר מעקב". The Indy outreach replies watch now runs with no end date (4 checks a day). Its 21:52 run found no new replies, and the check is now a saved script. C-4 stop-reporting messages are still unconfirmed, so this stays open.
+- 2026-12-03 13:22 sync: [verified a32ff3b] the separate "Indy meeting replies watch" (indy-range-replies-watch) was paused 09:52 after a final summary; Eran can delete it from his routines. The outreach watch (no end date) continues. C-4 still unconfirmed; left open.
+- 2026-12-04 13:25 sync: [verified log] 09:00 watch run logged Zac, DeVonte, Steele→Levi, Keon (ZBZ), Terrance. Watch running. C-4 still unconfirmed; left open.
+- 2026-12-05 23:15 sync: [verified log] 08:56 watch entry logged Steele/Chester. Watch running; C-4 still unconfirmed; left open.
+- Closed 2026-12-06 18:02 (Eran, voice): Indy monitoring wrapped up; 3x-daily 'Indy broker reply watch' routine deleted 17:53; only the once-daily 'Indy outreach replies watch' (Nov 29 blast) remains.
+
 
 ### OI-PRIVY-0312 — Privy: get an account? manual workflow vs bot use
 - Owner agent: Grok Bot
