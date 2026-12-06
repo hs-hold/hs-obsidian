@@ -7,6 +7,11 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-06 23:00 Israel (daily brain sync, now once daily per Eran 6 Dec 17:56). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits e10431b..f4da1fd (17:41–18:22, the Eran voice call decisions), GitHub hs-hold/hsdeals-claude-code (PR #399 merged 18:17, f297eb2b), deals@ Gmail since 13:25 (only a First Pick Deals promo + PR #399 bot notices), deals calendar 6–20 Dec (empty), /home/box/shared (no new files since 13:25).
+- Closed: OI-SCREEN-QUALITY-2511 (PR #399 f297eb2b merged 6 Dec 18:17 Israel with Eran's 18:07 approval; queue cap removed + Dec 6 low-comps exception; deployed funnel-screen v26 / funnel-run-next-zip v13, Decisions Log 18:21). Staled: none.
+- New: OI-LOWCOMPS-REPULL-0612 (low-comps exception needs a re-pull of sold comps with property type before it can fire).
+- Notes added: OI-DAILY-SEARCH-INTERRUPT (stuck-batch auto-resume shipped in #399; 8:00 run 7 Dec is the test), OI-RAPIDAPI-COUNT-2811 (watch now weekly Sun 9:00), OI-DAILY-FUNNEL-ROUTINE, OI-PEAR-0512 (offer deadline Mon 7 Dec 6 PM ET = Tue 8 Dec 01:00 Israel; no reply in deals@). Every other open item re-checked: no closing evidence. OI-BIGGERPOCKETS untouched.
+
 Verification 2026-12-06 13:25 Israel (midday brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits 8a7d2da + 9dab58b, /home/box/shared since 5 Dec 23:15 (no new outputs outside the vault), agent-rules git (no commits), deals@ Gmail since 5 Dec (only a Pathwaize promo after the last sync; Ramundo Dr / 1111 MLK already logged), deals calendar 6–20 Dec (empty), GitHub (no PR merged/updated since #419).
 - Closed: none. Staled: OI-GOODPOT-3011, OI-GOODPOT-0112, OI-GOODPOT-0212 (Indy good-potential flags made moot by Eran 6 Dec 10:19 decision that all Indy deals are handled; 9dab58b). Every other open item re-checked: no closing evidence; left open (OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512, OI-PEAR-0512 still await Eran). New: none. OI-BIGGERPOCKETS untouched.
 
@@ -156,7 +161,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: [[Deal Pipeline]]
 - Notes: raised in 25 Nov review, no answer yet.
 - 2026-11-29 23:17 evening sync: [decision 21:23] Eran approved updating the daily funnel-run instructions (and PR #400). Whether that settles this item's "create routine" question is unclear. Left open.
-
+- 2026-12-06 23:00 sync: [Decisions Log 18:21] the daily-search routine was updated (no 5-per-day cap; 7% usage budget only limit) and runs the funnel daily. Whether this item (create a separate funnel-run-next-zip routine) is now moot is not stated by Eran. Left open.
 ### OI-BIGGERPOCKETS — Secretary holds BiggerPockets reminder
 - Owner agent: מזכירה
 - Status: quiet standing reminder (owner decision 2026-11-23 16:26)
@@ -221,22 +226,6 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: yes (before updating the list / new routine)
 - Source: owner chat t830u 23:09; [[מזכירה]]
 - [verified] 2026-11-25 13:20 sync: step 1 done — reconciliation approved 00:25 (d2ef5b0) and the 25 Nov list review executed (7bfd361, [[List Review 2026-11-25]]). Remaining: automatic closing of evidenced items (needs owner approval before any new routine).
-
-### OI-SCREEN-QUALITY-2511 — Quick-screen findings: 5-per-run cap and low_comps hold
-- Owner agent: Grok Bot (site quick screen only — never the Deal Analysis agent, per 24 Nov separation rule)
-- Status: waiting-owner
-- Updated: 2026-12-06 17:55
-- Next action: owner decides whether to (a) let screen passes beyond the 5-per-run cap reach Deal Analysis (4515 Primrose Ave, 4532 Indianola Ave, 4846 Crittenden Ave, 5153 Kingsley Dr — all 13–16% off, inside the 15% rule) and (b) relax/review the `low_comps` hold (3369 Broadway St $135k ask, screen ARV $353k; 3745 Winthrop Ave). Also check the possible 30-s health polling loop on 46201/46205 (API waste watch only) and the screen missing already-renovated homes. Read-only report; nothing changed.
-- Needs owner approval: yes (any screen change / sending those houses to analysis)
-- Source: `/workspace/exports/screening-quality-25-11.txt` (20:02); Drive דוחות ומחקר "דוח איכות הסינון — 24 שעות עד 25.11.2026"; [[Deal Pipeline]]; [[2026-11-25]]
-- Notes: 2026-11-26 20:02 [reported] Daily quality monitor (26 Nov, `/workspace/sq-26-11.txt`, Drive doc 1j42idf2UMSq6nlosxKsUgfPIzNoBZVSAQqjkehRpne0): same pattern — 5-per-run cap left out 9 passes in 46203 (incl. high-confidence 1713 Nelson Ave $99.9k, 1527 Lexington Ave $215k); low_comps hold blocked 149, 18 priced below the screen MAO (strongest 1814 New St $149.9k, 2 renovated comps 0.1–0.2 mi); 46208 never scanned, health polling every ~30 s (hypothesis: loop). Asks Eran (a) raise/drop cap, (b) release low_comps with 2 renovated comps ≤0.5 mi, (c) no medium confidence with 0–1 comps, (d) no change. No commits to main since #397.
-- 2026-11-27 13:15 sync: [reported] 46208 was scanned today (run 000cd2f4, queued 5) and 46218 (run 8e6b7d78, queued 2). New finding for the same screen: the queue marked 2 already-sold/closed listings as for_sale (2420 Bond St, 1428 W 34th St) and re-queued 2153 N DeQuincy St (analysed 9 Nov). Still waiting on owner (a)–(d).
-- 2026-11-27 13:40 follow-up: asked 26–27 Nov, unanswered. At 11:10 Eran replied to the screening-filter card (5-per-run cap, low_comps hold, medium confidence) with a different question, so the decision is still open. [reported] The 3-day quality monitor's day-2 report went to Eran 26 Nov 20:02. Today's 27 Nov run is the last one, and that run deletes the routine.
-- 2026-11-27 23:19 sync: [reported] Eran approved "Option 1" low_comps exception (~14:42) → **PR #399** opened 14:50 (site only; open, not merged/deployed) — covers (b) partly. [verified] Final 3-day report (20:05) + queue-gap investigation (20:36, `/workspace/exports/queue-gap-8-houses-2026-11-27.txt`): 8 screen passes never queued (7 cut by the 5-per-run cap in 46208; 3423 N Sherman Dr wrongly blocked by dedupe vs un-analysed intake row eda9dc57); fix options A/B/C (C recommended: cap 8 + carry-over, 7-day expiry). New questions to Eran: (a) fix the 8-not-queued gap? (b) replace $550 holding default with real tax+insurance? Drive: https://docs.google.com/document/d/1JKfn73pPXtIXYPJnpzi6MP_QL4dvDeiJ_Gy4zq-Zln0/edit. Left open (cap decision + PR #399 merge pending owner).
-- 2026-11-28 13:30 sync: PR #399 still open, not merged (GitHub, last update 27 Nov 14:50 Israel). Cap / tax cards: no answer found. Left open.
-- 2026-11-29 23:17 evening sync: [verified GitHub] PR #399 (low_comps exception) still open, not merged; no merges since #398 except #400 (unrelated timeout fix). Left open.
-- 2026-11-30 13:25 sync: [verified GitHub] PR #399 still open, not merged. Merged since: #401/#402 (Grok time filters), #403 (Analyzed status) — unrelated. Left open.
-- 2026-12-06 17:55 [owner rule, voice]: the low_comps block must have an exception: do NOT skip/block a house that has at least 2 very relevant comps sold in the last 6 months within 0.5 mi when the deal shows very high potential, even if the comp-count threshold would otherwise block it. Rule capture only; filter code not changed yet. Check PR #399 against this rule before any merge (Decisions Log 2026-12-06 17:55).
 
 ### OI-PAUL-SCHERRER — Call with Paul Scherrer (Indy broker, GPC intro)
 - Owner agent: Grok Bot (track only)
@@ -324,7 +313,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:08] Grok Bot's status summary to Eran listed this item as still open (and OI-JVFEE-0212 as done). Consistent; left open.
 - 2026-12-04 13:25 sync: [verified file] 4 Dec 08:00 run 8510fdcd queued 3 rows from 46227 (funnel-queue-2026-12-04.json, 08:31); Deal Analysis worked them by 08:55 (1 analyzed, 2 dropped; 1462 Standish was already sold = stale queue row). No funnel handoff file; whether the routine finished on its own is not shown. Left open.
 - 2026-12-05 23:15 sync: no 5 Dec funnel-queue or funnel handoff file on the box (the 07:57 handoff is the Deal Inbox scan; DA worked only Hoosier + Pear). Whether the 08:00 daily search ran is not shown. Left open.
-
+- 2026-12-06 23:00 sync: [verified GitHub] PR #399 (f297eb2b, merged 18:17) adds screen-batch timeout retry from the same offset and resume of a stuck screen before pulling another zip (commits eb6c009, b84fb6d). 46229 run 9766ce35 stuck at 24/36 is to resume on the 7 Dec 08:00 run, which is the test. Left open until a clean run.
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
 - Status: waiting-owner
@@ -340,7 +329,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: [reported, Grok Bot chat ~08:5x] usage shown to Eran: 11 of 6,000 used, resets 27 Dec 17:52 Israel; but ~90 calls in the last 24h (mostly Zillow) do not match the counter of 11. Bot offered to check for a loop, duplicate calls or a counting fault. Read-only check only. Per the owner rule (23 Nov) never limit searches or cut deal quantity/quality; only look for waste.
 - Needs owner approval: no for the read-only check; yes for any schedule/code change
 - Source: Grok Bot chat 28 Nov ~08:5x; closed OI-RAPIDAPI (history)
-
+- 2026-12-06 23:00 sync: [decision 17:56] RapidAPI usage watch is now weekly, Sundays 9:00 (was daily). The counter mismatch check itself has no result yet. Left open (low priority).
 ### OI-DEALINBOX-SITE-2811 — Let Deal Inbox create deals on the site (token access)
 - Owner agent: Grok Bot (owner decides)
 - Status: waiting-owner
@@ -419,6 +408,14 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-03 13:22 sync: CLOSED. Evidence: [verified GitHub] PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 2026-12-02 23:25 Israel (482050cd); PR #411 "Show a saved JV partner fee in the flip total on any payout" merged 23:39 (457e8b60). Site-only. ~~The owner's merge approval itself is not visible in the sources this run could read.~~ [stale 2026-12-03 13:40: replaced below]
 - 2026-12-03 13:40 follow-up: [verified, Grok Bot chat 2 Dec 23:40] PR #411 (457e8b6) was merged after Eran's explicit approval. Approval evidence confirmed; stays closed.
 
+### OI-LOWCOMPS-REPULL-0612 — Re-pull sold comps so the low-comps exception can fire
+- Owner agent: Grok Bot
+- Status: open
+- Updated: 2026-12-06 23:00
+- Next action: the Dec 6 low-comps exception (PR #399) requires comp property type, which the old sold-comps cache lacks, so it cannot pass any house until sold comps are re-pulled. Plan the re-pull within the RapidAPI budget and confirm on the next daily runs that exception rows appear (flag `low_comps_exception`). Also confirm 46229 run 9766ce35 (24/36) resumes at the 7 Dec 08:00 run.
+- Needs owner approval: no for verification; yes if the re-pull needs extra RapidAPI budget beyond the normal daily run
+- Source: [[Decisions Log]] 2026-12-06 18:21; PR #399 (f297eb2b)
+
 ### OI-PEAR-0512 — 131 Pear St SE (Atlanta): offer / upload or pass
 - Owner agent: Deal Analysis (Eran decides)
 - Status: waiting-owner
@@ -426,7 +423,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: Eran decides on [[131 Pear St SE]] ($104,450 ask): flip doesn't pass (MAO $96,800); trial/BRRRR pass thin at the ask (CF $310/$250); goodPotential true (fragile) — confirm Eran was told per the 25 Nov good-potential rule. Offers due Mon 7 Dec 6 PM ET. Foreclosure notice + rail + schools risks. Upload would be an Atlanta deal while uploads are paused and the engine single-comp block applies. Any email to Matthew Gioia needs approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-05.md`; `/home/box/shared/deal-outcomes/analyses/2026-12-05/131-pear-st-se/131-pear-st-se.md`
-
+- 2026-12-06 23:00 sync: no Eran decision in vault/Decisions Log and no deals@ mail to/from Matthew Gioia since 4 Dec. Offers due Mon 7 Dec 6 PM ET (Tue 8 Dec 01:00 Israel). Left open.
 ### OI-SUPABASE-IO-0512 — Supabase hsdeals-claude-code running out of Disk IO budget
 - Owner agent: Grok Bot
 - Status: open
@@ -452,6 +449,25 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 
 ## History (closed, keep)
+
+### OI-SCREEN-QUALITY-2511 — Quick-screen findings: 5-per-run cap and low_comps hold
+- Owner agent: Grok Bot (site quick screen only — never the Deal Analysis agent, per 24 Nov separation rule)
+- Status: done
+- Updated: 2026-12-06 23:00
+- Next action: owner decides whether to (a) let screen passes beyond the 5-per-run cap reach Deal Analysis (4515 Primrose Ave, 4532 Indianola Ave, 4846 Crittenden Ave, 5153 Kingsley Dr — all 13–16% off, inside the 15% rule) and (b) relax/review the `low_comps` hold (3369 Broadway St $135k ask, screen ARV $353k; 3745 Winthrop Ave). Also check the possible 30-s health polling loop on 46201/46205 (API waste watch only) and the screen missing already-renovated homes. Read-only report; nothing changed.
+- Needs owner approval: yes (any screen change / sending those houses to analysis)
+- Source: `/workspace/exports/screening-quality-25-11.txt` (20:02); Drive דוחות ומחקר "דוח איכות הסינון — 24 שעות עד 25.11.2026"; [[Deal Pipeline]]; [[2026-11-25]]
+- Notes: 2026-11-26 20:02 [reported] Daily quality monitor (26 Nov, `/workspace/sq-26-11.txt`, Drive doc 1j42idf2UMSq6nlosxKsUgfPIzNoBZVSAQqjkehRpne0): same pattern — 5-per-run cap left out 9 passes in 46203 (incl. high-confidence 1713 Nelson Ave $99.9k, 1527 Lexington Ave $215k); low_comps hold blocked 149, 18 priced below the screen MAO (strongest 1814 New St $149.9k, 2 renovated comps 0.1–0.2 mi); 46208 never scanned, health polling every ~30 s (hypothesis: loop). Asks Eran (a) raise/drop cap, (b) release low_comps with 2 renovated comps ≤0.5 mi, (c) no medium confidence with 0–1 comps, (d) no change. No commits to main since #397.
+- 2026-11-27 13:15 sync: [reported] 46208 was scanned today (run 000cd2f4, queued 5) and 46218 (run 8e6b7d78, queued 2). New finding for the same screen: the queue marked 2 already-sold/closed listings as for_sale (2420 Bond St, 1428 W 34th St) and re-queued 2153 N DeQuincy St (analysed 9 Nov). Still waiting on owner (a)–(d).
+- 2026-11-27 13:40 follow-up: asked 26–27 Nov, unanswered. At 11:10 Eran replied to the screening-filter card (5-per-run cap, low_comps hold, medium confidence) with a different question, so the decision is still open. [reported] The 3-day quality monitor's day-2 report went to Eran 26 Nov 20:02. Today's 27 Nov run is the last one, and that run deletes the routine.
+- 2026-11-27 23:19 sync: [reported] Eran approved "Option 1" low_comps exception (~14:42) → **PR #399** opened 14:50 (site only; open, not merged/deployed) — covers (b) partly. [verified] Final 3-day report (20:05) + queue-gap investigation (20:36, `/workspace/exports/queue-gap-8-houses-2026-11-27.txt`): 8 screen passes never queued (7 cut by the 5-per-run cap in 46208; 3423 N Sherman Dr wrongly blocked by dedupe vs un-analysed intake row eda9dc57); fix options A/B/C (C recommended: cap 8 + carry-over, 7-day expiry). New questions to Eran: (a) fix the 8-not-queued gap? (b) replace $550 holding default with real tax+insurance? Drive: https://docs.google.com/document/d/1JKfn73pPXtIXYPJnpzi6MP_QL4dvDeiJ_Gy4zq-Zln0/edit. Left open (cap decision + PR #399 merge pending owner).
+- 2026-11-28 13:30 sync: PR #399 still open, not merged (GitHub, last update 27 Nov 14:50 Israel). Cap / tax cards: no answer found. Left open.
+- 2026-11-29 23:17 evening sync: [verified GitHub] PR #399 (low_comps exception) still open, not merged; no merges since #398 except #400 (unrelated timeout fix). Left open.
+- 2026-11-30 13:25 sync: [verified GitHub] PR #399 still open, not merged. Merged since: #401/#402 (Grok time filters), #403 (Analyzed status) — unrelated. Left open.
+- 2026-12-06 17:55 [owner rule, voice]: the low_comps block must have an exception: do NOT skip/block a house that has at least 2 very relevant comps sold in the last 6 months within 0.5 mi when the deal shows very high potential, even if the comp-count threshold would otherwise block it. Rule capture only; filter code not changed yet. Check PR #399 against this rule before any merge (Decisions Log 2026-12-06 17:55).
+
+- 2026-12-06 23:00 sync: **done** — evidence: [verified GitHub] PR #399 "Queue every screen pass, tighten the low-comps rule, and retry stuck screen batches" squash-merged 2026-12-06 18:17 Israel (f297eb2b) after Eran's typed approval 18:07 ([[Decisions Log]] 2026-12-06 18:07/18:21). Covers (a) top-5 queue cap removed, (b) low_comps exception tightened to the Dec 6 rule (≥2 highly relevant renovated comps, rung ≤0.5 mi / ≤6 mo, ask×1.2 ≤ MAO, ARV ≤3× ask). Deployed funnel-screen v26, funnel-run-next-zip v13. Follow-up moved to OI-LOWCOMPS-REPULL-0612. Not covered and not re-raised by Eran: 30-s health polling check and renovated-homes miss (hypotheses from 25–26 Nov reports).
+
 
 ### OI-URGENT-RULE-0112 — Does the "Urgent Indy Deals" rule (30 Nov 20:11) still apply?
 - Owner agent: Grok Bot

@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Grok Bot"
 created: 2026-11-16
-updated: 2026-11-30
+updated: 2026-12-06
 tags: [agent]
 ---
 # Grok Bot — work log
@@ -152,3 +152,7 @@ Durable facts from this period were written into the shared vault (daily notes, 
 
 ### 2026-12-06 — Grok Bot
 - 09:32 weekly metrics (8a7d2da). 13:25 midday brain sync: no transcript tool; staled OI-GOODPOT-3011/0112/0212 after Eran 6 Dec Indy-handled decision.
+- 17:41–18:22 Eran voice call: logged and executed DealScore drop, Indy watch cuts, fast-filter rule, routine cuts, execute-record-propagate rule, Bacon stays, Privy owner-only, single-step change+merge; merged/deployed PR #399 (f297eb2b, 18:17) after Eran's 18:07 approval.
+- **Current routines (after 6 Dec 17:56):** daily deal search 08:00 (no 5-per-day cap; 7% usage budget only limit), Indy outreach replies watch once daily 9:00 Indiana time, RapidAPI watch weekly Sun 09:00, weekly usage Sun 09:00, weekly metrics Sun 09:30, Obsidian brain sync once daily 23:00. Indy broker reply watch deleted (17:53).
+- **Key rules added 6 Dec:** execute → record → update every connected agent for every Eran statement; code change + merge in one single step; never use Privy or DealScore.
+- 23:00 daily brain sync: no transcript tool; closed OI-SCREEN-QUALITY-2511; new OI-LOWCOMPS-REPULL-0612.

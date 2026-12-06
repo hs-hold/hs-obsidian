@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Analysis"
 created: 2026-11-09
-updated: 2026-11-30
+updated: 2026-12-06
 tags: [agent]
 ---
 # Deal Analysis — work log
@@ -112,3 +112,9 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - Analyzed 3 Hoosier Indy deals (3477 Birchwood, 3601 N Kenwood, 252 Hendricks): all לא עוברות, no payload.
 - ~22:48 analyzed [[131 Pear St SE]] (Atlanta) on Eran's request: flip fails, trial/BRRRR pass thin, goodPotential fragile; not uploaded, owner decision (OI-PEAR-0512).
 - Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-05.md` (transcript not readable this run).
+
+### 2026-12-06 — rules from Eran (voice via Grok Bot, logged by the 23:00 sync)
+- Privy: never connect to or use Privy; when an analysis needs Privy data, ask Eran and use the screenshot he sends (17:57–17:58).
+- DealScore: not used in analyses (17:46).
+- 1318 Bacon St stays on the site (17:57).
+- Funnel quick screen (site, not this agent) now queues every pass and a narrow low-comps exception (PR #399), so more rows may reach Deal Analysis.

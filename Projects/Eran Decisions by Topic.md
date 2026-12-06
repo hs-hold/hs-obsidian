@@ -164,3 +164,14 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 
 ### Deals site views (2026-12-05)
 - SETTLED (11:02): deals site gets a display setting with two separate views: old view = exactly Claude's latest site; Grok view = Grok Deals, Hot Deals etc. improved, whose top search finds only Grok-uploaded deals, fully separate. Site to be tested locally end to end, formulas checked, and improved for ease, accuracy and smoothness.
+
+### Voice call 2026-12-06 ~17:43–18:07 (added by the 23:00 daily sync)
+- SETTLED (17:46): DealScore not relevant — no account, monitoring or use (17:43 comp-evaluation note retracted).
+- SETTLED (17:51/17:53): Indy monitoring ended — "Indy broker reply watch" deleted; "Indy outreach replies watch" once daily 9:00 Indiana.
+- SETTLED (17:55): fast filter must not block a house with ≥2 very relevant comps sold ≤6 mo within 0.5 mi when potential is very high (shipped in PR #399, 18:17).
+- SETTLED (17:56): brain sync once daily 23:00; secretary task list 8:00 only; RapidAPI watch weekly Sun 9:00.
+- SETTLED (17:56): execute → record → update all connected agents for every Eran statement/decision.
+- SETTLED (17:57): 1318 Bacon St stays on the site. Privy: owner-only account; bots never connect; agents ask Eran for screenshots (17:58).
+- SETTLED (18:00): code change + merge in one single step.
+- SETTLED (18:07): merge + deploy combined PR #399 after tests and browser click test — done 18:17/18:21.
+

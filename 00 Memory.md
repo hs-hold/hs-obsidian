@@ -4,20 +4,20 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-06 13:22 Asia/Jerusalem from commit 9dab58b 2026-12-06 10:24 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-06 22:53 Asia/Jerusalem from commit f4da1fd 2026-12-06 18:22 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
 ### Grok Bot — [[Grok Bot]]
 - Role: main coordinator; coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rule: Content Insights studies content in depth and sends action plans to Grok Bot, which proposes to the owner; video study only with approval (owner, 2026-11-17).
-- Latest log (2026-12-05 — brain sync 23:15 (from shared outputs / vault …): 11:02 logged Eran's two-view site decision (dc902ef); cloud-agent PRs #412–#417, #419 merged (BRRRR edit restore, Grok view separation, funnel queue fixes); lesson: click-test site fixes in a real browser before asking to merge. 19:27 saved ZBZ price list (36e988e). 23:15 evening brain sync: no …
+- Latest log (2026-12-06 — Grok Bot): 09:32 weekly metrics (8a7d2da). 13:25 midday brain sync: no transcript tool; staled OI-GOODPOT-3011/0112/0212 after Eran 6 Dec Indy-handled decision. 17:41–18:22 Eran voice call: logged and executed DealScore drop, Indy watch cuts, fast-filter rule, routine cuts, execute-record-propagate rule …
 - Open: Register the 5 grok-trestle skills with all bots
 - Open: Owner: connect Obsidian desktop/mobile via Obsidian Git (guide section 4)
 - Open: Get the owner's answer on the 7 skill proposals and the two Avon queue items.
 - Recent ([[2026-12-03]]): (Grok Bot 13:32–13:36, voice requests) comparison card 3/3 vs 4/3 vs 5/3 posted; comp list for the old $314,800 ARV (1525 Leonard $282.5k 25 Nov, 1602 Leonard $275k 15 Jun); big-five check: on photos only HVAC + …
 - Recent ([[2026-12-05]]): (Grok Bot, 19:27) saved ZBZ price list (36e988e). Brain sync filed 3 Drive items (see [[Drive Library]]).
-- Last activity seen in vault: 2026-12-05
+- Last activity seen in vault: 2026-12-06
 ### Deal Analysis — [[Deal Analysis]]
 - Role: Deal analysis bot.
 - Job: Staged flow for each property: (1) ARV from closed comps, last 6 months, within half a mile, same type, filtered by condition, MEDIAN of adjusted prices, with adjustments for corner or noisy lots, busy roads (small, noted), lot size, exterior condition, garage vs street parking, school and park …
@@ -25,9 +25,9 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rule: Tell the owner whenever Deal Analysis data is not fully certain or is hard to obtain, so he can compromise and still get the data (owner, 2026-11-13).
 - Rule: Deep micro-location check (owner, 2026-11-17): when a deal shows high potential, [[Deal Analysis]] investigates the micro-area in depth before the verdict: which side of the highway or creek it is on, comps from the …
 - Rule: Grok Deals shows only deals Deal Analysis has reviewed, at high quality: comps with notes, rehab breakdown, verdict, each comp's real time-to-sell, and whether it crosses a highway (owner, 2026-11-11).
-- Latest log (2026-12-05 — brain sync 23:15 (from shared outputs / vault …): Analyzed 3 Hoosier Indy deals (3477 Birchwood, 3601 N Kenwood, 252 Hendricks): all לא עוברות, no payload. ~22:48 analyzed [[131 Pear St SE]] (Atlanta) on Eran's request: flip fails, trial/BRRRR pass thin, goodPotential fragile; not uploaded, owner decision (OI-PEAR-0512). Source …
+- Latest log (2026-12-06 — rules from Eran (voice via Grok Bot, logged by …): Privy: never connect to or use Privy; when an analysis needs Privy data, ask Eran and use the screenshot he sends (17:57–17:58). DealScore: not used in analyses (17:46). 1318 Bacon St stays on the site (17:57). Funnel quick screen (site, not this agent) now queues every pass and a narrow low-comps …
 - Recent ([[2026-12-04]]): (Deal Analysis, 08:54–08:55) [verified file] other queue items: 1462 Standish dropped (sold 3 Dec at $88k, stale queue row); 3618 Ferncliff Ave dropped (already analyzed 23 Nov, REJECT at $183k ask).
-- Last activity seen in vault: 2026-12-05
+- Last activity seen in vault: 2026-12-06
 ### Atlanta Market Research — [[Atlanta Market Research]]
 - Role: Market research analyst.
 - Job: Studies the metro Atlanta, Georgia housing market by zip code and identifies the zip codes most likely to produce deals that meet the owner's criteria: monthly rent at least 1% of total investment (purchase plus rehab), flip profit at least $30,000 after selling costs, and ROI at least 15% on total …
@@ -187,6 +187,7 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 
 ## Open decisions / items (last 7 days + projects; unchecked only)
 - Still awaiting Eran: OI-PEAR-0512 (131 Pear St SE), OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512 (browser confirmation of two views), plus older waiting-owner items in [[Open … — [[2026-12-06]]
+- 7 Dec 08:00 run is the test for #399 (46229 resume, exception rows). OI-PEAR-0512 offer deadline Tue 8 Dec 01:00 Israel. Still awaiting Eran: OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512 … — [[2026-12-06]]
 - New: OI-PEAR-0512, OI-CHESTER-0512, OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512. Closed/staled: none. See [[Open Items]]. — [[2026-12-05]]
 - New: OI-5976-RANDOLPH-0412 (owner: upload or not; single-comp flip). — [[2026-12-04]]
 - Notes: OI-1618-OFFER-0212 (ZBZ bid in; Levi estimate pending; $65k still does not pass on the bid), OI-DAILY-SEARCH-INTERRUPT, OI-C-WATCH, OI-DEVONTE-0312. — [[2026-12-04]]
@@ -257,12 +258,26 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 ## Key recent outcomes (last 7 days, newest first; D=decision, Owner=owner info, C=conclusion, H=happened, A=agent work)
 ### [[2026-12-06]]
 - D: 10:19 Israel — [decision] Eran (voice call, via מזכירה): Tal is back from Indianapolis; all Indy deals, contractors, interns, wholesalers and everything from the Indy trip is handled (1536 N Chester …
+- D: 17:46 [decision] DealScore not relevant, forget it (retracts 17:43 comp-evaluation note). OI-DEALSCORE-2611 closed.
+- D: 17:51 / 17:53 [decision] Indy monitoring ended: 3×-daily "Indy broker reply watch" deleted; "Indy outreach replies watch" runs once daily (9:00 Indiana).
+- D: 17:55 [decision] Fast filter must not block a house with ≥2 very relevant comps sold ≤6 months within 0.5 mi when potential is very high.
+- D: 17:56 [decision] Routines: brain sync once daily 23:00; secretary task list 8:00 only; RapidAPI watch weekly Sun 9:00.
+- D: 17:56 [decision] Owner rule: execute → record → update every connected agent for anything Eran says/decides.
+- D: 17:57 [decision] 1318 Bacon St stays on the site (removal canceled). Privy: Eran opens his own account; bots never use Privy; agents ask Eran for Privy screenshots (17:58).
+- D: 18:00 [decision] Code change + merge done in one single step.
+- D: 18:07 [decision] Eran approved merge + deploy of combined PR #399.
+- D: All logged in [[Decisions Log]] 2026-12-06 and in [[Eran Decisions by Topic]] (SETTLED, added this sync).
 - Owner: Tal no longer in Indianapolis (Eran, voice ~10:19, מזכירה).
+- Owner: Tal has left Indianapolis (reason for cutting reply watches). Privy terms prohibit bots (Eran).
 - C: Indy trip phase is over; remaining Indy items are forward-looking only: OI-C-WATCH, OI-URGENT-RULE-0112, OI-STEELE-TERMS-0212, OI-DEVONTE-0312, OI-IWB-2811 (tax district 701). [verified 9dab58b]
 - C: Indy good-potential confirmation items (OI-GOODPOT-3011/0112/0212) are moot after the 10:19 decision → [stale]. (Grok Bot sync 13:25)
+- C: [verified GitHub] PR #399 merged 18:17 (f297eb2b): queue cap removed, Dec 6 low-comps exception, stuck-batch retry/resume. Deployed funnel-screen v26, funnel-run-next-zip v13 (Grok Bot 18:21).
+- C: [verified, Decisions Log 18:21] Low-comps exception cannot fire until sold comps are re-pulled with property type → OI-LOWCOMPS-REPULL-0612.
 - A: Grok Bot 09:32 — weekly metrics 29 Nov–5 Dec written to [[Metrics]] (commit 8a7d2da).
 - A: מזכירה 10:24 — closed 16 Indy items, updated [[מזכירה]] agent note and [[Decisions Log]] (commit 9dab58b).
 - A: deals@ since last sync: only a Pathwaize promo (no deal content). Deals calendar 6–20 Dec empty. GitHub hsdeals-claude-code: no PR since #419.
+- A: Grok Bot 17:41–18:22: closed OI-STEELE-TERMS-0212, OI-DEVONTE-0312, OI-IWB-2811, OI-DEALSCORE-2611, OI-V3-RECHECK, OI-PRIVY-0312, OI-C-WATCH, OI-URGENT-RULE-0112; changed routine schedules …
+- A: 23:00 sync: closed OI-SCREEN-QUALITY-2511 (#399); new OI-LOWCOMPS-REPULL-0612. deals@ since 13:25: only a First Pick Deals promo. Deals calendar 6–20 Dec empty. Drive: no new owner-facing docs.
 ### [[2026-12-05]]
 - D: 11:02 (Eran, Grok Bot chat t1192u) [decision, verified commit dc902ef]: the deals site gets a display setting with two separate views: old view = exactly Claude's latest site; Grok view = Grok Deals …
 - D: 19:27 (Eran, Grok Bot chat t1196u) [decision, verified commit 36e988e]: ZBZ (Keon Biven) estimate 932 ($75,480, 1618 Iowa, 3 Dec) is kept as ZBZ's price list for future Indy analyses → [[Indy Rehab …
