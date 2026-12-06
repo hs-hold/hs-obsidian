@@ -237,3 +237,4 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-06 18:00 (voice): Owner preference: when Grok Bot makes a code change and merges it, do the whole change and merge in one single step, not several separate stages. Applies to all future code changes and merges.
 - 2026-12-06 18:02 (voice): Closed Indy items OI-C-WATCH (reply watch; now once daily) and OI-URGENT-RULE-0112, per Eran.
 - 2026-12-06 18:05 (voice): One combined funnel PR (#399): Dec 6 comp rule + timeout auto-resume (only stuck batches, max 2-3 retries) + remove 5-deals-per-day cap. Merge only after real-browser click test and Eran's approval in chat (one step); deploy only with his approval. Approval card posted in chat 18:07.
+- 2026-12-06 18:07 (chat, Eran typed): APPROVED merge of combined PR #399 and deploy of funnel-screen + funnel-run-next-zip, after all tests and the browser click test pass.
