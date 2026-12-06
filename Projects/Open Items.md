@@ -10,6 +10,8 @@ tags: [project, tracker]
 Verification 2026-12-06 13:25 Israel (midday brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits 8a7d2da + 9dab58b, /home/box/shared since 5 Dec 23:15 (no new outputs outside the vault), agent-rules git (no commits), deals@ Gmail since 5 Dec (only a Pathwaize promo after the last sync; Ramundo Dr / 1111 MLK already logged), deals calendar 6–20 Dec (empty), GitHub (no PR merged/updated since #419).
 - Closed: none. Staled: OI-GOODPOT-3011, OI-GOODPOT-0112, OI-GOODPOT-0212 (Indy good-potential flags made moot by Eran 6 Dec 10:19 decision that all Indy deals are handled; 9dab58b). Every other open item re-checked: no closing evidence; left open (OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512, OI-PEAR-0512 still await Eran). New: none. OI-BIGGERPOCKETS untouched.
 
+Verification 2026-12-06 17:42 Israel (owner voice call via Grok Bot): [decision] Eran: all open Indy deals, Indy contacts and secretary Indy tasks are handled. Closed and moved to History (status only, text kept): OI-STEELE-TERMS-0212, OI-DEVONTE-0312, OI-IWB-2811. Left open pending Eran's word: OI-C-WATCH (he said 2 Dec to keep the watch; the 'Indy broker reply watch' routine still runs), OI-URGENT-RULE-0112 (standing posting rule, not a task). No deletions.
+
 Verification 2026-12-06 10:19 Israel (owner voice call, מזכירה): [decision] Eran: Tal is back from Indianapolis; all Indy deals, contractors, interns, wholesalers and everything that happened in Indy is handled. Closed and moved to History (status change only, text kept): OI-NOLAN-CALL, OI-BOUNCE, OI-EDWIN-1621, OI-FRANKLIN-60K, OI-OUTREACH-2911, OI-SPANN-ETC-2911, OI-CONTRACTORS-1630-3011, OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011, OI-MITTHOEFER-0112, OI-NEWCONTACTS-0112, OI-1618-OFFER-0212, OI-RINGGOLD-0312, OI-5976-RANDOLPH-0412, OI-CHESTER-0512, OI-NORWICH-2811 (16). Left open, Indy-related but not a closed trip task: OI-C-WATCH (standing outreach watch, Eran 2 Dec “תשאיר מעקב”), OI-URGENT-RULE-0112 (standing Urgent Indy Deals posting rule), OI-STEELE-TERMS-0212 (forward-looking buyer’s agency terms), OI-DEVONTE-0312 (forward-looking Near Eastside buy-box), OI-IWB-2811 (narrowed to tax district 701 canonical source only). Already stale/done untouched (OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-JVFEE-0212). OI-BIGGERPOCKETS untouched. No deletions.
 
 Verification 2026-12-05 23:15 Israel (evening brain sync). Transcripts not read: no transcript tool (bot/memory searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits dc902ef + 36e988e, /home/box/shared since 4 Dec 23:20 (deal-outcomes 2026-12-05 handoff, analyses, site-upload-queue; indy-trip/broker-replies-log.md; contractor-bids/zbz), deals@ Gmail since 4 Dec, deals calendar 4–16 Dec (empty), GitHub PRs #412–#417 and #419 merged 5 Dec, Decisions Log / Eran Decisions by Topic (5 Dec 11:02 and 19:27 added).
@@ -360,19 +362,6 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Needs owner approval: yes
 - Source: Grok Bot chat transcript 27 Nov 12:25 (read by the parent run); live Supabase site state
 
-### OI-IWB-2811 — Owner decisions on 28 Nov IWB deals (Stratford conditions, Fleming, tax district 701)
-- Owner agent: Deal Analysis (owner decides)
-- Status: waiting-owner
-- Updated: 2026-12-06 10:19
-- Next action: (1) [[4726 Stratford Ave]]: rehab tier (kitchen_30 at 792 sf), ARV > 2× ask engine block, GLA basis 792 vs 1,152 — before any offer (IWB: walkthrough TBD, COE 9 Dec). (2) [[3457 N Hartman Dr]]: accept $1,795 rent on 2 comps? (walkthrough 2 Dec, deadline 3 Dec). (3) [[332 N Fleming St]]: approve wider hand-pulled comp search + I2/DA zoning check, or drop. (4) Tax district 701: IPS (engine, Census) vs MSD Warren (`districts.md`) — which is canonical. Nothing sent to IWB.
-- Needs owner approval: yes
-- Source: SUMMARY.md "Needs the parent / owner"; [[2026-11-28 Indy IWB weekly (4)]]
-- 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Deal Analysis called the Stratford 15%-off PASS uncertain (fails at 1,152 sqft; ARV >2× ask guard flagged; sqft sources 792 / 1,152 / 1,512). Stratford is on the site (created by Grok Bot ~10:24–10:29, analysis posted with caveats visible). A Deal Inbox draft email to IWB asking the true sqft of 4726 Stratford **awaits Eran's approval** (nothing sent). Left open.
-- 2026-11-28 23:30 sync: [verified email] deals@ (signed Eran) emailed IWB (sales@investwithben.com) 17:06 Israel asking the actual sqft of 4726 Stratford (792 / 1,152 / 1,512) and for photos, a floor plan or a rehab estimate. No reply yet. Other points (Hartman rent, Fleming, district 701) still open.
-- 2026-11-30 23:20 evening sync: [verified file] point (1) Stratford re-analyzed and site updated 19:45 (trial MAO $70.1k, kitchen_30 package, low confidence). Eran 19:39: only at a big discount, deadline passed. IWB sqft reply not seen in deals@. Points (2)–(4) unchanged. Left open.
-- 2026-12-01 13:15 midday sync: [reported, Deal Inbox handoff] point (1) sqft answered by IWB (Briana Lomax, Gmail 1a22cefa1321401f): 792 main + 720 finished attic + 720 unfinished basement. Points (2)–(4) unchanged. Left open.
-- 2026-12-06 10:19 Israel: [decision] Eran (voice call): Tal is back from Indy; all Indy deals handled. Points (1)–(3) (Stratford, Hartman, Fleming) are covered by that decision. Left open for point (4) only: tax district 701 canonical source (IPS vs MSD Warren) is a data/engine question, not a trip deal.
-
 ### OI-RAPIDAPI-COUNT-2811 — RapidAPI counter (11) vs ~90 calls in 24h
 - Owner agent: Grok Bot
 - Status: open (low priority)
@@ -446,17 +435,6 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: [[Decisions Log]] 2026-11-30 20:11 and 2026-12-01 18:32/18:52; [[Eran Decisions by Topic]]
 - 2026-12-02 13:15 sync: [verified file] at 08:19 Eran gave a **second one-time** Urgent Indy approval, for [[3457 N Hartman Dr]] ("No standing rule"; re-posted 08:20). This is consistent with the case-by-case approach, but he still hasn't said whether the 30 Nov 20:11 rule is retired. Left open: ask before the next post.
 
-### OI-STEELE-TERMS-0212 — Steele Kruzel buyer's agency terms: accept / sign?
-- Owner agent: Grok Bot (Eran, Tal decide)
-- Status: waiting-owner
-- Updated: 2026-12-02 13:15
-- Next action: decide whether to accept the terms and have Steele send the buyer's agency agreement.
-  - Off-market: <$100k $1,500 min; $100–149.9k 1.5%; $150–199.9k 2%; $200k+ 2.5%. MLS 3%.
-  - Walkthrough $150 (credited if we buy); $200 transaction fee; 3% listing on resale.
-  - Reported to the owner at 08:56 [reported, Indy MR log]. No reply from deals@ without owner approval.
-- Needs owner approval: yes
-- Source: Gmail 1a23448f15da95e7 (2 Dec 03:05 Israel); [[Steele Kruzel]]
-
 ### OI-GOODPOT-0212 — Good-potential flags 2 Dec (Hartman, Arlington): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
 - Status: [stale] 2026-12-06
@@ -486,15 +464,6 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Next action: Eran decides (a) whether to get Privy and (b) manual workflow (he searches Privy, sends addresses/screenshots, the bot analyzes) vs letting the bot use the account (his call; low pace, stop at first warning). Privy Terms (updated 5 Jun 2026) explicitly prohibit bots/automated access; account can be suspended/closed without refund; auto-renew; own use only.
 - Needs owner approval: yes (decision)
 - Source: Grok Bot chat 3 Dec 10:40–10:41; [[Privy]]
-
-### OI-DEVONTE-0312 — DeVonte Harris asks: do we buy in Near Eastside Indy?
-- Owner agent: Grok Bot / Deal Inbox (Eran decides)
-- Status: waiting-owner
-- Updated: 2026-12-03 23:20
-- Next action: Eran says whether Near Eastside Indianapolis (ARV ~$140–150k per DeVonte) is in our buy box; then Deal Inbox drafts a reply from deals@ for Eran's approval. Nothing sent.
-- Needs owner approval: yes
-- Source: deals@ msg 1a23da6a1a529bed (3 Dec 22:44 Israel), thread 1a22d8c0b333b05c; [[DeVonte Harris]]
-- 2026-12-04 13:25 sync: [verified email] no deals@ reply to DeVonte since 3 Dec 22:44. Left open.
 
 ### OI-PEAR-0512 — 131 Pear St SE (Atlanta): offer / upload or pass
 - Owner agent: Deal Analysis (Eran decides)
@@ -529,6 +498,43 @@ Status values: open, waiting-owner, waiting-verification, prepared, blocked, clo
 - Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 
 ## History (closed, keep)
+
+### OI-IWB-2811 — Owner decisions on 28 Nov IWB deals (Stratford conditions, Fleming, tax district 701)
+- Owner agent: Deal Analysis (owner decides)
+- Status: closed
+- Updated: 2026-12-06 17:42
+- Next action: (1) [[4726 Stratford Ave]]: rehab tier (kitchen_30 at 792 sf), ARV > 2× ask engine block, GLA basis 792 vs 1,152 — before any offer (IWB: walkthrough TBD, COE 9 Dec). (2) [[3457 N Hartman Dr]]: accept $1,795 rent on 2 comps? (walkthrough 2 Dec, deadline 3 Dec). (3) [[332 N Fleming St]]: approve wider hand-pulled comp search + I2/DA zoning check, or drop. (4) Tax district 701: IPS (engine, Census) vs MSD Warren (`districts.md`) — which is canonical. Nothing sent to IWB.
+- Needs owner approval: yes
+- Source: SUMMARY.md "Needs the parent / owner"; [[2026-11-28 Indy IWB weekly (4)]]
+- 2026-11-28 13:24 follow-up: [reported, Grok Bot chat] Deal Analysis called the Stratford 15%-off PASS uncertain (fails at 1,152 sqft; ARV >2× ask guard flagged; sqft sources 792 / 1,152 / 1,512). Stratford is on the site (created by Grok Bot ~10:24–10:29, analysis posted with caveats visible). A Deal Inbox draft email to IWB asking the true sqft of 4726 Stratford **awaits Eran's approval** (nothing sent). Left open.
+- 2026-11-28 23:30 sync: [verified email] deals@ (signed Eran) emailed IWB (sales@investwithben.com) 17:06 Israel asking the actual sqft of 4726 Stratford (792 / 1,152 / 1,512) and for photos, a floor plan or a rehab estimate. No reply yet. Other points (Hartman rent, Fleming, district 701) still open.
+- 2026-11-30 23:20 evening sync: [verified file] point (1) Stratford re-analyzed and site updated 19:45 (trial MAO $70.1k, kitchen_30 package, low confidence). Eran 19:39: only at a big discount, deadline passed. IWB sqft reply not seen in deals@. Points (2)–(4) unchanged. Left open.
+- 2026-12-01 13:15 midday sync: [reported, Deal Inbox handoff] point (1) sqft answered by IWB (Briana Lomax, Gmail 1a22cefa1321401f): 792 main + 720 finished attic + 720 unfinished basement. Points (2)–(4) unchanged. Left open.
+- 2026-12-06 10:19 Israel: [decision] Eran (voice call): Tal is back from Indy; all Indy deals handled. Points (1)–(3) (Stratford, Hartman, Fleming) are covered by that decision. Left open for point (4) only: tax district 701 canonical source (IPS vs MSD Warren) is a data/engine question, not a trip deal.
+- Closed 2026-12-06 17:42 Israel — [decision] Eran (voice call, 6 Dec ~17:41): every open Indy deal, Indy contact and secretary Indy task is handled; mark completed. Status change only; text kept.
+
+### OI-STEELE-TERMS-0212 — Steele Kruzel buyer's agency terms: accept / sign?
+- Owner agent: Grok Bot (Eran, Tal decide)
+- Status: closed
+- Updated: 2026-12-06 17:42
+- Next action: decide whether to accept the terms and have Steele send the buyer's agency agreement.
+  - Off-market: <$100k $1,500 min; $100–149.9k 1.5%; $150–199.9k 2%; $200k+ 2.5%. MLS 3%.
+  - Walkthrough $150 (credited if we buy); $200 transaction fee; 3% listing on resale.
+  - Reported to the owner at 08:56 [reported, Indy MR log]. No reply from deals@ without owner approval.
+- Needs owner approval: yes
+- Source: Gmail 1a23448f15da95e7 (2 Dec 03:05 Israel); [[Steele Kruzel]]
+- Closed 2026-12-06 17:42 Israel — [decision] Eran (voice call, 6 Dec ~17:41): every open Indy deal, Indy contact and secretary Indy task is handled; mark completed. Status change only; text kept.
+
+### OI-DEVONTE-0312 — DeVonte Harris asks: do we buy in Near Eastside Indy?
+- Owner agent: Grok Bot / Deal Inbox (Eran decides)
+- Status: closed
+- Updated: 2026-12-06 17:42
+- Next action: Eran says whether Near Eastside Indianapolis (ARV ~$140–150k per DeVonte) is in our buy box; then Deal Inbox drafts a reply from deals@ for Eran's approval. Nothing sent.
+- Needs owner approval: yes
+- Source: deals@ msg 1a23da6a1a529bed (3 Dec 22:44 Israel), thread 1a22d8c0b333b05c; [[DeVonte Harris]]
+- 2026-12-04 13:25 sync: [verified email] no deals@ reply to DeVonte since 3 Dec 22:44. Left open.
+- Closed 2026-12-06 17:42 Israel — [decision] Eran (voice call, 6 Dec ~17:41): every open Indy deal, Indy contact and secretary Indy task is handled; mark completed. Status change only; text kept.
+
 - 2026-12-01 13:15 midday sync: [verified file] Grok Bot 09:05 watch logged Josh Martin, DeVonte Harris, Frank Pyle, George (2430 N Mitthoefer Rd), Jessica Bischoff (1618 Iowa St), Gulliver "Yes" 4:30 PM, Steele College details, rogermj02@hotmail.com hard bounce (now in do-not-contact.md) → log gap from 23:20 closed. [verified email] deals@ (Tal) replied to DeVonte 22:50 Israel 30 Nov. No new replies in deals@ after 01:31 Israel. Left open (replies continue).
 
 ### OI-NOLAN-CALL — Tal / Nolan call
