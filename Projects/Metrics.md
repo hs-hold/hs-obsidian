@@ -3,7 +3,7 @@ type: project
 status: active
 owner: H.S HOLDINGS
 created: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-06
 tags: [project, metrics]
 ---
 # Metrics
@@ -16,6 +16,7 @@ Weekly business snapshot for H.S HOLDINGS. Each row is Sunday–Saturday, Asia/J
 |---|---:|---:|---:|---:|---:|---:|---|---|---|---:|---|
 | 2026-11-15 – 2026-11-21 | 14 attempted / 12 with listings | 1,800 | 34 | 0 | 0 | 1 | 0 of this week's 34 analyses; 381/2,037 deals flagged in the DB (site badge PR 370 not merged yet) | unknown | 52 new, plus a 190-row trip list compiled this week | 397 quota drop (4,287 → 3,890 left of 6,000); 369 logged | 90.2% just before the Sat 21 Nov 14:29 IL reset (limit shared with other apps on the plan) |
 | 2026-11-22 – 2026-11-28 | 19 attempted / 18 with listings (24 Nov daily search not recorded) | 3,272 (excl. any 24 Nov pull) | 33 | 1 | 0 | 2 | 0 of this week's 33 analyses noted as flagged; PR 370 merged 23 Nov; DB-wide count not re-queried | unknown | 8 new, plus a 50-row Indy brokers list compiled this week | ~542 official counters (531 before the 27 Nov 17:52 IL reset + 11 after as of Sat morning); true total likely higher (mid-week reset, post-reset counter mismatch) | 92% just before the Sat 28 Nov 14:29 IL reset (limit shared with other apps on the plan) |
+| 2026-11-29 – 2026-12-05 | 21 attempted / 17 with listings (46229 screen stalled 24/36 batches; 4 timeouts or 0-row) | 1,258 recorded (excl. 29 Nov daily and 3–5 Dec pulls without listing_count) | 31 first / 38 incl. re-analyses | 1 | 1 | 2 | 0 of this week's analyses noted as flagged; screen signals empty where recorded; DB-wide count not re-queried | unknown | 14 new, plus a 20-row brokers list compiled this week | 188 official through 2 Dec 09:04 (199 used − 11 at 28 Nov morning); 134 were zillow-search on 29 Nov; later days not in watch notes | 70.6% as of Thu 3 Dec 08:08, the last stated reading before the Sat 5 Dec 14:29 IL reset (limit shared; true week-end likely higher) |
 
 ## Notes for 2026-11-15 – 2026-11-21
 
@@ -110,3 +111,53 @@ The 6,000-call quota reset mid-week, on 27 Nov at 17:52 IL. Official remaining/u
 
 ### Weekly usage
 The last stated reading before the Saturday 28 Nov 14:29 IL reset was 92% of the weekly limit (shared with the other apps on the plan). Grok Bot alone was 64.6% of that limit. After the reset, usage on the morning of 29 Nov was 2.3% of the new week (not used as this row's metric). Last week's comparable figure was 90.2%.
+
+## Notes for 2026-11-29 – 2026-12-05
+
+Week-over-week versus 22–28 Nov: recorded listings screened 1,258 vs 3,272 (this week's true total is higher — several daily pulls have no listing_count in the logs); first full analyses 31 vs about 32 unique last week (38 reviews including re-analyses, vs 33); trial pass at ask 1 vs 1; first old-method BRRRR pass at ask (was 0); flip at ask 2 vs 2; new named contacts 14 vs 8; RapidAPI official counters 188 through Thursday 2 Dec morning vs ~542 last week, with later days not in the watch notes; weekly usage 70.6% as of Thursday 3 Dec morning vs 92% just before last Saturday's reset.
+
+This row was built from daily notes, deal-batch notes, deal-outcomes write-ups, daily-search logs and handoffs, RapidAPI watch readings, and the Sunday usage check. A live `funnel_runs` / `rapidapi_usage` query was not run in this snapshot, so listing counts come from logs and daily notes rather than `funnel_runs.listing_count`. Health-check polling is excluded.
+
+### Zips and listings
+Real funnel pulls only, including the owner-requested evening search on 29 Nov. Unique zips attempted: 21. Seventeen had a pull with listings or a partial screen. Four had no listings: 46237, 46112, and 46140 timed out (`retry_later`); 46220 was marked continued after a timeout but finished with 0 batches and 0 rows.
+
+- 29 Nov daily: 46224 (9 batches, 1 queued), 46231 (6 batches, 0 q). listing_count was not recorded in the run log.
+- 29 Nov evening (owner-requested broad search): 46241 (92, 3 q after drops), 46221 (126, 0 q), 46222 (125, 0 q), 46219 (178, 2 q), 46203 (306, 8 q). 827 listings.
+- 30 Nov: 46234 (86, 0 q), 46226 (138, 2 q after dropping 3 already analyzed). 46237 timed out; 46107 was not pulled.
+- 1 Dec: 46107 (50, 0 q), 46113 (112, 5 q). 46112 timed out.
+- 2 Dec: 46123 (30, 2 q), 46142 (15, 0 q). 46140 timed out.
+- 3 Dec: 46214 (6 batches scanned, 0 q; listing_count not recorded), 46220 (0 batches / 0 rows after a timeout).
+- 4 Dec: 46227 (3 queued; listing_count not recorded) and 46228 (0 q; listing_count not recorded).
+- 5 Dec: 46229 pulled; official screen stalled at 24/36 batches at 06:00 Asia/Jerusalem (database timeout) and was not marked failed, so 12 batches were still open into Sunday. listing_count not recorded. 46235 was not pulled.
+
+Recorded listings screened: 92+126+125+178+306+86+138+50+112+30+15 = 1,258, excluding the 29 Nov daily pulls and the 3–5 Dec pulls that have no listing_count.
+
+### Analyses and passes
+31 first full Deal Analysis reviews this week, plus 7 later-day formal re-analyses, for 38 reviews. Counted from daily notes and deal-outcomes write-ups. Not counted in either figure: the 1 Dec Eve campaign screen of 19 broker-reply properties (a screen, like last week's filter audit; none passed, and only 2706 Burton Rd NW was flagged as needing a full analysis, which was not done this week); same-day Iowa scenario memos on 1 Dec; dropped queue rows (already analyzed or sold).
+
+- 29 Nov daily: 3285 Macarthur Ln — reject at ask (flip MAO $68k vs $169.9k ask).
+- 29 Nov evening: 2821 S Fleming St — reject, goodPotential; 7752 Wysong Dr and 1953 Bridgton Ct — reject; 8 in 46203 — trial and old BRRRR reject at ask. Flip-only passes at ask: 1527 Lexington Ave and 1412 Lawton Ave. 1606 Ringgold Ave was first written up as a flip-only pass, then failed flip at ask on the 2 Dec re-analysis and the 3 Dec refine (latest verdict used in the pass columns). goodPotential: 1713 Nelson Ave (and Fleming).
+- 30 Nov daily: 4452 N Campbell Ave and 3642 Tiffany Dr — both reject (both VineBrook / Trelora).
+- 30 Nov urgent set: 1536 N Chester Ave, 5694 N College Ave, and 402 E Southport Rd — first analyses, all fail at ask; 4726 Stratford Ave — re-analysis, still fail at ask, trial pass at 12.3% off, goodPotential. All four went on the site.
+- 1 Dec: 1618 Iowa St and 716 Edgemont Ave — both לא עוברות. Five Camby 46113 listings (6210 E Ayrshire Cir, 7414 Trotter Rd, 7648 Firecrest Ln, 9103 Bainbridge Dr, 8439 Trotter Rd) — all לא עוברים; goodPotential on Ayrshire (trial CF $351 / old $235 at ask) and conditional on estimated rent for Trotter, Firecrest, and Bainbridge.
+- 2 Dec: 708 Caesar Ct and 372 Foxboro Dr — both לא עוברים, no goodPotential. Re-analyses: 3457 N Hartman Dr and 2116 N Arlington Ave (both first analyzed 28 Nov) still לא עוברות at ask, both goodPotential; 1606 Ringgold Ave full re-analysis — לא עוברת at ask or 15% off. Evening: 1618 Iowa St re-analysis with the three new skills — still לא עוברת at ask.
+- 3 Dec: 1606 Ringgold Ave 5/3 and 4/3 conversions and the pocket ARV refine (point $319,800) — still לא עוברת as a flip at ask; BRRRR far below the ask. Counted as one later-day follow-on review.
+- 4 Dec: 5976 S Randolph St — trial and BRRRR לא עוברים; flip passes at the ask only on a 1-comp ARV of $272,000 (profit $30,502, $500 cushion; conservative ARV $244,800). Not counted in the flip-at-ask column. 1618 Iowa ZBZ-bid rerun — still לא עוברת at $90k or at $65k on the bid. 1462 Standish and 3618 Ferncliff Ave were dropped, not analyzed.
+- 5 Dec: 3477 Birchwood Ave, 3601 N Kenwood Ave, and 252 Hendricks Pl — all לא עוברות, no goodPotential. 131 Pear St SE (Atlanta, off-market) — trial PASS at ask (CF $310) and old BRRRR PASS at ask (CF $250, cash left $51,565); flip לא עוברת (MAO $96,800 vs $104,450). goodPotential true (fragile, 1 comp). Not uploaded.
+
+Pass at ask in the first analyses and later verdicts: trial 1 (Pear), old BRRRR 1 (Pear), flip 2 (Lexington, Lawton). Additional 15%-off trial pass, not in the at-ask columns: Stratford. Fragile flip-at-ask, not in the column: Randolph.
+
+### Motivated seller
+The matcher and site badge remain in place (merged 23 Nov). Funnel handoffs that mentioned the flag (29 Nov evening 46241; 30 Nov 46226 passes) said official motivated-seller signals were empty. None of this week's Deal Analysis write-ups were noted as motivated-seller flagged. A DB-wide flagged count was not re-queried in this run.
+
+### Offers submitted
+Unknown. No partner told any bot a count for 29 Nov–5 Dec. The prior two weeks are still unknown. Observed activity, not used as the official count: on 2 Dec Jessica Bischoff asked Tal for an update on a $65k offer for 1618 Iowa St (OI-1618-OFFER-0212; no confirmation that a written offer was sent); a $50,000 "Our Offer" field on the site deal is an internal number, not a submitted offer.
+
+### New contacts
+14 named people added in the vault this week: Brian Pachciarz (29 Nov), Zac Canull, Bob Williams (BGW Construction), and Gulliver Lache (Grace Renovations) (30 Nov), Elia Santiago, Keon Biven, DeVonte Harris, Jessica Bischoff, Frank Pyle, Josh Martin, and George (Bro Investors LLC) (1 Dec), Chris Shephard (3 Dec), Levi Jacobs (4 Dec), and Matthew Gioia (5 Dec). Steele Kruzel, Paul Scherrer, and other earlier contacts are not counted as new. Separately, Indianapolis Market Research compiled a 20-row new brokers list on 29 Nov; that list is not double-counted in the 14. Outreach on 1 Dec also sent intro emails to 31 and then 28 new-contact addresses from trip lists; those lists are not double-counted in the 14.
+
+### RapidAPI
+The 6,000-call quota period is the one that started 27 Nov 17:52 IL (next reset 27 Dec 17:52 IL). Official remaining/used readings: 11 used / 5,989 left on 28 Nov morning (already includes that morning's last-week daily search) and 187 used / 5,813 left on 1 Dec 09:01, then 199 used on 2 Dec 09:04. Official counters for this week through 2 Dec morning therefore sum to 188 (199 − 11). The 1 Dec watch also recorded 134 zillow-search calls on 29 Nov, the main driver, consistent with the evening five-zip search. The 29 Nov 09:00 watch failed (tokens were missing that morning). No official used/left reading after 2 Dec 09:04 was found in the daily notes or routine reports, so searches on 2 Dec after the watch and on 3–5 Dec (including the 46229 pull) are not in the 188. The 6 Dec morning daily search used no RapidAPI (46229 still stalled). No `rapidapi_usage` table count was available this run.
+
+### Weekly usage
+The last stated reading before the Saturday 5 Dec 14:29 IL reset was 70.6% of the weekly limit at 08:08 on Thursday 3 Dec, after that morning's daily search (70.4% → 70.6%). That limit is shared with the other apps on the plan. No later official reading was found before the reset; Deal Analysis work and site cloud-agent work continued on 3–5 Dec, so week-end usage is likely higher than 70.6%. After the reset, usage on the morning of 6 Dec was 10.1% of the new week (not used as this row's metric). The week opened at 2.3% on the morning of 29 Nov. Last week's comparable figure was 92% just before the Saturday reset.
