@@ -258,3 +258,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 ## 2026-12-07 17:32 (chat) Deals site cleanup merged
 - Eran approved; PR #420 squash-merged (c10b479). Grok view: Hot Deals = passing only, Almost pass (<=15% off), Doesn't pass; Claude view only via Settings; Urgent Indy redirects to Hot Deals.
+
+- 2026-12-07 17:53: Eran approved the ARV-confidence rules and skills (1-mi/older-sale manual fallback under 3 comps, MLS sqft on county 403, A-D rubric, spread-judgment skill, duplex pull, photo reads). No engine code change; engine changes need separate approval.
+- 2026-12-07 17:53: Eran asked to check only 4606 N Hartman Dr at a $78,115 purchase with $150/mo management. Verify rent and tax first; stop if the $250 initial cash flow drops below target, otherwise continue to comps and rehab. Sent to Deal Analysis.
