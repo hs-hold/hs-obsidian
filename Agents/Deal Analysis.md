@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Analysis"
 created: 2026-11-09
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [agent]
 ---
 # Deal Analysis — work log
@@ -118,3 +118,8 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - DealScore: not used in analyses (17:46).
 - 1318 Bacon St stays on the site (17:57).
 - Funnel quick screen (site, not this agent) now queues every pass and a narrow low-comps exception (PR #399), so more rows may reach Deal Analysis.
+
+### 2026-12-07 — daily brain sync 23:00 (from shared outputs and agent-rules git)
+- Work: 13 analyses (4 daily-search queue items, 1412 Lawton re-analysis + upload 16:41, 7 Eran addresses held, 4606 N Hartman at $78,115, 4619 N Richardt upload 18:32 → Almost pass); BRRRR funnel diagnosis; missed-BRRRR audit; ARV-confidence study. See [[2026-12-07 Indy daily search + Eran batch (13)]].
+- Rules added (agent-rules/deal-analysis.md): Urgent Indy removed, no manualRequest (67e5772); Hot Deals passes only / Almost pass / Doesn't pass, hold 7 addresses (8f383fe); preferred $20K cash-left target, $60K ceiling (715885d); ARV-confidence manual rules and A–D rubric, no engine change (c850773); interim DOM negotiation scenario up to 30% off, scale not approved.
+- Status: uploads still paused except per-deal owner approval. Open: OI-HARTMAN-0712, OI-RICHARDT-0712, OI-CAPITOL-0712, OI-DOM-SCALE-0712, OI-SCREEN-TAX-GATE-0712.

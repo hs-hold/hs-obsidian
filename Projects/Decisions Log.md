@@ -261,3 +261,9 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 - 2026-12-07 17:53: Eran approved the ARV-confidence rules and skills (1-mi/older-sale manual fallback under 3 comps, MLS sqft on county 403, A-D rubric, spread-judgment skill, duplex pull, photo reads). No engine code change; engine changes need separate approval.
 - 2026-12-07 17:53: Eran asked to check only 4606 N Hartman Dr at a $78,115 purchase with $150/mo management. Verify rent and tax first; stop if the $250 initial cash flow drops below target, otherwise continue to comps and rehab. Sent to Deal Analysis.
+
+## 2026-12-07 (daily brain sync 23:00, from Deal Analysis outputs and agent-rules git; relayed by Grok Bot)
+- 2026-12-07 16:18 (chat, via Grok Bot): Eran asked to re-analyze [[1412 Lawton Ave]] and re-upload it as today's deal (per-deal approval despite the Dec 4 upload pause). Done 16:41: passed, flip only (MAO $85,100 = 5.3% off $89,900). Source: `deal-outcomes/site-upload-queue-2026-12-07.md`.
+- 2026-12-07 16:19 (chat, via Grok Bot): Eran asked for full analyses of 7 Indy addresses (24-26 S Chester, 28-30 S Chester, 442 N Bradley, 322 S Harris, 2219 Hovey, 1902 N Linwood, 3310 N Capitol). All doesn't pass; held from upload per the 16:58 entry. Source: `deal-outcomes/analyses/2026-12-07/<slug>/`.
+- 2026-12-07 17:31 (direct to Deal Analysis): Eran rule: preferred BRRRR target is $20,000 or less cash left after refinance; $60,000 stays the hard ceiling and pass/fail still uses $60,000. Every BRRRR/trial result shows a labeled "preferred $20K target" max price plus cash left at the official MAO. Source: agent-rules commit 715885d (`agent-rules/deal-analysis.md`).
+- 2026-12-07 ~18:30 (chat, via Grok Bot): Eran approved uploading [[4619 N Richardt Ave]] ("כן, תעלה אותו לאתר"). Uploaded 18:32 (deal c129485c), outcome passed (BRRRR MAO $90,300 = 4.8% off $94,900), shows on the Almost pass page. Source: `deal-outcomes/site-upload-queue-2026-12-07.md`.

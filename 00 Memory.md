@@ -4,20 +4,20 @@ generated: true
 tags: [memory]
 ---
 # 00 Memory — compressed team brain
-Generated 2026-12-06 22:53 Asia/Jerusalem from commit f4da1fd 2026-12-06 18:22 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
+Generated 2026-12-07 22:57 Asia/Jerusalem from commit ff7148b 2026-12-07 17:54 by `_system/scripts/build_memory_file.py`. Do not edit by hand (overwritten every run).
 Read this first. If a topic is missing, search the vault (folder map at the bottom), then answer.
 
 ## Bots (14)
 ### Grok Bot — [[Grok Bot]]
 - Role: main coordinator; coordinates the other bots, the deals site/pipeline, the vault and Drive library; talks to the owner (chat + voice).
 - Rule: Content Insights studies content in depth and sends action plans to Grok Bot, which proposes to the owner; video study only with approval (owner, 2026-11-17).
-- Latest log (2026-12-06 — Grok Bot): 09:32 weekly metrics (8a7d2da). 13:25 midday brain sync: no transcript tool; staled OI-GOODPOT-3011/0112/0212 after Eran 6 Dec Indy-handled decision. 17:41–18:22 Eran voice call: logged and executed DealScore drop, Indy watch cuts, fast-filter rule, routine cuts, execute-record-propagate rule …
+- Latest log (2026-12-07 — Grok Bot): 10:19–10:21 logged DOM negotiation-signal rules; 16:12–17:54 logged deals-site cleanup, Hot Deals/Almost pass/Doesn't pass, ARV-confidence request and approval, Hartman check (commits 8186ead..ff7148b). Merged PR #420 (c10b479, 17:33) with Eran's approval: Grok sidebar, Hot Deals passes only …
 - Open: Register the 5 grok-trestle skills with all bots
 - Open: Owner: connect Obsidian desktop/mobile via Obsidian Git (guide section 4)
 - Open: Get the owner's answer on the 7 skill proposals and the two Avon queue items.
 - Recent ([[2026-12-03]]): (Grok Bot 13:32–13:36, voice requests) comparison card 3/3 vs 4/3 vs 5/3 posted; comp list for the old $314,800 ARV (1525 Leonard $282.5k 25 Nov, 1602 Leonard $275k 15 Jun); big-five check: on photos only HVAC + …
 - Recent ([[2026-12-05]]): (Grok Bot, 19:27) saved ZBZ price list (36e988e). Brain sync filed 3 Drive items (see [[Drive Library]]).
-- Last activity seen in vault: 2026-12-06
+- Last activity seen in vault: 2026-12-07
 ### Deal Analysis — [[Deal Analysis]]
 - Role: Deal analysis bot.
 - Job: Staged flow for each property: (1) ARV from closed comps, last 6 months, within half a mile, same type, filtered by condition, MEDIAN of adjusted prices, with adjustments for corner or noisy lots, busy roads (small, noted), lot size, exterior condition, garage vs street parking, school and park …
@@ -25,9 +25,9 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rule: Tell the owner whenever Deal Analysis data is not fully certain or is hard to obtain, so he can compromise and still get the data (owner, 2026-11-13).
 - Rule: Deep micro-location check (owner, 2026-11-17): when a deal shows high potential, [[Deal Analysis]] investigates the micro-area in depth before the verdict: which side of the highway or creek it is on, comps from the …
 - Rule: Grok Deals shows only deals Deal Analysis has reviewed, at high quality: comps with notes, rehab breakdown, verdict, each comp's real time-to-sell, and whether it crosses a highway (owner, 2026-11-11).
-- Latest log (2026-12-06 — rules from Eran (voice via Grok Bot, logged by …): Privy: never connect to or use Privy; when an analysis needs Privy data, ask Eran and use the screenshot he sends (17:57–17:58). DealScore: not used in analyses (17:46). 1318 Bacon St stays on the site (17:57). Funnel quick screen (site, not this agent) now queues every pass and a narrow low-comps …
+- Latest log (2026-12-07 — daily brain sync 23:00 (from shared outputs …): Work: 13 analyses (4 daily-search queue items, 1412 Lawton re-analysis + upload 16:41, 7 Eran addresses held, 4606 N Hartman at $78,115, 4619 N Richardt upload 18:32 → Almost pass); BRRRR funnel diagnosis; missed-BRRRR audit; ARV-confidence study. See [[2026-12-07 Indy daily search + Eran batch …
 - Recent ([[2026-12-04]]): (Deal Analysis, 08:54–08:55) [verified file] other queue items: 1462 Standish dropped (sold 3 Dec at $88k, stale queue row); 3618 Ferncliff Ave dropped (already analyzed 23 Nov, REJECT at $183k ask).
-- Last activity seen in vault: 2026-12-06
+- Last activity seen in vault: 2026-12-07
 ### Atlanta Market Research — [[Atlanta Market Research]]
 - Role: Market research analyst.
 - Job: Studies the metro Atlanta, Georgia housing market by zip code and identifies the zip codes most likely to produce deals that meet the owner's criteria: monthly rent at least 1% of total investment (purchase plus rehab), flip profit at least $30,000 after selling costs, and ROI at least 15% on total …
@@ -39,8 +39,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Job: Studies the Indianapolis, Indiana housing market by zip code and identifies the zip codes most likely to produce deals that meet the owner's criteria: monthly rent at least 1% of total investment (purchase plus rehab), flip profit at least $30,000 after selling costs, and ROI at least 15% on total …
 - Rules/data: `/home/box/shared/indy-arv-adjustments.md`, `/home/box/shared/indy-trip/investor-agents.md`, `/home/box/shared/indy-trip/email-draft-tal-he.md`, `/home/box/shared/indy-trip/brokers-50.md`
 - Latest log (2026-12-05 — brain sync 23:15 (from shared outputs / vault …): 08:56 broker-reply watch logged Steele Kruzel / 1536 N Chester walk (`indy-trip/broker-replies-log.md`).
-- Recent ([[2026-11-30]]): (Indianapolis Market Research) Researched emails for contractor ranks 16–30: 12/15 verified, and 3 have contact forms only (Blair Windows & Doors, Mr. Handyman of Avon/Brownsburg/Plainfield, Designer Remodeling and …
-- Recent ([[2026-11-30]]): (Indianapolis Market Research / deals@) contractor ranks 16–30 still not sent (no deals@ sent mail to those addresses; batch 2 excluded them as already-listed).
 - Last activity seen in vault: 2026-12-05
 ### Contract Desk — [[Contract Desk]]
 - Role: Contract review assistant.
@@ -67,7 +65,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Rules/data: `/home/box/shared/agent-rules/deal-inbox.md`, `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-11-24.md`, `/home/box/shared/indy-trip/contacts-2026-11-30-batch2`, `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-12-01.md`
 - Rule: Deal Inbox does Stage 1 (buy box) only; Deal Analysis does ARV, rehab, max offer, and go/no-go.
 - Latest log (2026-12-05 — brain sync 23:15 (from shared outputs / vault …): 07:57 handoff `deal-analysis-handoff-2026-12-05.md`: 3 Hoosier Flippers deals + FYI on Chester (Steele walk, $74,990, offers Mon 7 Dec noon ET), 716 Edgemont re-blast, 2116 N Arlington (deadline 7 Dec). Atlanta inbound of 5 Dec (Cather re-offer $142k, Ramundo, MLK, Sims, Powder Springs/Rome) not …
-- Recent ([[2026-11-30]]): (Deal Inbox) batch 2: 169 intro emails sent 19:34–19:42 (100 agents / 50 contractors / 19 wholesalers), 14 hard bounces, 1 OOO. Contacts sheet in Drive.
 - Last activity seen in vault: 2026-12-05
 ### Eve Offer Replies — [[Eve Offer Replies]]
 - Role: offer-campaign broker replies, siheholdings@gmail.com, read only; created 2026-11-28; Offer-reply tracker.
@@ -186,6 +183,8 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - 2026-11-17: A reminder was set for 20:00 Asia/Jerusalem to connect the bots; do not start the skill rollout until he confirms. ([[Obsidian Vault]])
 
 ## Open decisions / items (last 7 days + projects; unchecked only)
+- New: OI-HARTMAN-0712, OI-RICHARDT-0712, OI-SCREEN-TAX-GATE-0712, OI-CAPITOL-0712, OI-DOM-SCALE-0712. Staled: OI-GOODPOT-2711. See [[Open Items]]. — [[2026-12-07]]
+- OI-PEAR-0512: offers due tonight 01:00 Israel (6 PM ET); no Eran decision or mail found. — [[2026-12-07]]
 - Still awaiting Eran: OI-PEAR-0512 (131 Pear St SE), OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512 (browser confirmation of two views), plus older waiting-owner items in [[Open … — [[2026-12-06]]
 - 7 Dec 08:00 run is the test for #399 (46229 resume, exception rows). OI-PEAR-0512 offer deadline Tue 8 Dec 01:00 Israel. Still awaiting Eran: OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512 … — [[2026-12-06]]
 - New: OI-PEAR-0512, OI-CHESTER-0512, OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512. Closed/staled: none. See [[Open Items]]. — [[2026-12-05]]
@@ -210,11 +209,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - New: OI-URGENT-RULE-0112 and OI-NEWCONTACTS-0112. — [[2026-12-01]]
 - Notes added to OI-URGENT-INDY-3011, OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-CONTRACTORS-1630-3011, OI-BOUNCE and OI-OUTREACH-2911. See [[Open Items]]. — [[2026-12-01]]
 - Sync note (23:30, Grok Bot): coordinator transcript readable and cross-checked (1618 Iowa ADU 21:36 and scenario-A scope 21:44 reports, outreach approvals 17:56); teammate transcript search failed … — [[2026-12-01]]
-- New: OI-CONTRACTORS-1630-3011, OI-GOODPOT-3011, OI-PR403-3011. Closed: OI-PR400-2911. Notes added to OI-DAILY-SEARCH-INTERRUPT, OI-OUTREACH-2911, OI-INDY-TUE-MEETINGS, OI-SCREEN-QUALITY-2511 … — [[2026-11-30]]
-- Today, Mon 30 Nov: Tal flies to Indy (lands 23:30 ET). Tue 1 Dec: Zac 9:00 / Steele 10:00 ET, still unconfirmed. — [[2026-11-30]]
-- Drive (13:3x sync): the 46226 deals doc and the contractor ranks 16–30 doc were added to the owner folder and the index. See [[Drive Library]]. — [[2026-11-30]]
-- Closed: OI-PR403-3011. New: OI-URGENT-INDY-3011, OI-BATCH2-REPLIES-3011. Notes: OI-INDY-TUE-MEETINGS, OI-CONTRACTORS-1630-3011, OI-OUTREACH-2911, OI-IWB-2811, OI-SPANN-ETC-2911, OI-CRITERIA … — [[2026-11-30]]
-- Drive: [אינדי דחוף — 4 נכסים](https://docs.google.com/document/d/1T5k3gr0cq_jlj8FA_XZk3xFo_mqPBUDSWwcGxXLWc1I/edit) (עסקאות) and [אנשי קשר מנה … — [[2026-11-30]]
 - Known gap: needs_comps and held are dead ends in practice: 85% of screened Indy listings (879 of 1,040) never get a decision. — [[Deal Pipeline - How It Works]]
 - Known gap: The screening ARV uses total sqft including basements, so ARV is inflated in basement zips. — [[Deal Pipeline - How It Works]]
 - Known gap: The SAFMR table is missing 18 of the 34 Indy zips, so those listings land in "held". — [[Deal Pipeline - How It Works]]
@@ -256,6 +250,30 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - Confirm the twice-daily harvest routine is actually scheduled after this backfill — [[Obsidian Vault]]
 
 ## Key recent outcomes (last 7 days, newest first; D=decision, Owner=owner info, C=conclusion, H=happened, A=agent work)
+### [[2026-12-07]]
+- D: 10:19 / 10:21 — [decision] Eran (voice, via Grok Bot): DOM is a negotiation signal; high true cumulative DOM (same owner) → assume a deeper discount, up to 30%. Scale not set. ([[Decisions Log]])
+- D: 16:12 / 16:16 — [decision] Eran (chat, via Grok Bot): Claude/Grok switch only in Settings, Grok default, clean Grok sidebar; Urgent Indy page removed (replaces Nov 30 rule).
+- D: 16:18 — [decision] Eran (chat, via Grok Bot): re-analyze and re-upload [[1412 Lawton Ave]] as today's deal.
+- D: 16:19 — Eran (chat, via Grok Bot): analyze 7 Indy addresses (see Agent work).
+- D: 16:58 — [decision] Eran (chat, via Grok Bot): Grok Hot Deals = passing deals only; near-pass deals get their own page; all others a separate page; the 7 addresses not uploaded for now.
+- D: 17:00 — [decision] Eran (chat, via Grok Bot): low-confidence ARVs on nearly every deal are not acceptable; Deal Analysis to diagnose and propose.
+- D: 17:31 — [decision] Eran (direct to [[Deal Analysis]]): preferred BRRRR cash left ≤ $20K; $60K stays the hard ceiling (agent-rules 715885d).
+- D: 17:32 — [decision] Eran approved merging PR #420 (c10b479, merged 17:33).
+- D: 17:53 — [decision] Eran approved the ARV-confidence rules and skills, no engine code change (agent-rules c850773); asked to check only 4606 N Hartman at $78,115 with $150/mo management.
+- D: ~18:30 — [decision] Eran approved uploading [[4619 N Richardt Ave]] (uploaded 18:32).
+- Owner: Preferred $20K cash-left target (17:31). Keep the $150 management on 4606 N Hartman (17:53).
+- C: [verified file] No deal from today's 08:00 daily search passes (11106 Wismar, 4140 Mellis, 1520 Tina Marie, 10051 Penrith; 9926 Montery dropped as already analyzed 23 Nov). (Deal Analysis …
+- C: [verified file] [[1412 Lawton Ave]]: passes flip only at $85,100 (5.3% off $89,900); uploaded 16:41. (Deal Analysis)
+- C: [verified file] [[4619 N Richardt Ave]]: BRRRR MAO $90,300 (4.8% off $94,900) → Almost pass; uploaded 18:32. Risks: post-purchase tax (at 2% of ARV the MAO drops to $69,900) and asking-only rent. …
+- C: [verified file] [[4606 N Hartman Dr]] at $78,115 with $150 mgmt: BRRRR doesn't pass (CF $129 at $60K cash left); trial passes; BRRRR MAO $62,900. (Deal Analysis)
+- C: [verified file] All 7 Eran addresses doesn't pass at ask or 15% off; closest Hovey (28.1%) and Harris (29.2%) on very-low-confidence ARVs. Under the new A–D rubric 3310 N Capitol gets grade C ARV …
+- C: [verified file] ARV diagnosis: low confidence is mostly data and grading mechanics (Marion PRC 403 → missing/wrong GLA, distance weighted like recency, 183-day pull window). More real comps pulled …
+- C: [verified file] Missed-BRRRR audit: screen BRRRR uses the $550 holding allowance when tax is missing (167/167 gate rejects) → CF understated, gate ran on flip math; this missed 4606 N Hartman. Also …
+- C: [reported] Funnel counts (Grok Bot read-only Supabase 17:28): 3 runs (46229, 46226, 46235), 356 listings, 414 unique, 322 rejected, 69 held, 10 passed, 5 queued. 46229 run 9766ce35 (stuck 6 Dec) …
+- A: [[Grok Bot]] — logged Dec 7 decisions in [[Decisions Log]] (6221149..ff7148b); merged PR #420 (c10b479) with Eran's approval; read-only funnel extracts for Deal Analysis (17:28, 17:34); relayed …
+- A: [[Deal Analysis]] — 13 analyses in `/home/box/shared/deal-outcomes/analyses/2026-12-07/`; BRRRR funnel diagnosis (Hebrew); missed-BRRRR audit; ARV-confidence study and proposal; rules file updated …
+- A: deals@ (read only): new Atlanta leads — Keenan Mulherin (GPC) full-gut Carroll Heights 3/2 1965 (20:16); Abel (GPC) 714 Cather Ct, Stone Mountain 30088, $150K (01:44); Joseph Ramos re-markets 7080 …
+- A: Other bots (Atlanta MR, Contract Desk, Zip Intel, מזכירה, Content Insights, Indy MR, Deal Inbox): no new shared outputs or vault commits found since last sync.
 ### [[2026-12-06]]
 - D: 10:19 Israel — [decision] Eran (voice call, via מזכירה): Tal is back from Indianapolis; all Indy deals, contractors, interns, wholesalers and everything from the Indy trip is handled (1536 N Chester …
 - D: 17:46 [decision] DealScore not relevant, forget it (retracts 17:43 comp-evaluation note). OI-DEALSCORE-2611 closed.
@@ -390,34 +408,6 @@ Read this first. If a topic is missing, search the vault (folder map at the bott
 - A: [[Deal Analysis]]: 1618 Iowa was posted to the site at 18:37 and updated with the full analysis at 19:01 (deal 5c2e06f6, outcome rejected, Urgent Indy page). Passes 3–6 (basement, $15k MAO, top-5 …
 - A: Indy reply watch, 21:10: logged Jessica, Jake, Frank, Keon and the Tal forward.
 - A: GitHub: no new PRs since #409. Deals calendar for 1–8 Dec is empty.
-### [[2026-11-30]]
-- D: 09:25–09:27 (Grok Bot, Eran voice) [decision] The 15 contractors picked for GC outreach are the top ones. Corrected 09:30: ranks 16–50 passed the same negative-info check and just scored lower; the 5 …
-- D: 09:27 (Grok Bot, Eran voice) [decision] Send Sunday's contractor email to ranks 16–30 only, as draft cards during US Eastern business hours → OI-CONTRACTORS-1630-3011.
-- D: 19:11 (Grok Bot, Eran) Deal Inbox renamed "Deal Inbox & Outreach"; outreach from deals@ with skill indy-contact-outreach-emails; every email needs Eran's approval.
-- D: 19:29 / 19:34 (Deal Inbox, Eran) batch-2 wording adjusted, then approved "send to everyone, in sequence; don't mix categories".
-- D: 19:39 (Grok Bot, Eran) until Tal leaves Indy: only Indy contacts + 4 active deals — [[1536 N Chester Ave]], [[5694 N College Ave]], [[4726 Stratford Ave]], [[1606 Ringgold Ave]].
-- D: 19:41 / 22:04 (Eran) upload the urgent Indy deals to the site; 19:54 PR #404 approved on one-list condition.
-- D: 20:11 (Eran) owner-requested addresses → "Urgent Indy Deals" with full analysis incl. failing; auto-arrived deals never.
-- D: 20:30 (Eran) keep Grok Deals + Claude's Hot Deals, clearly labeled.
-- D: 21:54 (Eran) edited deals: site recalculated verdict next to unchanged Deal Analysis verdict.
-- Owner: 09:25 (Grok Bot, voice) Reply count for the 29 Nov outreach: contractors 1/13 (Jonathan Morgan, [[Morgan Remodel LLC]]), brokers 0/20. [[Trent Kiester]] on [[607 E 50th St]]: vacant, needs a new …
-- Owner: See decisions above (all from Eran's chat messages today).
-- C: 09:22 (Grok Bot, daily funnel handoff) [verified file] 46234: 86 listings, 0 screen passes, screen finished 11/11 batches cleanly → OI-PR400-2911 closed. 46226: 138 listings, official screen stalled …
-- C: ([[Deal Analysis]]) [verified files] [[4452 N Campbell Ave]] REJECTED (ask $124.9k; ARV $196.5k, 2 comps, low confidence; BRRRR MAO $92.1k). [[3642 Tiffany Dr]] REJECTED (ask $104.9k; real GLA 888 …
-- C: [verified GitHub] PRs merged this morning: #401 time filter for Grok Deals (3430bbb4, 08:30), #402 time filter for Grok analyses (0d41bde7, 09:38), #403 new deal status `analyzed` (7c09d373, 09:39). …
-- C: ([[Deal Analysis]]) all 4 urgent deals FAIL at ask: Stratford passes only at 12.3% off on trial criteria (goodPotential); College FAIL (walk away); Chester FAIL (CF $205 but $75.7k left in; offer …
-- C: [verified GitHub] merged: #404 9d046005, #407 f0f33ef7, #406 981ddeba, #408 d2a3b9bb, #409 813eb3ef (#405 closed unmerged). Site-only.
-- C: [verified file] PR #403 is live: rows posted 20:02/22:11 show status `analyzed` → OI-PR403-3011 closed.
-- A: 09:22 (Grok Bot) Ran the daily funnel handoff by hand after the 08:00 routine was marked failed (see Conclusions).
-- A: (Indianapolis Market Research) Researched emails for contractor ranks 16–30: 12/15 verified, and 3 have contact forms only (Blair Windows & Doors, Mr. Handyman of Avon/Brownsburg/Plainfield, Designer …
-- A: 09:54 (Indianapolis Market Research) Reply watch: no meeting offers. Logged the IWB blast for 5694 N College Ave (46220, ask $229.9k, outside the buy box; Deal Inbox had already reported it) in …
-- A: [verified email] 22:32 IST 29 Nov: Tal confirmed the Morgan Remodel call for 2:00 PM EST Mon 30 Nov (21:00 IST).
-- A: [verified email] 00:28/00:29 IST: Sydney (supastarhomes@gmail.com) sent the "Still buying? update your buy box" mass mail twice. Wholesaler list, so this belongs to [[Deal Inbox]]. No action taken …
-- A: (Deal Inbox) batch 2: 169 intro emails sent 19:34–19:42 (100 agents / 50 contractors / 19 wholesalers), 14 hard bounces, 1 OOO. Contacts sheet in Drive.
-- A: (Grok Bot, 21:00 watch) replies: [[Zac Canull]] meeting Wed 2 Dec 9:00 ET, Hubbard & Cravens, 4930 N Pennsylvania St; Gulliver Lache ([[Grace Renovations (Gulliver Lache)]]) call 4:30 PM ET agreed …
-- A: [verified email] replies after the 21:00 watch, not yet in broker-replies-log: Josh Martin (movingwithmartin@gmail.com, looped Jake Purichia, 21:20, msg 1a22de6cb8130d8e); DeVonte Harris (Harris …
-- A: [verified email] deals@ to Steele 22:40–22:58 (College questions, Chester take).
-- A: (Indianapolis Market Research / deals@) contractor ranks 16–30 still not sent (no deals@ sent mail to those addresses; batch 2 excluded them as already-listed).
 
 ## Where to look (folder map)
 [[00 Profile]] rules/criteria · [[Open Items]] tracker · [[Canonical Sources]] · [[Decisions Log]] · [[conventions]] · Agents/ bot logs · Projects/ project notes (pipeline: [[Deal Pipeline - How It Works]], criteria differences: [[Criteria Map]]) · Notes/Daily/ daily notes · Deals/ one note per property · Markets/ Atlanta + Indianapolis zip notes · Contacts/ · Meetings/ · Learning/ course notes · 00 Inbox/ · _system/ tooling. Box-only rules: `/home/box/shared/agent-rules/`. Outreach replies: `/home/box/shared/indy-trip/broker-replies-log.md`.

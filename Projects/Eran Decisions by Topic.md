@@ -175,3 +175,10 @@ Method (since 2026-11-24): every answer Eran gives, in any chat or call, is reco
 - SETTLED (18:00): code change + merge in one single step.
 - SETTLED (18:07): merge + deploy combined PR #399 after tests and browser click test — done 18:17/18:21.
 
+
+### 2026-12-07 — settled (daily brain sync 23:00)
+- DOM: days on market is a negotiation signal; high true cumulative DOM (same owner) → extra "Eran-rule DOM scenario" up to 30% off; verdict unchanged; DOM-to-discount scale NOT approved yet (10:19–10:21 voice).
+- Deals site: Claude/Grok switch only in Settings, Grok default; Grok sidebar one clean list; Urgent Indy removed (16:12/16:16). Grok Hot Deals = passing only; Almost pass page (passes within 15% off); Doesn't pass page (16:58). Merged PR #420 c10b479 (17:33).
+- ARV: low confidence on nearly every deal is not acceptable (17:00); approved ARV-confidence rules and skills (manual 1-mi same-pocket and 6–12-month fallback under 3 comps, MLS above-grade sqft on county 403, A–D rubric, spread-judgment skill, duplex pull, photo reads), no engine code change (17:53).
+- BRRRR: preferred cash left ≤ $20K; $60K remains the hard ceiling (17:31).
+- Per-deal: 1412 Lawton re-uploaded (16:18); 7 addresses analyzed and held (16:19/16:58); 4606 N Hartman checked at $78,115 with $150 mgmt (17:53); 4619 N Richardt upload approved (~18:30).

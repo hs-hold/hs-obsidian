@@ -29,3 +29,5 @@ Market: [[Atlanta]] · Source: [[Joseph Ramos (Greenwood Fixers)]] · Pipeline: 
   - POSTed by dealId: HTTP 200, outcome rejected; not auto-posted.
   - Full analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-26/7080-stone-st-lithonia-ga-30058.md` · Drive: [ניתוח 2026-11-26](https://docs.google.com/document/d/1BBASQrPu5PsgdNTxltXx5lUA53yBKfpuNWuktnqlhp8/edit)
 - 2026-12-01 [reported, Deal Inbox handoff] Joseph re-blasted at $185,000 (was $187k). Still REJECT (26 Nov).
+
+- [verified email] 2026-12-07 21:09 Israel: re-marketed by [[Joseph Ramos (Greenwood Fixers)]] as a discounted off-market fixer (deals@ msg 1a251e981475612e). No reply sent. Daily: [[2026-12-07]]

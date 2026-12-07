@@ -25,3 +25,5 @@ Market: [[Atlanta]]
 - [reported] 2026-11-26: [[2170 Lilac Ln]] (the Decatur 3/1) analyzed with owner OK — REJECT; counter range $78k–$100k (owner only, not sent). No reply to Keenan yet.
 - [verified email] 2026-12-04 22:37 Israel: "Full Rehab - East Point - 6/3 - 1960": 2296 Farley Ct, East Point 30344, $155,000, ARV $360–390k (his), rent $2,650, close by 29 Dec (msg 1a242c673a204e07). East Point is the area we said we stay out of (25 Nov). Not analyzed; Deal Inbox scope.
 - [verified email] 2026-12-04 19:24 Israel: colleague Abel Sencion (470-418-0520) invited Eran to a walkthrough of 975 Clarion Way, Lawrenceville ($339k) and offered 71 Herbert Hayes Dr, Lawrenceville ($175k) (msg 1a2421619f874bdd).
+
+- [verified email] 2026-12-07 20:16 Israel: sent deals@ a fire-damaged full-gut lead, Carroll Heights (Atlanta) 3/2, 1965, 1,680 sf on tax record plus basement and addition. Not answered. Daily: [[2026-12-07]]

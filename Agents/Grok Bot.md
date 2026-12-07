@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Grok Bot"
 created: 2026-11-16
-updated: 2026-12-06
+updated: 2026-12-07
 tags: [agent]
 ---
 # Grok Bot — work log
@@ -156,3 +156,9 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - **Current routines (after 6 Dec 17:56):** daily deal search 08:00 (no 5-per-day cap; 7% usage budget only limit), Indy outreach replies watch once daily 9:00 Indiana time, RapidAPI watch weekly Sun 09:00, weekly usage Sun 09:00, weekly metrics Sun 09:30, Obsidian brain sync once daily 23:00. Indy broker reply watch deleted (17:53).
 - **Key rules added 6 Dec:** execute → record → update every connected agent for every Eran statement; code change + merge in one single step; never use Privy or DealScore.
 - 23:00 daily brain sync: no transcript tool; closed OI-SCREEN-QUALITY-2511; new OI-LOWCOMPS-REPULL-0612.
+
+### 2026-12-07 — Grok Bot
+- 10:19–10:21 logged DOM negotiation-signal rules; 16:12–17:54 logged deals-site cleanup, Hot Deals/Almost pass/Doesn't pass, ARV-confidence request and approval, Hartman check (commits 8186ead..ff7148b).
+- Merged PR #420 (c10b479, 17:33) with Eran's approval: Grok sidebar, Hot Deals passes only, /almost-pass, /not-passing, /urgent-indy → /hot-deals.
+- Read-only Supabase funnel extracts for Deal Analysis (17:28, 17:34); relayed Eran's per-deal requests (1412 Lawton, 7 addresses, 4606 Hartman, 4619 Richardt upload).
+- 23:00 daily brain sync: no transcript tool exposed; 4 decisions appended; staled OI-GOODPOT-2711; 5 new OIs.
