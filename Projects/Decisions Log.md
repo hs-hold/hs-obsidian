@@ -252,3 +252,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 ## 2026-12-07 16:58 (chat) Hot Deals only passing deals
 - Eran: a deal that does not pass must not appear in Grok Hot Deals. Deals that almost pass get their own page; all other non-passing deals go to a separate page. Refines the 16:16 decision (Hot Deals = passing or good potential). PR #420 being updated before merge; the 7 new addresses (all not passing) not uploaded for now.
+
+## 2026-12-07 17:00 (chat) ARV confidence too low
+- Eran: low-confidence ARV on almost every deal is not good analysis; confidence must be raised from existing comps. Handed to Deal Analysis for diagnosis and an improvement plan (research only, no engine changes without approval).
