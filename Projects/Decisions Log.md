@@ -255,3 +255,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 ## 2026-12-07 17:00 (chat) ARV confidence too low
 - Eran: low-confidence ARV on almost every deal is not good analysis; confidence must be raised from existing comps. Handed to Deal Analysis for diagnosis and an improvement plan (research only, no engine changes without approval).
+
+## 2026-12-07 17:32 (chat) Deals site cleanup merged
+- Eran approved; PR #420 squash-merged (c10b479). Grok view: Hot Deals = passing only, Almost pass (<=15% off), Doesn't pass; Claude view only via Settings; Urgent Indy redirects to Hot Deals.
