@@ -249,3 +249,6 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 
 - 2026-12-07 16:16 (chat, deals site): Owner approved the cleanup. The Claude/Grok switch moves to Settings only, and Grok stays the default. Claude pages are reachable only via Settings and never show on entry. The Grok sidebar becomes one clean list: Today, Grok Hot Deals (passing or good-potential only), Grok Deals, Pipeline, Price drops, History, Ask, Settings. The Urgent Indy Deals page is removed and good deals appear in Grok Hot Deals; this replaces the Nov 30 Urgent Indy rule. The change is click-tested before merge, and the merge needs Eran's approval.
 
+
+## 2026-12-07 16:58 (chat) Hot Deals only passing deals
+- Eran: a deal that does not pass must not appear in Grok Hot Deals. Deals that almost pass get their own page; all other non-passing deals go to a separate page. Refines the 16:16 decision (Hot Deals = passing or good potential). PR #420 being updated before merge; the 7 new addresses (all not passing) not uploaded for now.
