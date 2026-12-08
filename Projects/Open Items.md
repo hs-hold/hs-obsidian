@@ -2,10 +2,15 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-08 23:00 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault git (no commits since 1111d82), /home/box/shared/deal-outcomes (handoff + analyses 2026-12-08, funnel-46239-46143-summary.md, wholesaler-sent-log.md), deals@ Gmail (read only), deals calendar (no events 7–20 Dec), GitHub hs-hold/hsdeals-claude-code (no PRs updated since #420).
+- Closed: none. Staled: none.
+- New: OI-BLUEPINE-0812, OI-NORTHGATE-0812, OI-NOLAN-46201-0812, OI-ZIP-46143-0812.
+- Notes added: OI-PEAR-0512 (deadline passed, no offer sent), OI-BUYBOX-REQ-2711 (Esther buy box sent 8 Dec), OI-LOWCOMPS-REPULL-0612, OI-HARTMAN-0712, OI-RICHARDT-0712. Every other open item re-checked: no closing evidence. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-07 23:00 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault commits 6221149..ff7148b, agent-rules git 67e5772/8f383fe/715885d/c850773, /home/box/shared/deal-outcomes (analyses/2026-12-07, site-upload-queue-2026-12-07.md), GitHub PR #420 (c10b479 merged 17:33), deals@ Gmail (inbox since 6 Dec, sent since 5 Dec), deals calendar 6–20 Dec (empty).
 - Closed: none. Staled: OI-GOODPOT-2711 (moot by Eran 6 Dec 10:19 Indy-handled decision, 9dab58b).
@@ -302,6 +307,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: `/home/box/shared/indy-trip/broker-replies-log.md` (2026-11-27 08:55 entry)
 - 2026-11-27 23:19 sync: [verified email] Joel Armstrong part done — buy box sent 14:05 Israel (msg 1a21ce52aede47fe), Joel confirmed saved 16:17 (msg 1a21d613f50d4f9a). Rooted Property Group (John Shauberger, msg 1a2185bc802e34b4, in spam) still unanswered. Left open for Rooted only.
 - 2026-11-28 13:30 sync: [verified email] Joel Armstrong 05:23 Israel 28 Nov (msg 1a2202daac59e642) sent 5 preforeclosure auctions, street names only (Woodland Ave SE 30316, Elsinore St East Point 30344, Sugar Crk Fls Ct SE 30316, Washington Rd 30344 — auction 5 Jan; Timothy Ln 46231 — 21 Jan, est. $302k) and asks our ceiling on each. Deal Inbox proposed a short reply draft (inbox-scan-2026-11-28.md); nothing sent. Rooted still unanswered. Left open.
+- 2026-12-08 23:00 sync: [verified email] Eran sent the buy-box block to Esther (Atlanta) 8 Dec 08:19 from the card; she replied 12:29 she will send deals. That is a different wholesaler; no evidence the Armstrong / Rooted requests were answered. Left open.
 
 ### OI-DAILY-SEARCH-INTERRUPT — 'Daily deal search 8:00' routine interrupted 2 days running
 - Owner agent: Grok Bot
@@ -427,6 +433,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: no for verification; yes if the re-pull needs extra RapidAPI budget beyond the normal daily run
 - Source: [[Decisions Log]] 2026-12-06 18:21; PR #399 (f297eb2b)
 - 2026-12-07 23:00 sync: 46229 run 9766ce35 resumed and finished (DA diagnosis). 7 Dec funnel: 18 low_comps holds; no `low_comps_exception` row reported, consistent with the cache lacking property type. Re-pull still pending. Left open.
+- 2026-12-08 23:00 sync: Dec 8 funnel summary reports no `low_comps_exception` and no re-pull. Left open.
 
 ### OI-PEAR-0512 — 131 Pear St SE (Atlanta): offer / upload or pass
 - Owner agent: Deal Analysis (Eran decides)
@@ -437,6 +444,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-05.md`; `/home/box/shared/deal-outcomes/analyses/2026-12-05/131-pear-st-se/131-pear-st-se.md`
 - 2026-12-06 23:00 sync: no Eran decision in vault/Decisions Log and no deals@ mail to/from Matthew Gioia since 4 Dec. Offers due Mon 7 Dec 6 PM ET (Tue 8 Dec 01:00 Israel). Left open.
 - 2026-12-07 23:00 sync: no Eran decision in vault/Decisions Log, no deals@ mail to/from Matthew Gioia, nothing sent from deals@ since 5 Dec. Deadline Tue 8 Dec 01:00 Israel. Left open.
+- 2026-12-08 23:00 sync: offer deadline (Tue 8 Dec 01:00 Israel) passed. deals@ Sent 7–8 Dec shows only Esther and Keenan (no offer to Matthew Gioia); no Eran decision in Decisions Log. Unclear whether Eran wants to drop it, so left open (candidate for [stale] once Eran confirms).
 
 ### OI-SUPABASE-IO-0512 — Supabase hsdeals-claude-code running out of Disk IO budget
 - Owner agent: Grok Bot
@@ -470,6 +478,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: Eran decides: BRRRR doesn't pass at $78,115 (CF $129 at $60K left); trial passes (CF $279); BRRRR MAO $62,900. Flips with rent $1,390, rehab $32,700, or no mgmt. No offer or contact without approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-07/4606-n-hartman-dr/4606-n-hartman-dr.md`; [[4606 N Hartman Dr]]; [[Decisions Log]] 2026-12-07 17:53
+- 2026-12-08 23:00 sync: no Eran decision, no new output, no deals@ mail on Hartman. Left open.
 
 ### OI-RICHARDT-0712 — 4619 N Richardt Ave (Almost pass, uploaded): verify tax and rent
 - Owner agent: Deal Analysis
@@ -478,6 +487,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: verify post-purchase tax with Marion assessor/treasurer (at 2% of ARV the BRRRR MAO falls to $69,900) and find LEASED rent comps before any offer. Any offer/contact needs Eran.
 - Needs owner approval: yes for an offer; no for verification
 - Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-07.md`; [[4619 N Richardt Ave]]
+- 2026-12-08 23:00 sync: no tax/rent verification output found. Left open.
 
 ### OI-SCREEN-TAX-GATE-0712 — Missed-BRRRR audit fixes (screen code)
 - Owner agent: Grok Bot (site) / Deal Analysis (audit)
@@ -503,6 +513,38 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: yes
 - Source: [[Decisions Log]] 2026-12-07 10:19/10:21; `agent-rules/deal-analysis.md` (DOM section)
 
+
+### OI-BLUEPINE-0812 — 9206 Blue Pine Dr (IWB): doesn't pass; offers due 12/10
+- Owner agent: Deal Analysis / Deal Inbox (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-08 23:00
+- Next action: Eran decides whether to pass or offer far below ask (BRRRR MAO $76,000 = 53.9% off $164,900; flip $104,400). Walkthrough 12/9, offers due 12/10. Any reply to sales@investwithben.com needs approval.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/9206-blue-pine-dr/9206-blue-pine-dr.md`; [[9206 Blue Pine Dr]]
+
+### OI-NORTHGATE-0812 — 585 Northgate Dr (Greenwood): flip-only at company-rule ARV
+- Owner agent: Deal Analysis (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-08 23:00
+- Next action: Eran decides whether the company-rule basement/bath ARV ($369,900, grade C) is credible; at low-case ARV $274,000 flip needs 23.0% off. Payload prepared, not posted (uploads paused except per-deal approval).
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/585-northgate-dr/585-northgate-dr.md`; [[585 Northgate Dr]]
+
+### OI-NOLAN-46201-0812 — Nolan Lamkin 46201 full-gut lead ($92,500)
+- Owner agent: Deal Inbox (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-08 23:00
+- Next action: Eran/Tal decide whether to ask Nolan for the address (also on MLS) and send it to Deal Analysis. Nolan's ARV ≤ $240K; rehab $70–80K+. Any reply needs approval.
+- Needs owner approval: yes
+- Source: deals@ msg 1a256d67f9361168 (8 Dec 20:06 Israel); [[Nolan Lamkin]]
+
+### OI-ZIP-46143-0812 — Zip Intel file for 46143 (Greenwood) missing
+- Owner agent: Zip Intel
+- Status: open
+- Updated: 2026-12-08 23:00
+- Next action: Zip Intel writes `/home/box/shared/zip-intel/46143.md` (the funnel now runs 46143); then replace the vault stub [[46143]].
+- Needs owner approval: no
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/funnel-46239-46143-summary.md` (Flags)
 
 ## History (closed, keep)
 

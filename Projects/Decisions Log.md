@@ -267,3 +267,7 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-07 16:19 (chat, via Grok Bot): Eran asked for full analyses of 7 Indy addresses (24-26 S Chester, 28-30 S Chester, 442 N Bradley, 322 S Harris, 2219 Hovey, 1902 N Linwood, 3310 N Capitol). All doesn't pass; held from upload per the 16:58 entry. Source: `deal-outcomes/analyses/2026-12-07/<slug>/`.
 - 2026-12-07 17:31 (direct to Deal Analysis): Eran rule: preferred BRRRR target is $20,000 or less cash left after refinance; $60,000 stays the hard ceiling and pass/fail still uses $60,000. Every BRRRR/trial result shows a labeled "preferred $20K target" max price plus cash left at the official MAO. Source: agent-rules commit 715885d (`agent-rules/deal-analysis.md`).
 - 2026-12-07 ~18:30 (chat, via Grok Bot): Eran approved uploading [[4619 N Richardt Ave]] ("כן, תעלה אותו לאתר"). Uploaded 18:32 (deal c129485c), outcome passed (BRRRR MAO $90,300 = 4.8% off $94,900), shows on the Almost pass page. Source: `deal-outcomes/site-upload-queue-2026-12-07.md`.
+
+## 2026-12-08 (daily brain sync 23:00, from shared outputs and deals@ Sent; relayed by Grok Bot)
+- 2026-12-08 08:19 (Eran, approval card): sent Esther (ojuolapeesther345@gmail.com, Atlanta) our full buy-box block plus a call invite (thread 1a2524d2798bce7c). Source: `deal-outcomes/wholesaler-sent-log.md`; deals@ Sent 06:19 UTC.
+- 2026-12-08 08:20 (Eran, approval card): passed on 974 Bolton Rd NW 30331 to Keenan Mulherin (GPC), outside buy box (thread 1a251b8962878133). Source: same.

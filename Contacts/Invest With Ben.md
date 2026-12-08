@@ -65,3 +65,5 @@ Market: [[Indianapolis]] · Category: [[Indy Wholesalers]]
 - 2026-12-02 01:00 Israel: walkthrough blast of 3457 N Hartman Dr (Gmail 1a233d69d40e5536). Same address Steele forwarded; already reported and analyzed.
 
 See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
+
+- 2026-12-07 23:01 Israel: [[9206 Blue Pine Dr]], Indianapolis 46231 (cash $164,900, claimed ARV $240,000; offers due 12/10). Gmail 1a2524f735b6df9f. Deal Analysis 8 Dec: doesn't pass (BRRRR MAO $76,000).

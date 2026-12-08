@@ -38,3 +38,5 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 - 07:09: invite not yet accepted, no new email. Per his Zillow service areas he covers 27 of our 33 zips (missing 46107, 46113, 46112, 46168, 46123, 46140); 5 sales last year (avg $125k). Suggested questions for Tal: off-market deals or $200–300k listings now; meet in person during the trip. Call today 18:00 Israel. See [[2026-11-23]].
 
 - 2026-11-23: accepted "Call: Tal Hait / Nolan Lamkin" invite (16:09 Israel). 18:49: thanks for the ZIP list; asks Tal for an example recent deal to replicate (price, rehab scope/cost, sale/refi). Owner 21:05: no reply for now.
+
+- [verified email] 2026-12-08 20:06 Israel (msg 1a256d67f9361168): offered a 46201 full gut (interior, roof, windows, siding, soft upstairs floors; garage roof/siding) by assignment at $92,500; also on MLS so assigner not needed. Their contractor: rehab $70–80K+. Nolan's ARV ≤ $240K vs wholesaler $325–355K. No address given; not answered. OI-NOLAN-46201-0812. Daily: [[2026-12-08]]

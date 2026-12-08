@@ -162,3 +162,6 @@ Durable facts from this period were written into the shared vault (daily notes, 
 - Merged PR #420 (c10b479, 17:33) with Eran's approval: Grok sidebar, Hot Deals passes only, /almost-pass, /not-passing, /urgent-indy → /hot-deals.
 - Read-only Supabase funnel extracts for Deal Analysis (17:28, 17:34); relayed Eran's per-deal requests (1412 Lawton, 7 addresses, 4606 Hartman, 4619 Richardt upload).
 - 23:00 daily brain sync: no transcript tool exposed; 4 decisions appended; staled OI-GOODPOT-2711; 5 new OIs.
+
+### 2026-12-08
+- 23:00 daily brain sync: no transcript tool exposed; 2 decisions appended; 4 new OIs; closed/staled none.

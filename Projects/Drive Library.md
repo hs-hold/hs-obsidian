@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [project, drive]
 ---
 # Drive Library
@@ -123,3 +123,4 @@ When a bot produces something to store in Drive:
 - 2026-12-04 13:25 midday sync: filed 2 Google Docs in עסקאות, linked in the index: [1618 Iowa St — הצעת ZBZ $75,480 — חישוב מחדש + בדיקת הצעה (4.12.2026) — לא עוברת](https://docs.google.com/document/d/1Z4X1xzFWHtRmAI4OOV2bmE6ZcIfASN3vLtyvKqoZlrI/edit) (recompute + bid review, Hebrew summary on top), replacing the 2.12 re-analysis + JV doc (1FzmEyeLcul_K8wR1e9bactHtQwhITiD0BRhWqGtSWRQ), which moved to the archive's ניתוחי-עסקאות; and [5976 S Randolph St (46227) — ניתוח 4.12.2026 — פליפ גבולי, ממתין להחלטה](https://docs.google.com/document/d/15efdC6fo0ZGAH2oPC2RV9qXnTDz_J2bdEw92YGWQU1E/edit). Raw files stay on the box. Nothing shared.
 - 2026-12-05 23:15 evening sync: filed 3 items in עסקאות, linked in the index: [131 Pear St SE (30315) — ניתוח 5.12.2026 — עוברת בתנאים, ממתין להחלטה](https://docs.google.com/document/d/1tRZwnJLjb8t96uFrTkFxK9vJbXPXh0GcTaMLG-9L51g/edit); [Hoosier Flippers — 3 עסקאות אינדי — 5.12.2026 — לא עוברות](https://docs.google.com/document/d/1_fcuLGJYxbgkZS6LnWqEnz8XbmqqYbb9AbOHSLnkI9M/edit); [ZBZ הצעת מחיר 932 — מחירון קבלן (PDF)](https://drive.google.com/file/d/1uJ2dKEhTYuVGVio_KM080UTGH2tdxq7f/view). New topics, nothing replaced or archived; raw files stay on the box. Nothing shared.
 - 2026-12-07 23:00: daily sync filed 7 Google Docs. In עסקאות: 1412 Lawton re-analysis, 4619 N Richardt (Almost pass), 4606 N Hartman at $78,115, and the 13-property Dec 7 batch summary. In דוחות ומחקר: the BRRRR funnel diagnosis, the ARV-confidence study and the missed-BRRRR audit. Index doc updated. No older copies to archive. Raw run files stay on the box.
+- 2026-12-08 23:00: daily sync filed 2 Google Docs in עסקאות, both linked in the index: [9206 Blue Pine Dr (46231) — ניתוח 8.12.2026 — לא עוברת](https://docs.google.com/document/d/12qsiHw2QpAA2su8wuSFgD_cCOYL6-qxvZ_xdhEiMnzc/edit) and [גרינווד 46143 + 46239 — 10 עסקאות + 585 Northgate — 8.12.2026 — לא עוברות](https://docs.google.com/document/d/1ntoRhJJM0UEZpyoU4D3a2kYMEYetBb7Ga-V8a1ADhNI/edit). No older copies to archive. Raw run files stay on the box.

@@ -27,3 +27,5 @@ Market: [[Atlanta]]
 - [verified email] 2026-12-04 19:24 Israel: colleague Abel Sencion (470-418-0520) invited Eran to a walkthrough of 975 Clarion Way, Lawrenceville ($339k) and offered 71 Herbert Hayes Dr, Lawrenceville ($175k) (msg 1a2421619f874bdd).
 
 - [verified email] 2026-12-07 20:16 Israel: sent deals@ a fire-damaged full-gut lead, Carroll Heights (Atlanta) 3/2, 1965, 1,680 sf on tax record plus basement and addition. Not answered. Daily: [[2026-12-07]]
+
+- [verified email] 2026-12-08 08:20 Israel: Eran (approval card) passed on 974 Bolton Rd NW 30331 (outside buy box). Daily: [[2026-12-08]]

@@ -64,3 +64,6 @@ Gmail connected at deals@hs-hold.com. Stage 1 buy-box intake; hands buy-box deal
 
 ### 2026-12-05 — brain sync 23:15 (from shared outputs / vault / GitHub)
 - 07:57 handoff `deal-analysis-handoff-2026-12-05.md`: 3 Hoosier Flippers deals + FYI on Chester (Steele walk, $74,990, offers Mon 7 Dec noon ET), 716 Edgemont re-blast, 2116 N Arlington (deadline 7 Dec). Atlanta inbound of 5 Dec (Cather re-offer $142k, Ramundo, MLK, Sims, Powder Springs/Rome) not yet seen in a handoff.
+
+### 2026-12-08 — brain sync 23:00
+- 08:00 scan: handoff `deal-analysis-handoff-2026-12-08.md` ([[9206 Blue Pine Dr]]). Logged Eran's card-approved sends 08:19 (Esther buy box) and 08:20 (Keenan pass) in `wholesaler-sent-log.md`. Unanswered in deals@: [[Nolan Lamkin]] 46201 lead (20:06), Zayn Khan Atlanta blast, Esther's attorney question.
