@@ -271,3 +271,7 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 ## 2026-12-08 (daily brain sync 23:00, from shared outputs and deals@ Sent; relayed by Grok Bot)
 - 2026-12-08 08:19 (Eran, approval card): sent Esther (ojuolapeesther345@gmail.com, Atlanta) our full buy-box block plus a call invite (thread 1a2524d2798bce7c). Source: `deal-outcomes/wholesaler-sent-log.md`; deals@ Sent 06:19 UTC.
 - 2026-12-08 08:20 (Eran, approval card): passed on 974 Bolton Rd NW 30331 to Keenan Mulherin (GPC), outside buy box (thread 1a251b8962878133). Source: same.
+
+## 2026-12-09 (daily brain sync 22:50, from agent-rules git, shared outputs and deals@ Sent; relayed by Grok Bot)
+- 2026-12-09 15:57 (Eran, direct in chat to Deal Analysis): ZBZ bid 12/2026 (estimate 932, $75,480) is the confirmed primary reference for Indy rehab pricing; Levi Jacobs' 1618 Iowa ballpark ($64,860, photo-only, no line prices) is a second reference to cross-check ZBZ, used for scope and totals only. Big 5+1, 10% contingency on cosmetics and the engine are unchanged. Supersedes older notes calling ZBZ "pending". Source: agent-rules commit 7c8d222 (`agent-rules/deal-analysis.md`).
+- 2026-12-09 18:06 (deals@ Sent, signed Tal, msg 1a25b8e28e2ce3f1): told Nolan Lamkin that 2402 E 16th St is hard to make work near the current price unless the walk-through shows a much lighter scope; asked him not to go out of his way. Source: deals@ thread 1a1ff1abd91802e5.

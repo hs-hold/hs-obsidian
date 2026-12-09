@@ -2,10 +2,15 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-09 22:50 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault git (no commits since 540ecff), agent-rules git (7c8d222 16:04), /home/box/shared/deal-outcomes (handoff + analyses 2026-12-09, agents-12-funnel-summary.md, leads/2026-12-09, wholesaler-sent-log.md), deals@ Gmail (read only), deals calendar (no events 8–22 Dec), GitHub hs-hold/hsdeals-claude-code (no PRs updated since #420). Box restored ~21:06, so pre-21:07 file mtimes were not used as evidence.
+- Closed: OI-NOLAN-46201-0812 (address obtained, analyzed, Tal soft-passed 18:06 deals@ msg 1a25b8e28e2ce3f1). Staled: none.
+- New: OI-AGENTS12-0912, OI-PASADENA-0912, OI-BRETTON-0912, OI-ZAYN-0912, OI-ZIP-46074-0912.
+- Notes added: OI-REANALYZE-2711 (Draper re-analyzed: PASS flip), OI-BLUEPINE-0812 (offers due 12/10, no reply sent), OI-ZIP-46143-0812 (still missing). Every other open item re-checked: no closing evidence. OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-08 23:00 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault git (no commits since 1111d82), /home/box/shared/deal-outcomes (handoff + analyses 2026-12-08, funnel-46239-46143-summary.md, wholesaler-sent-log.md), deals@ Gmail (read only), deals calendar (no events 7–20 Dec), GitHub hs-hold/hsdeals-claude-code (no PRs updated since #420).
 - Closed: none. Staled: none.
@@ -337,6 +342,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: at 12:25 Grok Bot offered Eran a re-analysis of [[3425 Longleaf Dr]], [[4436 Malibu Dr]] and [[1613 Draper St]]. All three are relevant on the site under the 15% rule but were analyzed before the 24 Nov engine change. Run only if Eran asks.
 - Needs owner approval: yes
 - Source: Grok Bot chat transcript 27 Nov 12:25 (read by the parent run); live Supabase site state
+- 2026-12-09 22:50 sync: [verified file] 1613 Draper was re-analyzed on the current engine inside the agents-12 batch: PASS (flip), MAO $88,300 above the $79,900 ask, ARV $232,600 grade B (`analyses/2026-12-09/1613-draper-st/`). Longleaf and Malibu not re-run. Left open (see OI-AGENTS12-0912 for Draper next steps).
 
 ### OI-RAPIDAPI-COUNT-2811 — RapidAPI counter (11) vs ~90 calls in 24h
 - Owner agent: Grok Bot
@@ -521,6 +527,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: Eran decides whether to pass or offer far below ask (BRRRR MAO $76,000 = 53.9% off $164,900; flip $104,400). Walkthrough 12/9, offers due 12/10. Any reply to sales@investwithben.com needs approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/9206-blue-pine-dr/9206-blue-pine-dr.md`; [[9206 Blue Pine Dr]]
+- 2026-12-09 22:50 sync: no deals@ reply to IWB about Blue Pine found; walkthrough was 12/9, offers due 12/10. Left open for Eran.
 
 ### OI-NORTHGATE-0812 — 585 Northgate Dr (Greenwood): flip-only at company-rule ARV
 - Owner agent: Deal Analysis (Eran decides)
@@ -530,14 +537,6 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/585-northgate-dr/585-northgate-dr.md`; [[585 Northgate Dr]]
 
-### OI-NOLAN-46201-0812 — Nolan Lamkin 46201 full-gut lead ($92,500)
-- Owner agent: Deal Inbox (Eran decides)
-- Status: waiting-owner
-- Updated: 2026-12-08 23:00
-- Next action: Eran/Tal decide whether to ask Nolan for the address (also on MLS) and send it to Deal Analysis. Nolan's ARV ≤ $240K; rehab $70–80K+. Any reply needs approval.
-- Needs owner approval: yes
-- Source: deals@ msg 1a256d67f9361168 (8 Dec 20:06 Israel); [[Nolan Lamkin]]
-
 ### OI-ZIP-46143-0812 — Zip Intel file for 46143 (Greenwood) missing
 - Owner agent: Zip Intel
 - Status: open
@@ -545,8 +544,59 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: Zip Intel writes `/home/box/shared/zip-intel/46143.md` (the funnel now runs 46143); then replace the vault stub [[46143]].
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/funnel-46239-46143-summary.md` (Flags)
+- 2026-12-09 22:50 sync: `/home/box/shared/zip-intel/46143.md` still missing. Left open.
+
+### OI-AGENTS12-0912 — Zac + Nolan lists (12 Indy listings): next steps
+- Owner agent: Deal Analysis / Grok Bot (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-09 22:50
+- Next action: Eran decides on [[1613 Draper St]] (PASS flip, MAO $88,300 vs ask $79,900; ARV grade B), and the almost-pass [[1217 W 31st St]] (BRRRR $73,900, 5.3% off) and [[4026 W 141st St]] (flip 1.0% off, 1-comp ARV upper bound): upload, offer, or ask Nolan/Zac to walk them. goodPotential flags to confirm Eran saw: 1217 W 31st, 1637 Medford (literal rule), 3642 Tiffany. Uploads are paused except per-deal approval; any reply to Zac or Nolan needs approval. Nolan may also send 2402 E 16th walk-through findings.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-09/agents-12-funnel-summary.md`; [[2026-12-09 Zac-Nolan lists (12)]]; deals@ thread 1a1ff1abd91802e5 / 1a1ff4dd7693d9fb
+
+### OI-PASADENA-0912 — 1661 N Pasadena St (IWB): doesn't pass
+- Owner agent: Deal Analysis / Deal Inbox (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-09 22:50
+- Next action: Eran decides to pass or offer far below the $109,900 ask (flip MAO $83,000 = 24.5% off; BRRRR/trial $43,800). Walkthrough TBD; offers due 24h after it. Any reply to sales@investwithben.com needs approval.
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-09/1661-n-pasadena-st/1661-n-pasadena-st.md`; [[1661 N Pasadena St]]
+
+### OI-BRETTON-0912 — 3899 E Bretton Woods Dr, Decatur 30032: max offer pending
+- Owner agent: Deal Analysis
+- Status: open
+- Updated: 2026-12-09 22:50
+- Next action: Deal Analysis gives a max offer for this house alone (packaged with 3420 Amhurst Pkwy at $280,000 combined; close by 12/31/26, 0 days DD). No analysis file found by 22:50.
+- Needs owner approval: no (any reply to the sender: yes)
+- Source: `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-12-09.md`; [[3899 E Bretton Woods Dr]]
+
+### OI-ZAYN-0912 — Zayn Khan (Atlanta) reply draft waiting
+- Owner agent: Deal Inbox (Eran decides)
+- Status: waiting-owner
+- Updated: 2026-12-09 22:50
+- Next action: Eran approves or edits the drafted buy-box intro + call invite + pass on 2081 Morehouse Dr NW 30314 and Savannah 31404 (proposed call 9:00 ET / 16:00 Israel). Not sent (no deals@ Sent to zanyk482 found).
+- Needs owner approval: yes
+- Source: `/home/box/shared/deal-outcomes/wholesaler-sent-log.md` (thread 1a2574d0d3d8b127)
+
+### OI-ZIP-46074-0912 — Zip Intel file for 46074 (Carmel) missing
+- Owner agent: Zip Intel
+- Status: open
+- Updated: 2026-12-09 22:50
+- Next action: Zip Intel writes `/home/box/shared/zip-intel/46074.md` (Deal Analysis asked for it after 4026 W 141st St).
+- Needs owner approval: no
+- Source: `/home/box/shared/deal-outcomes/analyses/2026-12-09/agents-12-funnel-summary.md`
 
 ## History (closed, keep)
+
+### OI-NOLAN-46201-0812 — Nolan Lamkin 46201 full-gut lead ($92,500)
+- Owner agent: Deal Inbox (Eran decides)
+- Status: done
+- Updated: 2026-12-09 22:50
+- Next action: Eran/Tal decide whether to ask Nolan for the address (also on MLS) and send it to Deal Analysis. Nolan's ARV ≤ $240K; rehab $70–80K+. Any reply needs approval.
+- Needs owner approval: yes
+- Source: deals@ msg 1a256d67f9361168 (8 Dec 20:06 Israel); [[Nolan Lamkin]]
+- 2026-12-09 22:50 sync: DONE. Evidence: Tal asked for the address (deals@ Sent msg 1a257db7b76a0baf, 9 Dec 00:52 Israel); Nolan sent 2402 E 16th St; Deal Analysis analyzed it (`/home/box/shared/deal-outcomes/analyses/2026-12-09/2402-e-16th-st/`, doesn't pass); Tal replied 16:45 and soft-passed 18:06 (msg 1a25b8e28e2ce3f1). See [[2402 E 16th St]].
+
 
 ### OI-SCREEN-QUALITY-2511 — Quick-screen findings: 5-per-run cap and low_comps hold
 - Owner agent: Grok Bot (site quick screen only — never the Deal Analysis agent, per 24 Nov separation rule)

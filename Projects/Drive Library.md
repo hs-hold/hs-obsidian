@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-12-08
+updated: 2026-12-09
 tags: [project, drive]
 ---
 # Drive Library
@@ -124,3 +124,4 @@ When a bot produces something to store in Drive:
 - 2026-12-05 23:15 evening sync: filed 3 items in עסקאות, linked in the index: [131 Pear St SE (30315) — ניתוח 5.12.2026 — עוברת בתנאים, ממתין להחלטה](https://docs.google.com/document/d/1tRZwnJLjb8t96uFrTkFxK9vJbXPXh0GcTaMLG-9L51g/edit); [Hoosier Flippers — 3 עסקאות אינדי — 5.12.2026 — לא עוברות](https://docs.google.com/document/d/1_fcuLGJYxbgkZS6LnWqEnz8XbmqqYbb9AbOHSLnkI9M/edit); [ZBZ הצעת מחיר 932 — מחירון קבלן (PDF)](https://drive.google.com/file/d/1uJ2dKEhTYuVGVio_KM080UTGH2tdxq7f/view). New topics, nothing replaced or archived; raw files stay on the box. Nothing shared.
 - 2026-12-07 23:00: daily sync filed 7 Google Docs. In עסקאות: 1412 Lawton re-analysis, 4619 N Richardt (Almost pass), 4606 N Hartman at $78,115, and the 13-property Dec 7 batch summary. In דוחות ומחקר: the BRRRR funnel diagnosis, the ARV-confidence study and the missed-BRRRR audit. Index doc updated. No older copies to archive. Raw run files stay on the box.
 - 2026-12-08 23:00: daily sync filed 2 Google Docs in עסקאות, both linked in the index: [9206 Blue Pine Dr (46231) — ניתוח 8.12.2026 — לא עוברת](https://docs.google.com/document/d/12qsiHw2QpAA2su8wuSFgD_cCOYL6-qxvZ_xdhEiMnzc/edit) and [גרינווד 46143 + 46239 — 10 עסקאות + 585 Northgate — 8.12.2026 — לא עוברות](https://docs.google.com/document/d/1ntoRhJJM0UEZpyoU4D3a2kYMEYetBb7Ga-V8a1ADhNI/edit). No older copies to archive. Raw run files stay on the box.
+- 2026-12-09 22:50: daily sync filed 4 Google Docs, all linked in the index. In עסקאות: [2402 E 16th St (46201) — ניתוח 9.12.2026 — לא עוברת](https://docs.google.com/document/d/19aLcvkBLDv1A3s79oZzwaf7zmM3U8A3y4hhwmD4jV1Y/edit), [1661 N Pasadena St (46219) — ניתוח 9.12.2026 — לא עוברת](https://docs.google.com/document/d/1uEHHthgzubDqH--yi_I6vAJpZy9BOFiLEZcLONu7-yw/edit), [רשימות Zac + Nolan — 12 נכסים באינדי — 9.12.2026](https://docs.google.com/document/d/11-v6feQhDDgG3cNzf5Et3xWAdce4rprg0gSWUePNL8s/edit). In דוחות ומחקר: [ZBZ מול Levi (1618 Iowa) + תמחור שיפוץ 2402 E 16th](https://docs.google.com/document/d/1onyjv48zHjFkVPlJe1hBZlgVWk6dI68HZ4vMPtOu1cw/edit). No older copies to archive. Raw run files stay on the box. Nothing shared.

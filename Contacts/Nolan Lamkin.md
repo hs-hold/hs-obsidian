@@ -40,3 +40,5 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 - 2026-11-23: accepted "Call: Tal Hait / Nolan Lamkin" invite (16:09 Israel). 18:49: thanks for the ZIP list; asks Tal for an example recent deal to replicate (price, rehab scope/cost, sale/refi). Owner 21:05: no reply for now.
 
 - [verified email] 2026-12-08 20:06 Israel (msg 1a256d67f9361168): offered a 46201 full gut (interior, roof, windows, siding, soft upstairs floors; garage roof/siding) by assignment at $92,500; also on MLS so assigner not needed. Their contractor: rehab $70–80K+. Nolan's ARV ≤ $240K vs wholesaler $325–355K. No address given; not answered. OI-NOLAN-46201-0812. Daily: [[2026-12-08]]
+
+- [verified email] 2026-12-09: sent the 2402 E 16th address (~06:00 Israel); 17:29 detailed reply (agrees $240k ARV, parkway split, disclosure "unknown", owner/listing one group, will walk it); 18:16 offered more listings; 18:32 sent his ranked flip list xlsx (42 listings). Tal replied 16:45 (analysis + 6 questions), 18:06 (soft pass on 2402), 18:24 (send the list), 21:35 (analysis running). See [[2402 E 16th St]], [[2026-12-09 Zac-Nolan lists (12)]], [[2026-12-09]].

@@ -23,3 +23,6 @@ Zip notes for all 21 Atlanta buy-box zips and 17 Indianapolis buy-box zips are i
 
 ### 2026-12-01 (sync 13:15)
 - [verified files] 09:03–09:05 wrote/updated `zip-intel/46113.md` (funnel zip) and Atlanta 30311, 30331, 30122, 30135 (zips of Eve-campaign properties already in analysis; DA had flagged them missing).
+
+### 2026-12-09 (brain sync 22:50)
+- No new outputs found. Still missing: `zip-intel/46143.md` (OI-ZIP-46143-0812) and now `46074.md` (Carmel, requested by Deal Analysis; OI-ZIP-46074-0912).

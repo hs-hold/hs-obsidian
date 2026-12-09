@@ -69,3 +69,8 @@ Owner instruction (Eran, Grok Bot chat t1196u, 5 Dec 2026 19:27): keep these as 
 | Permits + dump fees (electrical, plumbing, HVAC) | 1 | $5,300 | $5,300 |
 
 Use: when a future Indy deal needs the same scope items, price them from this table (label "ZBZ bid 12/2026") and scale per-unit items (windows) by count. Lump-sum items (punch, demo, permits) were priced for 1618 Iowa's size and scope, so adjust them for size and say so.
+
+## Update 2026-12-09: ZBZ confirmed primary, Levi as cross-check
+- [decision] Eran, direct in chat to Deal Analysis, 9 Dec 2026 15:57: ZBZ bid 12/2026 is the confirmed reference; [[Levi Jacobs]]' 1618 Iowa ballpark ($64,860, no line prices) is a second reference for scope/total checks only (agent-rules 7c8d222).
+- [verified file] ZBZ vs Levi on 1618 Iowa: ZBZ $75,480 vs Levi $64,860 (+16.4%); scope-matched (Levi omits flooring, +$5,184 our estimate) +7.8%. Per DA: ZBZ appliances, gutters/wash and permits read high vs market; Basic Punch tight. File: `/home/box/shared/deal-outcomes/analyses/2026-12-09/2402-e-16th-st/v2-recheck/zbz-levi/01-zbz-vs-levi-1618-iowa.md`.
+- Worked example of scaling ZBZ to a larger house (2402 E 16th, 2,287 sf; six-tenths rule, our method): `.../zbz-levi/02-reprice-2402-e-16th-st.md`.

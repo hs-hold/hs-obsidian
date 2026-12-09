@@ -20,3 +20,5 @@ tags: [contact, indy-trip]
 - 2026-12-04 [verified email] Tal 00:13 Israel asked Zac to look at a property and give thoughts on the reno (msg 1a23df86bd15b6e9). Zac 03:40 Israel: in Phoenix, can do a call Fri 5 Dec, asks for the property info (msg 1a23eb6684a6f408).
 
 - 2026-12-04 23:30 sync: correction: Zac's call window was Fri 4 Dec Indy time (his "tomorrow" from 3 Dec 20:40 Indy). Still no deals@ reply to him; Eran asked at 17:07 Israel whether to draft one in Tal's name with 1618 Iowa details (unanswered).
+
+- [verified email] 2026-12-09: 06:26 Israel circled back offering deals; Tal 14:40: earlier property no longer relevant, send addresses; Zac 17:37 sent 3916 Winthrop Ave ($113,900; he and an investor partner own 3919 and 3949 Winthrop as rentals) and 646 E 51st St ($174,900). Tal 21:35: preliminary analysis running. Results: [[3916 Winthrop Ave]] doesn't pass, [[646 E 51st St]] screen fail. See [[2026-12-09 Zac-Nolan lists (12)]].

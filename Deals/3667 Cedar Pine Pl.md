@@ -23,3 +23,5 @@ Market: [[Indianapolis]] · Project: [[Deal Pipeline]]
 - 2026-11-25 11:23 [reported] Deal Analysis re-run (engine 2026-11-24): ARV $199.5k (conservative $179.6k), rehab $64.8k, rent $1,680, tax $5,068/yr. MAO $69.9k (17.7% off) → **REJECT**; re-POSTed as `rejected`, `worksWithDiscount: false` (HTTP 200).
 - 2026-11-25 11:26 [reported] **Good potential = true** (rule 703c705): trial self-managed, $60k left in → cash flow $148/mo at $72,165 (15% off); stays > $100/mo up to $78,186 (7.9% off). BRRRR with $150 mgmt −$2/mo; 65% LTV self-managed −$12/mo. Verdict unchanged.
 - Files: `/home/box/shared/deal-outcomes/analyses/2026-11-25/3667-cedar-pine-good-potential-check.json`, `…/3667-cedar-pine-pl-indianapolis-in-46235.post_result.json`
+
+- [verified file] 2026-12-09 ~22:30 [[Deal Analysis]] (agents-12 batch, [[2026-12-09 Zac-Nolan lists (12)]]): source Nolan list #4 (fire sale, his ARV ~200K). Ask $84,900. **Screen fail**: fire-damaged shell, rehab ~$166k+; quick flip MAO $3,100. Research only, nothing posted, nobody contacted. Folder: `/home/box/shared/deal-outcomes/analyses/2026-12-09/3667-cedar-pine-pl/`.

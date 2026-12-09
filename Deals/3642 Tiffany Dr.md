@@ -21,3 +21,5 @@ Market: [[Indianapolis]] · Daily funnel 2026-11-30 (46226)
   - Full analysis: `/home/box/shared/deal-outcomes/analyses/2026-11-30/3642-tiffany-dr/` · run logs `/home/box/shared/deal-engine/reports/runs/2026-11-30/`
   - goodPotential delivery to Eran is tracked in OI-GOODPOT-3011 ([[Open Items]]).
   - Drive: [אינדי 46226 — 2 נכסים (30.11)](https://docs.google.com/document/d/1X1GihhIqFXdiRD-7oFL6HjogHrr884M0wqKtVhtHi7k/edit)
+
+- [verified file] 2026-12-09 ~22:30 [[Deal Analysis]] (agents-12 batch, [[2026-12-09 Zac-Nolan lists (12)]]): source Nolan list #7 (his ARV 180). Ask $104,900. **Screen fail** on flip equity (quick ARV $135,200; trial MAO $86,300 = 17.7% off). Re-check with 6 ASKING 3bd rents (median $1,350): trial CF $388/mo at ask, BRRRR $303 (mgmt dropped). goodPotential YES (screen level). Research only, nothing posted, nobody contacted. Folder: `/home/box/shared/deal-outcomes/analyses/2026-12-09/3642-tiffany-dr/`.

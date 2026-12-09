@@ -126,3 +126,8 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 
 ### 2026-12-08 — brain sync 23:00 (from shared outputs)
 - [[9206 Blue Pine Dr]] full analysis (IWB handoff): doesn't pass. Dec 8 funnel 46239/46143: 10 items, 0 pass; [[585 Northgate Dr]] full (flip-only at company-rule ARV, payload not posted). Applied the Dec 7 manual-ARV rules (grade A–D) and $20K-target lines. Engine unchanged; uploads still paused except per-deal approval. Open: OI-BLUEPINE-0812, OI-NORTHGATE-0812, OI-ZIP-46143-0812 (plus 0712 items).
+
+### 2026-12-09 — daily brain sync 22:50 (from shared outputs and agent-rules git)
+- New rule (Eran 15:57, 7c8d222): ZBZ bid 12/2026 = primary Indy rehab reference; Levi's 1618 Iowa ballpark = cross-check (scope/totals only). Big 5+1 and 10% cosmetic contingency unchanged; engine unchanged.
+- Work: [[1661 N Pasadena St]] (doesn't pass, flip MAO $83,000); [[2402 E 16th St]] v1/v2/v3 + north-side recheck + Eran's 14:35 and 15:52 questions (doesn't pass); agents-12 batch from Zac + Nolan lists (1613 Draper PASS flip; 1217 W 31st and 4026 W 141st almost pass; goodPotential 1217 W 31st, 1637 Medford, 3642 Tiffany). Nothing posted; Privy not used.
+- Pending: 3899 E Bretton Woods Dr (Atlanta) max offer (OI-BRETTON-0912); asks Zip Intel for a 46074 note.
