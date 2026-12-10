@@ -11,7 +11,7 @@ rehab: "105000"
 rent: "2300"
 source: 
 created: 2026-09-17
-updated: 2026-09-17
+updated: 2026-12-10
 tags: [deal]
 ---
 
@@ -45,3 +45,4 @@ Status: **closed** (the owner's own flip). Record written 2026-11-12 by Deal Ana
 ## Log
 Analyses and source files (latest used for the numbers above):
 - 2026-09-17 (outcome note): `/home/box/shared/deal-outcomes/2026-09-17-3169-canary-ct-decatur-ga-30032.md`
+- 2026-12-10 08:26 — [decision] Eran: the Sept 24 Elite Commercial Servicing hazard-insurance letter for 3169 Canary Ct, Decatur can be ignored because the property was sold. Letter: `/home/box/shared/property-docs/3169-canary-ct-decatur/2026-09-24_elite-commercial-servicing_hazard-insurance-notice_loan-000173220.pdf`. Logged in [[Decisions Log]].

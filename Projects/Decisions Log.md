@@ -2,7 +2,7 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-06
+updated: 2026-12-10
 tags: [project, decisions]
 ---
 # Decisions Log
@@ -275,3 +275,8 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 ## 2026-12-09 (daily brain sync 22:50, from agent-rules git, shared outputs and deals@ Sent; relayed by Grok Bot)
 - 2026-12-09 15:57 (Eran, direct in chat to Deal Analysis): ZBZ bid 12/2026 (estimate 932, $75,480) is the confirmed primary reference for Indy rehab pricing; Levi Jacobs' 1618 Iowa ballpark ($64,860, photo-only, no line prices) is a second reference to cross-check ZBZ, used for scope and totals only. Big 5+1, 10% contingency on cosmetics and the engine are unchanged. Supersedes older notes calling ZBZ "pending". Source: agent-rules commit 7c8d222 (`agent-rules/deal-analysis.md`).
 - 2026-12-09 18:06 (deals@ Sent, signed Tal, msg 1a25b8e28e2ce3f1): told Nolan Lamkin that 2402 E 16th St is hard to make work near the current price unless the walk-through shows a much lighter scope; asked him not to go out of his way. Source: deals@ thread 1a1ff1abd91802e5.
+
+## 2026-12-10
+- 2026-12-10 08:26 — [decision] Eran: the Sept 24 Elite Commercial Servicing hazard-insurance letter for 3169 Canary Ct, Decatur can be ignored because the property was sold. Letter: `/home/box/shared/property-docs/3169-canary-ct-decatur/2026-09-24_elite-commercial-servicing_hazard-insurance-notice_loan-000173220.pdf`. Source: Eran, via מזכירה, 10 Dec 2026.
+- 2026-12-10 08:27 — [decision] Eran: pass on 9206 Blue Pine Dr (IWB). No offer, no reply sent. See [[9206 Blue Pine Dr]]. Source: Eran, via מזכירה, 10 Dec 2026.
+- 2026-12-10 15:51 — [decision] Eran (chat with מזכירה): "תסמן את כל המשימות כהושלמו" (mark all tasks as done). In [[Open Items]], 34 open items were closed (status set to done, closing note added, text kept, moved to History), and 8 already done/stale items were moved to History unchanged. OI-BIGGERPOCKETS (quiet standing reminder) stays under Open. No deletions.

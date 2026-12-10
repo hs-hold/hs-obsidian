@@ -2,10 +2,12 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-09
+updated: 2026-12-10
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-10 15:51 Israel (owner decision, chat with מזכירה: "תסמן את כל המשימות כהושלמו" = mark all tasks as done). Closed and moved to History (34; status set to done, closing note added, text kept): OI-CRITERIA, OI-OFFERS, OI-OFFMARKET, OI-DAILY-FUNNEL-ROUTINE, OI-REPO-TEMPLATES, OI-1830-CHECKS, OI-SECRETARY-SYNC, OI-ATL-COUNTERS-2611, OI-BUYBOX-REQ-2711, OI-DAILY-SEARCH-INTERRUPT, OI-REANALYZE-2711, OI-RAPIDAPI-COUNT-2811, OI-DEALINBOX-SITE-2811, OI-DRIVE-SIMPLIFY-2911, OI-EVE-SCREEN-0112, OI-CONTRADICTIONS-0112, OI-LOWCOMPS-REPULL-0612, OI-PEAR-0512, OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512, OI-HARTMAN-0712, OI-RICHARDT-0712, OI-SCREEN-TAX-GATE-0712, OI-CAPITOL-0712, OI-DOM-SCALE-0712, OI-BLUEPINE-0812, OI-NORTHGATE-0812, OI-ZIP-46143-0812, OI-AGENTS12-0912, OI-PASADENA-0912, OI-BRETTON-0912, OI-ZAYN-0912, OI-ZIP-46074-0912. Already done/stale, moved to History unchanged (8): OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-GOODPOT-2711, OI-GOODPOT-3011, OI-GOODPOT-0112, OI-GOODPOT-0212, OI-JVFEE-0212. OI-BLUEPINE-0812 closing note: Eran passed 10 Dec 08:27; no offer, no reply sent. OI-BIGGERPOCKETS kept under Open, unchanged (quiet standing reminder). No deletions.
 
 Verification 2026-12-09 22:50 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault git (no commits since 540ecff), agent-rules git (7c8d222 16:04), /home/box/shared/deal-outcomes (handoff + analyses 2026-12-09, agents-12-funnel-summary.md, leads/2026-12-09, wholesaler-sent-log.md), deals@ Gmail (read only), deals calendar (no events 8–22 Dec), GitHub hs-hold/hsdeals-claude-code (no PRs updated since #420). Box restored ~21:06, so pre-21:07 file mtimes were not used as evidence.
 - Closed: OI-NOLAN-46201-0812 (address obtained, analyzed, Tal soft-passed 18:06 deals@ msg 1a25b8e28e2ce3f1). Staled: none.
@@ -133,9 +135,20 @@ Verification 2026-12-06 18:02: closed OI-C-WATCH and OI-URGENT-RULE-0112 per Era
 
 Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) and OI-PRIVY-0312 (Eran opens Privy himself, no bot use), per Eran's voice call.
 
+### OI-BIGGERPOCKETS — Secretary holds BiggerPockets reminder
+- Owner agent: מזכירה
+- Status: quiet standing reminder (owner decision 2026-11-23 16:26)
+- Updated: 2026-11-23
+- Next action: keep stored silently; do NOT surface proactively, in open-item lists, digests or notifications; mention only if the owner raises it
+- Needs owner approval: no
+- Source: [[2026-11-23]]
+
+
+## History (closed, keep)
+
 ### OI-CRITERIA — Trial criteria review 25 Nov
 - Owner agent: Grok Bot / Deal Analysis
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-30 13:25
 - Eran clarification (voice, 25 Nov ~10:58) [decision]: $250/mo cash flow = a deal fully passes and works as full BRRRR. Separately, any deal with cash flow above $100/mo is flagged as good potential and reported to Eran immediately even if it misses $250 (rule in agent-rules/deal-analysis.md, 703c705). Still open: keep trial method / return to old / combine (comparison sent 25 Nov 10:04).
 - Next action: review 25 Nov 2026 10:00 Israel. Mapping of current contradictions is in [[Criteria Map]]. No business criteria will be changed before this decision. After the decision, internal docs may be updated to the approved version; code, merge, and deploy still need a separate batch approval. 24 Nov: the screening/ARV decisions (S1–S28) were collected in the 24 Nov call; review still 25 Nov 10:00. Note item 15 (no screen change before the 25–27 Nov monitor ends) conflicts with the 18:30 build timeline — owner decision needed.
@@ -145,10 +158,12 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-30 13:25 sync: [reported file] Deal Analysis 30 Nov write-ups note a conflict: "Grok Bot says trial not extended, owner memory says extended to Dec 8"; verdicts used the old BRRRR method per the 09:22 handoff. Still waiting on Eran. Left open.
 - 2026-11-30 23:20 evening sync: [verified file] 30 Nov DA write-ups (Stratford, Chester, Southport) still say trial status unconfirmed (rules file: through Dec 8; Grok Bot: not extended). Still waiting on Eran.
 - 2026-12-07 23:00 sync: 7 Dec analyses still apply the trial through Dec 8; no method decision found. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-OFFERS — Offers submitted this week
 - Owner agent: Grok Bot / מזכירה
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-29 13:17
 - Next action: owner to state how many offers were submitted (asked in weekly metrics)
 - Needs owner approval: yes (the number comes from the owner)
@@ -157,20 +172,24 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-26 13:20 sync: [verified email] 26 Nov 09:18 Israel deals@ sent Briana (IWB) "the number that works for us is around ~$60k" on 303 N Franklin Rd (see OI-FRANKLIN-60K). Unclear whether the owner counts this as an offer; owner number still needed.
 - 2026-11-29 13:17 sync: weekly metrics 22-28 Nov (Grok Bot 09:38, [[Metrics]]) record offers as unknown; no partner gave a count. Left open.
 - 2026-11-29 23:17 evening sync: no offer count given. 4 listing-agent emails (Spann, Woodlawn, Gladstone, 607 E 50th) sent 29 Nov are inquiries, not offers. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-OFFMARKET — Off-market lead scope
 - Owner agent: Grok Bot
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-25
 - Next action: owner decides scope, runner, and budget of the off-market-lead-generation proposal. Reminder already delivered 22 Nov.
 - Needs owner approval: yes
 - Source: [[off-market-lead-generation]], [[Indy Trip Nov 2026]]
 - Notes: raised in 25 Nov review, no answer yet.
 - 2026-11-29 23:17 evening sync: Skill Hunter recs (approved 21:27) park off-market-lead-generation as a draft for a future dedicated bot; scope/budget still undecided. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-DAILY-FUNNEL-ROUTINE — Daily funnel-run-next-zip routine
 - Owner agent: Grok Bot
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-25
 - Next action: create only after approval (was pending)
 - Needs owner approval: yes
@@ -178,13 +197,8 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Notes: raised in 25 Nov review, no answer yet.
 - 2026-11-29 23:17 evening sync: [decision 21:23] Eran approved updating the daily funnel-run instructions (and PR #400). Whether that settles this item's "create routine" question is unclear. Left open.
 - 2026-12-06 23:00 sync: [Decisions Log 18:21] the daily-search routine was updated (no 5-per-day cap; 7% usage budget only limit) and runs the funnel daily. Whether this item (create a separate funnel-run-next-zip routine) is now moot is not stated by Eran. Left open.
-### OI-BIGGERPOCKETS — Secretary holds BiggerPockets reminder
-- Owner agent: מזכירה
-- Status: quiet standing reminder (owner decision 2026-11-23 16:26)
-- Updated: 2026-11-23
-- Next action: keep stored silently; do NOT surface proactively, in open-item lists, digests or notifications; mention only if the owner raises it
-- Needs owner approval: no
-- Source: [[2026-11-23]]
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-INDY-TUE-MEETINGS — Tue 1 Dec Indy meetings (Zac 9:00, Steele 10:00)
 - Owner agent: Grok Bot
@@ -213,18 +227,21 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-02 23:16 sync: Tal (deals@, 14:35 Israel) asked Zac to move the Wed meeting to 9:30. Whether the meetings happened is not recorded.
 - [stale] 2026-12-03 13:22 sync: the 1–2 Dec meeting dates passed and the trip ended (return Thu 3 Dec, OI-TRIP-FLIGHTS); Indy MR closed its meeting-replies watch at 09:52 (a32ff3b). Meeting outcomes (Zac, Steele) are not recorded anywhere; follow-ups live in OI-STEELE-TERMS-0212.
 
+
 ### OI-REPO-TEMPLATES — Templates from hoangtng/real-estate-agents
 - Owner agent: Grok Bot
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-25
 - Next action: owner decides which template adaptations to apply (market report template, analysis output/offer brief, contract timeline/disclosures, tenant screening later). No new bot. Nothing built.
 - Needs owner approval: yes
 - Source: Grok Bot chat 21:15
 - Notes: raised in 25 Nov review, no answer yet.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-1830-CHECKS — 18:30 owner checks (labeled set + calibration sales)
 - Owner agent: Grok Bot
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-26
 - Next action: one-off reminder today 18:30 Israel. D1: golden labeled set of good/bad houses for Eran to approve (not prepared yet). D2: 20 Indy + 20 Atlanta renovated sales (confirmed 13:03), collected from each bot analysis rather than a separate search, pending Eran's confirmation they are renovated.
 - Needs owner approval: yes
@@ -233,15 +250,19 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-25 23:25 sync: no vault/box evidence that the 18:30 check ran or that D1/D2 were answered (transcripts not readable this run). Left open.
 - 2026-11-26 13:20 sync: the one-off 25 Nov 18:30 reminder time has passed; no evidence D1/D2 were answered. Funnel batch 26 Nov notes Indy calibration `pending_owner` now 27/20 (`tools/calibration.py`). Left open — the decision itself is still pending.
 - 2026-11-27 13:15 sync: funnel 27 Nov added calibration result_official.json for 4 more Indy houses (pending owner confirmation). D1/D2 still unanswered per written sources. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-SECRETARY-SYNC — reconcile מזכירה task list with reality, then auto-update
 - Owner agent: Grok Bot
-- Status: open
+- Status: done
 - Updated: 2026-11-24 23:15
 - Next action: Grok Bot reviewing the 34 items against vault/mail evidence (first pass read-only); show Eran the list before changing anything; then build automatic closing of evidenced items.
 - Needs owner approval: yes (before updating the list / new routine)
 - Source: owner chat t830u 23:09; [[מזכירה]]
 - [verified] 2026-11-25 13:20 sync: step 1 done — reconciliation approved 00:25 (d2ef5b0) and the 25 Nov list review executed (7bfd361, [[List Review 2026-11-25]]). Remaining: automatic closing of evidenced items (needs owner approval before any new routine).
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-PAUL-SCHERRER — Call with Paul Scherrer (Indy broker, GPC intro)
 - Owner agent: Grok Bot (track only)
@@ -263,9 +284,10 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-03 13:22 sync: no meeting outcome in mail or files; trip over. Left open (unclear whether the 1 Dec meeting happened).
 - 2026-12-03 23:20 evening sync: **done** — evidence: [verified email] Paul 3 Dec 19:48 Israel (msg 1a23d0601dd94ee6, thread 1a21d0127c2ff5aa) "great meeting Tal on Tuesday"; he is now sourcing on/off-market homes for the buy box. Any deal he sends goes through the normal flow.
 
+
 ### OI-ATL-COUNTERS-2611 — Counter or pass on 2170 Lilac Ln and 7080 Stone St
 - Owner agent: Deal Inbox (owner decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-28 13:30
 - Next action: both REJECTED by Deal Analysis 26 Nov ~09:33. Suggested counters (owner only, nothing sent): [[2170 Lilac Ln]] $78k–$100k cash with walkthrough + ≥7 days DD + refundable EMD (Keenan's terms are 0 DD, $5k EMD, close 12/20); [[7080 Stone St]] $135k–$150k cash, flip only, inspection contingency. Owner decides counter vs pass; no reply sent to either wholesaler as of 13:20.
 - Needs owner approval: yes
@@ -274,6 +296,8 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-28 13:30 sync: no new mail on Lilac/Stone; Deal Inbox 08:00 scan repeated the Josiah Reed $160k FYI (held for owner OK, no reply). Left open.
 - 2026-12-01 13:15 midday sync: [reported, Deal Inbox handoff] Lilac re-offered by a 3rd wholesaler (Unmatched Offers) $160k, COE 20 Dec; Stone St re-blasted $185k. Indy-only focus through Dec 8. Left open.
 - 2026-12-07 23:00 sync: [verified email] 7080 Stone St re-marketed by Joseph Ramos (Greenwood Fixers) 21:09 Israel as a discounted off-market fixer (msg 1a251e981475612e). No counter sent. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-ATL-ENDBUYER-2611 — Atlanta end-buyer / 8-day close inquiry (Terrance Shelton)
 - Owner agent: Deal Inbox
@@ -291,6 +315,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-03 13:40 follow-up: [reported, Grok Bot chat 08:57] Terrance replied 2 Dec 15:41 (thread 1a21958fe29260cc). Grok Bot handed it to Deal Inbox to draft our reply for Eran's approval only; nothing sent. Contract Desk to be flagged if the buyer disclosure agreement needs review. Status: our reply draft pending with Deal Inbox → Eran approval.
 - [stale] 2026-12-03 23:20: moot — [verified email] Terrance sent a property sheet 18:27 (Atlanta 3/2.5, ask $160k) and at 19:08 Israel (msg 1a23ce0a8199d18a) wrote the offer deadline passed and they will not move forward. The Deal Inbox reply draft is no longer needed; nothing was sent.
 
+
 ### OI-GOODPOT-2711 — Good-potential flags from 27 Nov funnel: confirm Eran was told
 - Owner agent: Grok Bot
 - Status: [stale] 2026-12-07
@@ -303,9 +328,10 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-29 23:17 evening sync: no new evidence. Left open.
 - [stale] 2026-12-07 23:00 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (all Indy deals handled; [[Decisions Log]] 2026-12-06, commit 9dab58b), the same evidence that staled OI-GOODPOT-3011/0112/0212; Gladstone was told 27 Nov 12:25. Also, since 7 Dec 16:58 goodPotential alone no longer puts a deal on Hot Deals. Text kept.
 
+
 ### OI-BUYBOX-REQ-2711 — Wholesaler buy-box requests (Armstrong Capital, Rooted Property Group)
 - Owner agent: Deal Inbox
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-28 13:30
 - Next action: [verified log] 08:55 watch routed to Deal Inbox: [[Joel Armstrong (Armstrong Capital Group)]] (msg 1a21b5d3ea6af1b1) asks for our buy box; [[John Shauberger (Rooted Property Group)]] (msg 1a2185bc802e34b4) follows up on the Atlanta buy box. The 26 Nov buy box sent to Ben Bennett could be reused; any reply needs owner say-so. Nothing sent.
 - Needs owner approval: yes (any reply)
@@ -313,10 +339,12 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-27 23:19 sync: [verified email] Joel Armstrong part done — buy box sent 14:05 Israel (msg 1a21ce52aede47fe), Joel confirmed saved 16:17 (msg 1a21d613f50d4f9a). Rooted Property Group (John Shauberger, msg 1a2185bc802e34b4, in spam) still unanswered. Left open for Rooted only.
 - 2026-11-28 13:30 sync: [verified email] Joel Armstrong 05:23 Israel 28 Nov (msg 1a2202daac59e642) sent 5 preforeclosure auctions, street names only (Woodland Ave SE 30316, Elsinore St East Point 30344, Sugar Crk Fls Ct SE 30316, Washington Rd 30344 — auction 5 Jan; Timothy Ln 46231 — 21 Jan, est. $302k) and asks our ceiling on each. Deal Inbox proposed a short reply draft (inbox-scan-2026-11-28.md); nothing sent. Rooted still unanswered. Left open.
 - 2026-12-08 23:00 sync: [verified email] Eran sent the buy-box block to Esther (Atlanta) 8 Dec 08:19 from the card; she replied 12:29 she will send deals. That is a different wholesaler; no evidence the Armstrong / Rooted requests were answered. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-DAILY-SEARCH-INTERRUPT — 'Daily deal search 8:00' routine interrupted 2 days running
 - Owner agent: Grok Bot
-- Status: open
+- Status: done
 - Updated: 2026-12-03 13:22
 - Next action: [verified] the 'Daily deal search 8:00' routine was interrupted on 26 Nov and again ~08:00 on 27 Nov. Both times an executor finished the search by hand. Find the cause (timeout/length/box rollback?) and fix it so the routine completes on its own. Watch the 28 Nov run.
 - Needs owner approval: no (fixing the routine itself); yes if the fix changes search scope
@@ -334,27 +362,34 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-05 23:15 sync: no 5 Dec funnel-queue or funnel handoff file on the box (the 07:57 handoff is the Deal Inbox scan; DA worked only Hoosier + Pear). Whether the 08:00 daily search ran is not shown. Left open.
 - 2026-12-06 23:00 sync: [verified GitHub] PR #399 (f297eb2b, merged 18:17) adds screen-batch timeout retry from the same offset and resume of a stuck screen before pulling another zip (commits eb6c009, b84fb6d). 46229 run 9766ce35 stuck at 24/36 is to resume on the 7 Dec 08:00 run, which is the test. Left open until a clean run.
 - 2026-12-07 23:00 sync: [reported, Grok Bot read-only Supabase 17:28 via DA diagnosis] 7 Dec 08:00 runs finished for 46229 (9766ce35, the 6 Dec stuck run, resumed), 46226 and 46235; 5 queued. Whether it resumed on its own (PR #399 auto-resume) or by hand is not stated. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-REANALYZE-2711 — Optional re-analysis of Longleaf, Malibu, Draper
 - Owner agent: Deal Analysis (on owner request)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-27 13:40
 - Next action: at 12:25 Grok Bot offered Eran a re-analysis of [[3425 Longleaf Dr]], [[4436 Malibu Dr]] and [[1613 Draper St]]. All three are relevant on the site under the 15% rule but were analyzed before the 24 Nov engine change. Run only if Eran asks.
 - Needs owner approval: yes
 - Source: Grok Bot chat transcript 27 Nov 12:25 (read by the parent run); live Supabase site state
 - 2026-12-09 22:50 sync: [verified file] 1613 Draper was re-analyzed on the current engine inside the agents-12 batch: PASS (flip), MAO $88,300 above the $79,900 ask, ARV $232,600 grade B (`analyses/2026-12-09/1613-draper-st/`). Longleaf and Malibu not re-run. Left open (see OI-AGENTS12-0912 for Draper next steps).
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-RAPIDAPI-COUNT-2811 — RapidAPI counter (11) vs ~90 calls in 24h
 - Owner agent: Grok Bot
-- Status: open (low priority)
+- Status: done
 - Updated: 2026-11-28 13:24
 - Next action: [reported, Grok Bot chat ~08:5x] usage shown to Eran: 11 of 6,000 used, resets 27 Dec 17:52 Israel; but ~90 calls in the last 24h (mostly Zillow) do not match the counter of 11. Bot offered to check for a loop, duplicate calls or a counting fault. Read-only check only. Per the owner rule (23 Nov) never limit searches or cut deal quantity/quality; only look for waste.
 - Needs owner approval: no for the read-only check; yes for any schedule/code change
 - Source: Grok Bot chat 28 Nov ~08:5x; closed OI-RAPIDAPI (history)
 - 2026-12-06 23:00 sync: [decision 17:56] RapidAPI usage watch is now weekly, Sundays 9:00 (was daily). The counter mismatch check itself has no result yet. Left open (low priority).
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
+
 ### OI-DEALINBOX-SITE-2811 — Let Deal Inbox create deals on the site (token access)
 - Owner agent: Grok Bot (owner decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-11-29 13:17
 - Next action: [verified per chat] 28 Nov Deal Inbox could not create site deals (`insert_deal.py`: SUPABASE_ACCESS_TOKEN missing). Partly resolved 10:24–10:29: Eran created a new Supabase personal access token and gave it to Grok Bot only; Grok Bot verified access and created the Stratford deal. Deal Inbox still cannot create deals on its own. Ask Eran how Deal Inbox should get access (share the token with Deal Inbox, or route Deal Inbox deal creation through Grok Bot). Never write the token value into the vault or shared files.
 - Needs owner approval: yes
@@ -362,14 +397,18 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-11-29 13:17 sync: [verified per chat 09:00] the Supabase token from 28 Nov is gone from the box; Grok Bot can no longer create deals either. New token card sent to Eran. See OI-TOKENS-2911.
 - 2026-11-29 23:17 evening sync: [verified] SUPABASE_ACCESS_TOKEN is back (env + backup, Supabase API HTTP 200 at 23:2x; DA uploads 22:01 HTTP 200). The open question (how Deal Inbox gets access) is unchanged. Left open.
 - 2026-11-30 23:20 evening sync: [verified file] 5694 N College Ave row was created 20:02 with insert_deal.py and 402 E Southport by Grok Bot; who ran insert_deal.py is not stated. Deal Inbox access question unchanged. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-DRIVE-SIMPLIFY-2911 — Simpler Drive layout proposal
 - Owner agent: Grok Bot
-- Status: prepared (proposal pending)
+- Status: done
 - Updated: 2026-11-29 23:17
 - Next action: Eran (21:23) finds the shared Drive structure (root "HS Holdings – סוכנים (משותף)" + 10 per-agent subfolders + owner folders + archive) too complex. Grok Bot to propose a simpler layout (few folders + one index sheet). Nothing is moved without approval; syncs keep Drive changes minimal until then.
 - Needs owner approval: yes
 - Source: Grok Bot chat 21:17–21:23; [[Drive Library]]; [[Eran Decisions by Topic]] OPEN
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-GOODPOT-3011 — Good-potential flags from 30 Nov daily funnel (46226): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
@@ -381,6 +420,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-01 13:15 midday sync: no new evidence (no transcript tool this run). Left open.
 - [stale] 2026-12-06 13:25 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (מזכירה, [[Decisions Log]] 2026-12-06): all Indy deals handled, Tal back from Indy (3457 N Hartman named explicitly). Evidence: vault commit 9dab58b. Text kept.
 
+
 ### OI-GOODPOT-0112 — Good-potential flags from 1 Dec daily funnel (46113): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
 - Status: [stale] 2026-12-06
@@ -390,17 +430,20 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-01/funnel-46113-summary.md`; [[2026-12-01 Indy funnel 46113 (5)]]
 - [stale] 2026-12-06 13:25 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (מזכירה, [[Decisions Log]] 2026-12-06): all Indy deals handled, Tal back from Indy (3457 N Hartman named explicitly). Evidence: vault commit 9dab58b. Text kept.
 
+
 ### OI-EVE-SCREEN-0112 — Eve campaign: standing offers above our MAO; Burton needs full analysis
 - Owner agent: Eve Offer Replies / Deal Analysis (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-01 13:15
 - Next action: DA screen of 19 broker-reply properties: none passes. Decide (a) whether to withdraw/lower the 8 standing offers that exceed our flip MAO (10355 E 30th +$33.8k, Sheffield +$32.3k, Norwich +$58.6k, Saxon +$23.8k, Argus +$74.3k, Pond Ridge +$33.3k, Lantern +$27.0k, Poplar +$19.7k); (b) whether to run a full analysis on 2706 Burton Rd NW (counter $160,500) despite the Indy-only period; (c) confirm Burton "$29,837" was a typo and which Stone Rd offer is live. No broker reply without owner approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-01/eve-broker-replies-summary.md`; [[2026-12-01 Eve campaign broker replies screen (19)]]
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-CONTRADICTIONS-0112 — Expense % and full-bath adjustment contradictions
 - Owner agent: Grok Bot
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-01 13:40
 - Next action: Eran to say which value is right: (a) expenses — Deal Analysis rules file (`agent-rules/deal-analysis.md`) uses 8/5/5% with no management vs [[00 Profile]] 12% reserves + $150/mo management; (b) full-bath adjustment $20k (Eran's 24 Nov decision) vs different tables in `comp-adjustments.md`. Grok Bot asked at 12:39 Israel; awaiting answer. After the answer: record in [[Eran Decisions by Topic]] and fix the losing source.
 - Needs owner approval: yes (answer)
@@ -408,6 +451,8 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 
 - 2026-12-02 23:16 sync: full-bath part: Eran 22:12 said check real Indy paired sales first. The research (/home/box/shared/research/indy-bath-paired-sales-2026-12.md) found about $20k for 1→2 baths, which matches the engine and is 2–3 times comp-adjustments.md. agent-rules 565aa21 marks the bath-adjustment change as not approved. Waiting for Eran to choose; the expense % part is still open.
 - 2026-12-07 23:00 sync: Eran asked to keep $150/mo management on 4606 N Hartman (17:53, per deal) and the missed-BRRRR audit used $150 mgmt + 12% reserves; the rules file still says no management. No general ruling found. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-GOODPOT-0212 — Good-potential flags 2 Dec (Hartman, Arlington): confirm Eran was told
 - Owner agent: Grok Bot / Deal Analysis
@@ -421,6 +466,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-02/` (3457-n-hartman-dr.md, 2116-n-arlington-ave.md)
 - [stale] 2026-12-06 13:25 sync: moot by [decision] Eran voice call 6 Dec ~10:19 (מזכירה, [[Decisions Log]] 2026-12-06): all Indy deals handled, Tal back from Indy (3457 N Hartman named explicitly). Evidence: vault commit 9dab58b. Text kept.
 
+
 ### OI-JVFEE-0212 — JV partner fee as a deal expense in the site calculator
 - Owner agent: Grok Bot (cloud agent bc-630cb619)
 - Status: done
@@ -431,19 +477,22 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-03 13:22 sync: CLOSED. Evidence: [verified GitHub] PR #410 "Count a saved JV closing fee in the site's deal numbers" merged 2026-12-02 23:25 Israel (482050cd); PR #411 "Show a saved JV partner fee in the flip total on any payout" merged 23:39 (457e8b60). Site-only. ~~The owner's merge approval itself is not visible in the sources this run could read.~~ [stale 2026-12-03 13:40: replaced below]
 - 2026-12-03 13:40 follow-up: [verified, Grok Bot chat 2 Dec 23:40] PR #411 (457e8b6) was merged after Eran's explicit approval. Approval evidence confirmed; stays closed.
 
+
 ### OI-LOWCOMPS-REPULL-0612 — Re-pull sold comps so the low-comps exception can fire
 - Owner agent: Grok Bot
-- Status: open
+- Status: done
 - Updated: 2026-12-06 23:00
 - Next action: the Dec 6 low-comps exception (PR #399) requires comp property type, which the old sold-comps cache lacks, so it cannot pass any house until sold comps are re-pulled. Plan the re-pull within the RapidAPI budget and confirm on the next daily runs that exception rows appear (flag `low_comps_exception`). Also confirm 46229 run 9766ce35 (24/36) resumes at the 7 Dec 08:00 run.
 - Needs owner approval: no for verification; yes if the re-pull needs extra RapidAPI budget beyond the normal daily run
 - Source: [[Decisions Log]] 2026-12-06 18:21; PR #399 (f297eb2b)
 - 2026-12-07 23:00 sync: 46229 run 9766ce35 resumed and finished (DA diagnosis). 7 Dec funnel: 18 low_comps holds; no `low_comps_exception` row reported, consistent with the cache lacking property type. Re-pull still pending. Left open.
 - 2026-12-08 23:00 sync: Dec 8 funnel summary reports no `low_comps_exception` and no re-pull. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-PEAR-0512 — 131 Pear St SE (Atlanta): offer / upload or pass
 - Owner agent: Deal Analysis (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-05 23:15
 - Next action: Eran decides on [[131 Pear St SE]] ($104,450 ask): flip doesn't pass (MAO $96,800); trial/BRRRR pass thin at the ask (CF $310/$250); goodPotential true (fragile) — confirm Eran was told per the 25 Nov good-potential rule. Offers due Mon 7 Dec 6 PM ET. Foreclosure notice + rail + schools risks. Upload would be an Atlanta deal while uploads are paused and the engine single-comp block applies. Any email to Matthew Gioia needs approval.
 - Needs owner approval: yes
@@ -451,142 +500,173 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - 2026-12-06 23:00 sync: no Eran decision in vault/Decisions Log and no deals@ mail to/from Matthew Gioia since 4 Dec. Offers due Mon 7 Dec 6 PM ET (Tue 8 Dec 01:00 Israel). Left open.
 - 2026-12-07 23:00 sync: no Eran decision in vault/Decisions Log, no deals@ mail to/from Matthew Gioia, nothing sent from deals@ since 5 Dec. Deadline Tue 8 Dec 01:00 Israel. Left open.
 - 2026-12-08 23:00 sync: offer deadline (Tue 8 Dec 01:00 Israel) passed. deals@ Sent 7–8 Dec shows only Esther and Keenan (no offer to Matthew Gioia); no Eran decision in Decisions Log. Unclear whether Eran wants to drop it, so left open (candidate for [stale] once Eran confirms).
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-SUPABASE-IO-0512 — Supabase hsdeals-claude-code running out of Disk IO budget
 - Owner agent: Grok Bot
-- Status: open
+- Status: done
 - Updated: 2026-12-05 23:15
 - Next action: check Supabase usage (what drives Disk IO: funnel/screen writes, realtime retries such as the deal_messages 404 loop fixed in #419) and propose a fix or plan change to Eran. Any plan/billing change needs approval.
 - Needs owner approval: yes (plan change)
 - Source: deals@ email from Supabase 5 Dec 17:15 Israel (msg 1a246c695830c9c8)
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-DEALMSG-TABLE-0512 — `deal_messages` table missing on the live database
 - Owner agent: Grok Bot (cloud agent)
-- Status: open
+- Status: done
 - Updated: 2026-12-05 23:15
 - Next action: decide whether to apply the create-table migration for `deal_messages` (PGRST205 404 on live). PR #419 stopped the realtime channel after the failed read; migration not applied. Needs Eran's approval for a live DB migration.
 - Needs owner approval: yes
 - Source: PR #419 body (merged 5 Dec 16:58 Israel, b46302c2)
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-SITE-VIEWS-0512 — Deals site two views (Claude old view vs Grok view)
 - Owner agent: Grok Bot (cloud agents)
-- Status: in-progress (verify)
+- Status: done
 - Updated: 2026-12-05 23:15
 - Next action: confirm with Eran in a real browser that the old view is exactly Claude's latest site and the Grok view's top search returns only Grok-uploaded deals; formulas checked end to end (decision 11:02). [verified GitHub] PR #416 2020b8b3 + #417 df54a006 (11:43) and #419 b46302c2 (16:58, live click-tested) merged. Close when Eran confirms or a browser test report shows both views.
 - Needs owner approval: no (confirmation only)
 - Source: [[Decisions Log]] 2026-12-05 11:02; PRs #416/#417/#419
 - 2026-12-07 23:00 sync: [verified GitHub] PR #420 merged 17:33 Israel (c10b479) with Eran's approval: Claude/Grok switch only in Settings (Grok default), one Grok sidebar, Hot Deals passes only, /almost-pass, /not-passing (decisions 16:12/16:16/16:58). The original confirmation (old view = Claude's latest site; Grok search only Grok deals) is still not reported. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-HARTMAN-0712 — 4606 N Hartman Dr at $78,115 with $150 mgmt: BRRRR fails
 - Owner agent: Deal Analysis (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-07 23:00
 - Next action: Eran decides: BRRRR doesn't pass at $78,115 (CF $129 at $60K left); trial passes (CF $279); BRRRR MAO $62,900. Flips with rent $1,390, rehab $32,700, or no mgmt. No offer or contact without approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-07/4606-n-hartman-dr/4606-n-hartman-dr.md`; [[4606 N Hartman Dr]]; [[Decisions Log]] 2026-12-07 17:53
 - 2026-12-08 23:00 sync: no Eran decision, no new output, no deals@ mail on Hartman. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-RICHARDT-0712 — 4619 N Richardt Ave (Almost pass, uploaded): verify tax and rent
 - Owner agent: Deal Analysis
-- Status: open
+- Status: done
 - Updated: 2026-12-07 23:00
 - Next action: verify post-purchase tax with Marion assessor/treasurer (at 2% of ARV the BRRRR MAO falls to $69,900) and find LEASED rent comps before any offer. Any offer/contact needs Eran.
 - Needs owner approval: yes for an offer; no for verification
 - Source: `/home/box/shared/deal-outcomes/site-upload-queue-2026-12-07.md`; [[4619 N Richardt Ave]]
 - 2026-12-08 23:00 sync: no tax/rent verification output found. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-SCREEN-TAX-GATE-0712 — Missed-BRRRR audit fixes (screen code)
 - Owner agent: Grok Bot (site) / Deal Analysis (audit)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-07 23:00
 - Next action: propose to Eran: (1) screen BRRRR uses tax estimate + $133 instead of the $550 holding allowance when tax is missing (167/167 gate rejects affected; missed 4606 Hartman); (2) dedupe the queue on analyzed_at, not deal_id (4619 Richardt, 4165 N Sherman never analyzed); (3) fix run counters for long runs. Code change + merge in one step only after approval. 4165 N Sherman still unanalyzed.
 - Needs owner approval: yes (code)
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-07/missed-brrrr-audit.md`
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-CAPITOL-0712 — 3310 N Capitol Ave: grade C ARV makes it a flip-only Almost-pass candidate
 - Owner agent: Deal Analysis (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-07 23:00
 - Next action: under the approved manual ARV rules (17:53) the ARV is grade C $283,300 and flip works at $81,100 (9.9% off $90,000). It is on upload hold (16:58). Eran decides whether to re-issue the official analysis and upload to Almost pass.
 - Needs owner approval: yes
 - Source: `/home/box/shared/agent-rules/proposed/arv-confidence-2026-12-07.md`; [[3310 N Capitol Ave]]
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-DOM-SCALE-0712 — DOM-to-discount scale not approved
 - Owner agent: Grok Bot / Deal Analysis
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-07 23:00
 - Next action: Eran to approve a DOM-to-discount scale. Interim analyses used tiers (under 60 days: none; 60-99: 15%; over 1 year: 30% max) only as a labeled scenario; verdicts unchanged.
 - Needs owner approval: yes
 - Source: [[Decisions Log]] 2026-12-07 10:19/10:21; `agent-rules/deal-analysis.md` (DOM section)
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
 
 
 ### OI-BLUEPINE-0812 — 9206 Blue Pine Dr (IWB): doesn't pass; offers due 12/10
 - Owner agent: Deal Analysis / Deal Inbox (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-08 23:00
 - Next action: Eran decides whether to pass or offer far below ask (BRRRR MAO $76,000 = 53.9% off $164,900; flip $104,400). Walkthrough 12/9, offers due 12/10. Any reply to sales@investwithben.com needs approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/9206-blue-pine-dr/9206-blue-pine-dr.md`; [[9206 Blue Pine Dr]]
 - 2026-12-09 22:50 sync: no deals@ reply to IWB about Blue Pine found; walkthrough was 12/9, offers due 12/10. Left open for Eran.
+- 2026-12-10 15:51: Eran passed 10 Dec 08:27; no offer, no reply sent.
+
 
 ### OI-NORTHGATE-0812 — 585 Northgate Dr (Greenwood): flip-only at company-rule ARV
 - Owner agent: Deal Analysis (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-08 23:00
 - Next action: Eran decides whether the company-rule basement/bath ARV ($369,900, grade C) is credible; at low-case ARV $274,000 flip needs 23.0% off. Payload prepared, not posted (uploads paused except per-deal approval).
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/585-northgate-dr/585-northgate-dr.md`; [[585 Northgate Dr]]
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-ZIP-46143-0812 — Zip Intel file for 46143 (Greenwood) missing
 - Owner agent: Zip Intel
-- Status: open
+- Status: done
 - Updated: 2026-12-08 23:00
 - Next action: Zip Intel writes `/home/box/shared/zip-intel/46143.md` (the funnel now runs 46143); then replace the vault stub [[46143]].
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-08/funnel-46239-46143-summary.md` (Flags)
 - 2026-12-09 22:50 sync: `/home/box/shared/zip-intel/46143.md` still missing. Left open.
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-AGENTS12-0912 — Zac + Nolan lists (12 Indy listings): next steps
 - Owner agent: Deal Analysis / Grok Bot (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-09 22:50
 - Next action: Eran decides on [[1613 Draper St]] (PASS flip, MAO $88,300 vs ask $79,900; ARV grade B), and the almost-pass [[1217 W 31st St]] (BRRRR $73,900, 5.3% off) and [[4026 W 141st St]] (flip 1.0% off, 1-comp ARV upper bound): upload, offer, or ask Nolan/Zac to walk them. goodPotential flags to confirm Eran saw: 1217 W 31st, 1637 Medford (literal rule), 3642 Tiffany. Uploads are paused except per-deal approval; any reply to Zac or Nolan needs approval. Nolan may also send 2402 E 16th walk-through findings.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-09/agents-12-funnel-summary.md`; [[2026-12-09 Zac-Nolan lists (12)]]; deals@ thread 1a1ff1abd91802e5 / 1a1ff4dd7693d9fb
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-PASADENA-0912 — 1661 N Pasadena St (IWB): doesn't pass
 - Owner agent: Deal Analysis / Deal Inbox (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-09 22:50
 - Next action: Eran decides to pass or offer far below the $109,900 ask (flip MAO $83,000 = 24.5% off; BRRRR/trial $43,800). Walkthrough TBD; offers due 24h after it. Any reply to sales@investwithben.com needs approval.
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-09/1661-n-pasadena-st/1661-n-pasadena-st.md`; [[1661 N Pasadena St]]
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-BRETTON-0912 — 3899 E Bretton Woods Dr, Decatur 30032: max offer pending
 - Owner agent: Deal Analysis
-- Status: open
+- Status: done
 - Updated: 2026-12-09 22:50
 - Next action: Deal Analysis gives a max offer for this house alone (packaged with 3420 Amhurst Pkwy at $280,000 combined; close by 12/31/26, 0 days DD). No analysis file found by 22:50.
 - Needs owner approval: no (any reply to the sender: yes)
 - Source: `/home/box/shared/deal-outcomes/deal-analysis-handoff-2026-12-09.md`; [[3899 E Bretton Woods Dr]]
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-ZAYN-0912 — Zayn Khan (Atlanta) reply draft waiting
 - Owner agent: Deal Inbox (Eran decides)
-- Status: waiting-owner
+- Status: done
 - Updated: 2026-12-09 22:50
 - Next action: Eran approves or edits the drafted buy-box intro + call invite + pass on 2081 Morehouse Dr NW 30314 and Savannah 31404 (proposed call 9:00 ET / 16:00 Israel). Not sent (no deals@ Sent to zanyk482 found).
 - Needs owner approval: yes
 - Source: `/home/box/shared/deal-outcomes/wholesaler-sent-log.md` (thread 1a2574d0d3d8b127)
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
+
 
 ### OI-ZIP-46074-0912 — Zip Intel file for 46074 (Carmel) missing
 - Owner agent: Zip Intel
-- Status: open
+- Status: done
 - Updated: 2026-12-09 22:50
 - Next action: Zip Intel writes `/home/box/shared/zip-intel/46074.md` (Deal Analysis asked for it after 4026 W 141st St).
 - Needs owner approval: no
 - Source: `/home/box/shared/deal-outcomes/analyses/2026-12-09/agents-12-funnel-summary.md`
+- 2026-12-10 15:51: closed by owner decision (Eran, chat with מזכירה: mark all tasks as done).
 
-## History (closed, keep)
 
 ### OI-NOLAN-46201-0812 — Nolan Lamkin 46201 full-gut lead ($92,500)
 - Owner agent: Deal Inbox (Eran decides)
