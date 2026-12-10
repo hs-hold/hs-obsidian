@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Indianapolis Market Research"
 created: 2026-11-09
-updated: 2026-11-29
+updated: 2026-12-10
 tags: [agent]
 ---
 # Indianapolis Market Research — work log
@@ -93,3 +93,6 @@ First metro ranking 2026-11-09. Territory research and `/home/box/shared/indy-ar
 
 ### 2026-12-05 — brain sync 23:15 (from shared outputs / vault / GitHub)
 - 08:56 broker-reply watch logged Steele Kruzel / 1536 N Chester walk (`indy-trip/broker-replies-log.md`).
+
+## 2026-12-10 (מסנכרון 22:53)
+- בנה ספירת עסקאות משקיעים לפי מיקוד מ-3 מפות שערן שלח, ובדק 5 מיקודים חדשים (46250, 46260 נוספו; 46256, 46259, 46202 לא). קבצים: `indy-trip/investor-deals-3maps-by-zip-2026-12-10.md`, `investor-rental-deals-map-by-zip-2026-12-10.md`, `new-zips-vetting-2026-12-10.md`.

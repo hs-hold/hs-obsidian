@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Analysis"
 created: 2026-11-09
-updated: 2026-12-07
+updated: 2026-12-10
 tags: [agent]
 ---
 # Deal Analysis — work log
@@ -131,3 +131,6 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 - New rule (Eran 15:57, 7c8d222): ZBZ bid 12/2026 = primary Indy rehab reference; Levi's 1618 Iowa ballpark = cross-check (scope/totals only). Big 5+1 and 10% cosmetic contingency unchanged; engine unchanged.
 - Work: [[1661 N Pasadena St]] (doesn't pass, flip MAO $83,000); [[2402 E 16th St]] v1/v2/v3 + north-side recheck + Eran's 14:35 and 15:52 questions (doesn't pass); agents-12 batch from Zac + Nolan lists (1613 Draper PASS flip; 1217 W 31st and 4026 W 141st almost pass; goodPotential 1217 W 31st, 1637 Medford, 3642 Tiffany). Nothing posted; Privy not used.
 - Pending: 3899 E Bretton Woods Dr (Atlanta) max offer (OI-BRETTON-0912); asks Zip Intel for a 46074 note.
+
+### 2026-12-10 (from sync 22:53)
+- Nolan-30 (15 full runs uploaded), prior-analysis audit → price-only rule (575f9cd), Draper restore, 1217 full cosmetic, era rule commits 563a1e9/542e983/9d94bfd/9bb72c9, appraiser rule table e1a29f7, bath de4e303, Skill Hunter routing f6ba108; era recheck of 18 site deals; Almost-pass refresh; wider-era redos; 3899 Bretton Woods rev; 1152 Churchman era rebuild; 807 Acorn Woods, 646 E 51st, 6831 Caroline (all don't pass). Key rule now: comps within ±10 yrs; widened comps (age table) supporting only, never in the median, cap C/D. Engine: arv.py spread cap removed (22d1c3c).

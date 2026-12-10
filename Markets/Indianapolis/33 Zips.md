@@ -1,7 +1,7 @@
 ---
 type: note
 market: Indianapolis
-updated: 2026-11-17
+updated: 2026-12-10
 tags: [market, indianapolis, zips]
 ---
 # Indianapolis — 33 zips (trip / contact coverage)
@@ -32,3 +32,5 @@ Final list used for Tal's trip research and broker scoring (source: `/workspace/
 
 ## Not in the 33 (and not a funnel expansion)
 Earlier territory drafts excluded some of these; they remain out of the 33-zip contact map unless the owner adds them: downtown 46202/46204, 46216, and farther towns (Shelbyville, Anderson, Franklin, Mooresville, Martinsville, Carmel).
+
+- [verified file] 2026-12-10 ~21:06: [[46250]] and [[46260]] added (Eran 20:57); Indy enabled zips now 36. Not added: 46256, 46259 (too expensive), 46202 (excluded Nov 16, expensive, crime C).

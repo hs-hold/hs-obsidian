@@ -11,7 +11,7 @@ rehab: 38800
 rent: 1650
 source: "https://www.realtor.com/realestateandhomes-detail/3425-Longleaf-Dr_Decatur_GA_30032_M59894-89653"
 created: 2026-11-12
-updated: 2026-11-17
+updated: 2026-12-10
 tags: [deal]
 ---
 
@@ -64,3 +64,4 @@ Analyses and source files (latest used for the numbers above):
 - 2026-11-12 (analysis): `/home/box/shared/deal-outcomes/analyses/2026-11-12/3425-longleaf-dr-decatur-ga-30032.md`
 - 2026-11-12 (payload): `/home/box/shared/deal-outcomes/analyses/2026-11-12/3425-longleaf-dr-decatur-ga-30032.payload.json`
 - [verified] 2026-11-27 12:25 Israel (live Supabase, via Grok Bot chat): after PR #398 (15% rule) this deal is one of 7 **relevant** on the site: pass at ask $119.9K (flip), ARV $254K. Analyzed before the 24 Nov engine change. Optional re-analysis offered to Eran, not requested (OI-REANALYZE-2711).
+- [verified GitHub] 2026-12-10 19:42 PR #423 (15c796a) merged: pending/rejected deals now leave Almost pass, so Longleaf (marked PENDING 19:05) is off the page.

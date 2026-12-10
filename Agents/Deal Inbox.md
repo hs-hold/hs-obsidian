@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Inbox"
 created: 2026-11-11
-updated: 2026-11-30
+updated: 2026-12-10
 tags: [agent]
 ---
 # Deal Inbox — work log
@@ -70,3 +70,6 @@ Gmail connected at deals@hs-hold.com. Stage 1 buy-box intake; hands buy-box deal
 
 ### 2026-12-09 — brain sync 22:50
 - 08:00 scan handoff: 1661 N Pasadena (IWB), 2402 E 16th (Nolan), 3899 E Bretton Woods Dr (atlantagalife, Atlanta). Zayn Khan reply drafted in the sent log, waiting for Eran (OI-ZAYN-0912). Tal's own deals@ replies to Nolan and Zac logged in [[2026-12-09]].
+
+## 2026-12-10 (from sync 22:53)
+- 08:00 handoff: 807 Acorn Woods Dr (IWB, analyzed: doesn't pass) and 530 Club Valley Dr, Stockbridge (Olympian, not analyzed yet).

@@ -11,7 +11,7 @@ rehab: 52300
 rent: 1197
 source: "Daily funnel 27 Nov (zips 46208+46218); site deal 8def41f6-e4b2-4c21-ac4a-2ba18ecf43e1"
 created: 2026-11-27
-updated: 2026-11-29
+updated: 2026-12-10
 tags: [deal]
 ---
 # 3350 N Gladstone Ave, Indianapolis, IN 46218
@@ -31,3 +31,4 @@ Market: [[Indianapolis]] · Zip: [[46218]] · Batch: [[2026-11-27 Indy funnel 46
   - **CONFLICT (unresolved, no pick):** the analysis file above (`SUMMARY.md`, Deal Analysis ~10:13) says **trial PASS at the $54,900 ask**. The site/engine summary at 12:25 says **works with 12% discount (MAO $48.2K)**, which matches the old-method BRRRR MAO. **The site's computed label is "works with 12% discount".** Both kept with their sources.
 - 2026-11-29 18:40 (Grok Bot chat, owner) Eran picked this house to pursue (one of 4; [[Eran Notes - Seller Questions 2026-11-29]]). Listing agent Scott White (Apex Realty, (317) 828-1542, scottwhite3253@yahoo.com); $54,900 Active, MLS #22137786 listed 24 Nov — research 18:44: `/home/box/shared/indy-trip/listing-agents-4-deals-2026-11-29.md`.
 - [verified email] 2026-11-29 deals@ emailed the listing agent (msg 1a22874f0c93d5e1), apparently by Tal. No reply seen by 23:2x. Tracked in OI-SPANN-ETC-2911.
+- [verified file] 2026-12-10 Almost-pass refresh found no same-era ARV; wider-era redo posted; Eran 16:48 (card): off Almost pass → stored BRRRR/trial MAO set to 0, posted 16:55, now **Doesn't pass** (listing pending since Dec 3).

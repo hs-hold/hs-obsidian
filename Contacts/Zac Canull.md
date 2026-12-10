@@ -6,7 +6,7 @@ market: Indianapolis
 company: "Canull Group"
 email: "zac@canull-group.com"
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-10
 tags: [contact, indy-trip]
 ---
 # Zac Canull
@@ -22,3 +22,5 @@ tags: [contact, indy-trip]
 - 2026-12-04 23:30 sync: correction: Zac's call window was Fri 4 Dec Indy time (his "tomorrow" from 3 Dec 20:40 Indy). Still no deals@ reply to him; Eran asked at 17:07 Israel whether to draft one in Tal's name with 1618 Iowa details (unanswered).
 
 - [verified email] 2026-12-09: 06:26 Israel circled back offering deals; Tal 14:40: earlier property no longer relevant, send addresses; Zac 17:37 sent 3916 Winthrop Ave ($113,900; he and an investor partner own 3919 and 3949 Winthrop as rentals) and 646 E 51st St ($174,900). Tal 21:35: preliminary analysis running. Results: [[3916 Winthrop Ave]] doesn't pass, [[646 E 51st St]] screen fail. See [[2026-12-09 Zac-Nolan lists (12)]].
+
+- [verified email] 2026-12-10 18:43: sent actual rents/tax/insurance notes for his Winthrop rentals (3919: $1,600 incl. $50 PM; 3949 ~$1,650). Tal replied 21:01 with thanks. Dec 9 23:37 Tal shared our view of [[3916 Winthrop Ave]] and [[646 E 51st St]] (both don't pass).

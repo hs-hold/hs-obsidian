@@ -11,7 +11,7 @@ rehab: "66000"
 rent: "1950"
 source: 
 created: 2026-11-10
-updated: 2026-11-17
+updated: 2026-12-10
 tags: [deal]
 ---
 
@@ -56,3 +56,4 @@ Analyses and source files (latest used for the numbers above):
 - [verified] 2026-11-27 12:25 Israel (live Supabase, via Grok Bot chat): after PR #398 (15% rule) this deal is one of 7 **relevant** on the site: works at 14.9% off. Analyzed before the 24 Nov engine change. Optional re-analysis offered to Eran, not requested (OI-REANALYZE-2711).
 
 - [verified file] 2026-12-09 ~22:30 [[Deal Analysis]] (agents-12 batch, [[2026-12-09 Zac-Nolan lists (12)]]): source Nolan list #3 (his ARV ~210k). Ask $79,900 (was $89,900). Owner Trident Realty Investments REO LLC. Re-analyzed on the current engine: ARV $232,600 **grade B**, rehab $73,700. **PASS (flip)**: MAO $88,300, above the ask. Trial/BRRRR $26,100. School alert (Douglass 19 = 2, GW HS 1). Not uploaded. This also answers the Draper part of OI-REANALYZE-2711. Research only, nothing posted, nobody contacted. Folder: `/home/box/shared/deal-outcomes/analyses/2026-12-09/1613-draper-st/`.
+- [verified file] 2026-12-10 Eran 11:00 approved restoring the Nov 11 v3 analysis (rehab $77,600, ARV $229,496, rent $1,950, ask $79,900). Posted 11:04 on record 19e8ec74: **PASS flip only**, flip MAO $85,200; 12-month stress fails; BRRRR MAO $65,100. Also on the Nolan-30 list (#3).

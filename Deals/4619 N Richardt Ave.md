@@ -4,7 +4,7 @@ address: "4619 N Richardt Ave, Indianapolis, IN 46226"
 market: Indianapolis
 status: almost-pass (uploaded)
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-10
 tags: [deal]
 ---
 # 4619 N Richardt Ave
@@ -16,3 +16,4 @@ Market: [[Indianapolis]] · Daily note: [[2026-12-07]]
   - Was blocked from the queue since a 15 Nov email handoff (deal c129485c) but never analyzed (missed-BRRRR audit).
 - [verified file] 2026-12-07 18:32 uploaded with Eran's per-deal approval, existing deal c129485c-b866-4411-a651-3ab38fe82d00, outcome passed (worksWithDiscount) → Almost pass page. Open: OI-RICHARDT-0712.
 - Analysis: `/home/box/shared/deal-outcomes/analyses/2026-12-07/4619-n-richardt-ave/4619-n-richardt-ave.md`
+- [verified file] 2026-12-10 Almost-pass ARV refresh, Eran approved 16:18: ARV $179,000 D (was $190,900), now **DOESN'T PASS**, flip MAO $70,300, BRRRR $79,800, trial $89,400.

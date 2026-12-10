@@ -4,7 +4,7 @@ status: active
 owner: H.S HOLDINGS
 market: both
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-10
 tags: [project, site]
 ---
 # Deals Site
@@ -42,3 +42,6 @@ The partners' deal website (Grok Deals / Grok Analyses) — the only place analy
 - 2026-11-17: PR 370 — motivated-seller flag (code-only phrase matcher in src/utils/motivatedSeller.ts; strong phrases score 3). Backfill matched 2,120 / 13,674 listings and 381 / 1,992 deals. Not merged, edge functions not deployed; suggestion: show the badge only on strong phrases.
 - 2026-11-27 11:36: PR #398 (Works with discount ≤15% off, else Rejected) merged by Eran himself (hs-hold account), merge 98eaef97. Live per the 12:25 Supabase check; deploy not independently confirmed. Relevant 7: 2202 Woodlawn, 1446 Spann, 3425 Longleaf, 3350 N Gladstone, 4436 Malibu, 1613 Draper, 607 E 50th.
 - 2026-11-28 10:24–10:29 [verified per Grok Bot chat] Eran created a new Supabase personal access token and gave it to Grok Bot only (value never recorded). Grok Bot can now create deals on the site; Deal Inbox still cannot (OI-DEALINBOX-SITE-2811). First use: [[4726 Stratford Ave]].
+
+- 2026-12-10 [verified GitHub]: merged #421 5cce06c (08:44, rental mgmt in BRRRR), #422 def7305 (09:46, saved edits kept), #423 15c796a (19:42, pending/rejected off Almost pass, stored maoFlip, filters, Grok Deals removed → Hot Deals), and the audit-fix set on Eran's 21:05 approval: #424 4c3a8de (one after-refi rental from ARV + county tax), #425 e8f0aa8 (one flip profit, one stored maoFlip, matching verdict), #427 9e868ca (DSCR + P&I line, tie ranks by cash left, counts exclude rejected, 0-month hold kept, reset-all, dead cards deleted). main == 9e868ca. Audit report itself (21 findings) lives with the cloud agent, not on the box.
+- 2026-12-10 [decision] 16:04: Supabase Free plan at 491/500 MB → cleanup approved (see [[Decisions Log]]).

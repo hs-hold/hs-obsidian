@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-10 22:53 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) exposed to this run, for Grok Bot or any of the 8 teammate ids. Checked: Decisions Log, Eran Decisions by Topic, GitHub PRs #421-#427 (all merged; main == 9e868ca), deals@ (read only), deals calendar (no events 9-24 Dec), /home/box/shared outputs. Only OI-BIGGERPOCKETS was open (untouched). Closed: none. Staled: none. New: OI-ACORN-1012, OI-CLUBVALLEY-1012, OI-NOLAN30-ALMOST-1012, OI-WIDERERA-RECHECK-1012, OI-SUPABASE-CLEANUP-1012, OI-HALFBATH-INDY-1012.
+
 Verification 2026-12-10 15:51 Israel (owner decision, chat with מזכירה: "תסמן את כל המשימות כהושלמו" = mark all tasks as done). Closed and moved to History (34; status set to done, closing note added, text kept): OI-CRITERIA, OI-OFFERS, OI-OFFMARKET, OI-DAILY-FUNNEL-ROUTINE, OI-REPO-TEMPLATES, OI-1830-CHECKS, OI-SECRETARY-SYNC, OI-ATL-COUNTERS-2611, OI-BUYBOX-REQ-2711, OI-DAILY-SEARCH-INTERRUPT, OI-REANALYZE-2711, OI-RAPIDAPI-COUNT-2811, OI-DEALINBOX-SITE-2811, OI-DRIVE-SIMPLIFY-2911, OI-EVE-SCREEN-0112, OI-CONTRADICTIONS-0112, OI-LOWCOMPS-REPULL-0612, OI-PEAR-0512, OI-SUPABASE-IO-0512, OI-DEALMSG-TABLE-0512, OI-SITE-VIEWS-0512, OI-HARTMAN-0712, OI-RICHARDT-0712, OI-SCREEN-TAX-GATE-0712, OI-CAPITOL-0712, OI-DOM-SCALE-0712, OI-BLUEPINE-0812, OI-NORTHGATE-0812, OI-ZIP-46143-0812, OI-AGENTS12-0912, OI-PASADENA-0912, OI-BRETTON-0912, OI-ZAYN-0912, OI-ZIP-46074-0912. Already done/stale, moved to History unchanged (8): OI-INDY-TUE-MEETINGS, OI-PAUL-SCHERRER, OI-ATL-ENDBUYER-2611, OI-GOODPOT-2711, OI-GOODPOT-3011, OI-GOODPOT-0112, OI-GOODPOT-0212, OI-JVFEE-0212. OI-BLUEPINE-0812 closing note: Eran passed 10 Dec 08:27; no offer, no reply sent. OI-BIGGERPOCKETS kept under Open, unchanged (quiet standing reminder). No deletions.
 
 Verification 2026-12-09 22:50 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) was exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Fallback: vault git (no commits since 540ecff), agent-rules git (7c8d222 16:04), /home/box/shared/deal-outcomes (handoff + analyses 2026-12-09, agents-12-funnel-summary.md, leads/2026-12-09, wholesaler-sent-log.md), deals@ Gmail (read only), deals calendar (no events 8–22 Dec), GitHub hs-hold/hsdeals-claude-code (no PRs updated since #420). Box restored ~21:06, so pre-21:07 file mtimes were not used as evidence.
@@ -142,6 +144,54 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: keep stored silently; do NOT surface proactively, in open-item lists, digests or notifications; mention only if the owner raises it
 - Needs owner approval: no
 - Source: [[2026-11-23]]
+
+### OI-ACORN-1012 — 807 Acorn Woods Dr: offer or pass (deadline 12/16)
+- Owner agent: Deal Analysis / Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-10
+- Next action: Eran decides whether to offer at or below our MAO (flip $118,700 / BRRRR $101,400) vs $159,900 ask, or pass; walkthrough 12/15, offers due 12/16.
+- Needs owner approval: yes
+- Source: [[807 Acorn Woods Dr]], [[2026-12-10]]
+
+### OI-CLUBVALLEY-1012 — 530 Club Valley Dr, Stockbridge GA: analysis not found
+- Owner agent: Deal Analysis
+- Status: open
+- Updated: 2026-12-10
+- Next action: confirm whether it was analyzed (no folder in analyses/2026-12-10); if not, run it from the Deal Inbox handoff.
+- Needs owner approval: no
+- Source: [[530 Club Valley Dr]], `deal-outcomes/deal-analysis-handoff-2026-12-10.md`
+
+### OI-NOLAN30-ALMOST-1012 — Nolan-30 almost-pass deals: next step
+- Owner agent: Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-10
+- Next action: Eran decides on 730 E Morris (13% off), 1626 Palmer (10.9% off), 2437 N Dearborn (trial at ask, grade D) — offer / ask Nolan / drop. No reply to Nolan yet.
+- Needs owner approval: yes
+- Source: [[2026-12-10 Nolan list (30)]]
+
+### OI-WIDERERA-RECHECK-1012 — Re-check 16:16-rule posts under the 18:44 widening rule
+- Owner agent: Deal Analysis
+- Status: open
+- Updated: 2026-12-10
+- Next action: 4026 W 141st ($650,200), 3350 N Gladstone, 2860 S Rybolt were posted 16:31-16:55 under the 16:16 "out-of-window may enter the median" rule, superseded 18:44 (never in the median; cap C/D). Check whether their ARVs/grades change; verdicts are all DOESN'T PASS so likely no page change. [hypothesis]
+- Needs owner approval: no (posting changes follow the usual approval)
+- Source: agent-rules 9bb72c9; [[2026-12-10]]
+
+### OI-SUPABASE-CLEANUP-1012 — Verify the approved Supabase cleanup ran
+- Owner agent: Grok Bot
+- Status: waiting-verification
+- Updated: 2026-12-10
+- Next action: confirm the backup + delete of 224,919 excluded funnel_comps rows, cache clear and VACUUM FULL happened, and the new DB size. No evidence on the box this sync.
+- Needs owner approval: no (approved 16:04)
+- Source: [[Decisions Log]] 2026-12-10 16:04
+
+### OI-HALFBATH-INDY-1012 — Skill Hunter review of the Indy half-bath value
+- Owner agent: Skill Hunter
+- Status: open
+- Updated: 2026-12-10
+- Next action: review Indy half bath ($3K/$4.5K) vs the new Atlanta $10K convention and the paired-sales study (`research/indy-bath-paired-sales-2026-12`).
+- Needs owner approval: per Skill Hunter rules
+- Source: [[Decisions Log]] 2026-12-10 16:48
 
 
 ## History (closed, keep)
