@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Analysis"
 created: 2026-11-09
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [agent]
 ---
 # Deal Analysis — work log
@@ -134,3 +134,6 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 
 ### 2026-12-10 (from sync 22:53)
 - Nolan-30 (15 full runs uploaded), prior-analysis audit → price-only rule (575f9cd), Draper restore, 1217 full cosmetic, era rule commits 563a1e9/542e983/9d94bfd/9bb72c9, appraiser rule table e1a29f7, bath de4e303, Skill Hunter routing f6ba108; era recheck of 18 site deals; Almost-pass refresh; wider-era redos; 3899 Bretton Woods rev; 1152 Churchman era rebuild; 807 Acorn Woods, 646 E 51st, 6831 Caroline (all don't pass). Key rule now: comps within ±10 yrs; widened comps (age table) supporting only, never in the median, cap C/D. Engine: arv.py spread cap removed (22d1c3c).
+
+### 2026-12-11 (from sync 23:00)
+- Full analyses (research only, nothing posted): [[12163 Stacie Cir]] PASS flip only (thin), [[3319 Clearview Dr]] DOESN'T PASS (grade D, cross-township question), [[2151 S Pennsylvania St]] DOESN'T PASS. Pending: [[4378 Aldergate Dr]] (handoff 2026-12-11), [[530 Club Valley Dr]]. Status: uploads per-deal owner approval only; open OI-STACIE-1112, OI-ALDERGATE-1112, OI-CLEARVIEW-COMPS-1112, OI-WIDERERA-RECHECK-1012, OI-CLUBVALLEY-1012.

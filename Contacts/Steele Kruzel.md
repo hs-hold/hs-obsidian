@@ -10,7 +10,7 @@ website: ""
 areas: "Indianapolis"
 status: in-conversation
 created: 2026-11-23
-updated: 2026-11-25
+updated: 2026-12-11
 tags: [contact]
 ---
 # Steele Kruzel
@@ -44,3 +44,4 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 - 2026-12-02 04:22 Israel [verified email, msg 1a2348f881ebd6d4]: forwarded [[3457 N Hartman Dr]] (walkthrough 2 PM ET), proposing Hartman first and then [[1618 Iowa St]].
 - 2026-12-04 01:27 Israel [verified email, msg 1a23e3c2d3e9eee7]: forwarded [[1618 Iowa St]] to contractor [[Levi Jacobs]] for a rough estimate for Tal.
 - 2026-12-05 04:07 Israel: walked [[1536 N Chester Ave]] (near-gut, ~$100k rehab estimate), sent photos 04:23; Tal will review with partners. [verified email]
+- 2026-12-11 [verified email]: forwarded to Tal (deals@) [[12163 Stacie Cir]] 13:56, [[2151 S Pennsylvania St]] 14:13, [[807 Acorn Woods Dr]] 14:44, [[3319 Clearview Dr]] 14:56; Acorn numbers exchange with Tal 17:38/21:47 (he agreed our $149K/$134K ceilings). New 22:06 2224 Mellen Rd (Wayne Twp), 22:15 1409 Douglas Ln, Anderson 46017 ($110k) — not analyzed.

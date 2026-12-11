@@ -10,7 +10,7 @@ website: ""
 areas: "Metro Atlanta"
 status: active
 created: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-11
 tags: [contact]
 ---
 # Keenan Mulherin
@@ -29,3 +29,4 @@ Market: [[Atlanta]]
 - [verified email] 2026-12-07 20:16 Israel: sent deals@ a fire-damaged full-gut lead, Carroll Heights (Atlanta) 3/2, 1965, 1,680 sf on tax record plus basement and addition. Not answered. Daily: [[2026-12-07]]
 
 - [verified email] 2026-12-08 08:20 Israel: Eran (approval card) passed on 974 Bolton Rd NW 30331 (outside buy box). Daily: [[2026-12-08]]
+- 2026-12-11 22:18 Israel [verified email, msg 1a266c224d6dc4ef]: new off-market Fix & Flip, Stockbridge GA 2/2 1964 with unfinished basement — not screened yet.

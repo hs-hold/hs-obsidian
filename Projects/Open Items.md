@@ -2,10 +2,12 @@
 type: project
 status: active
 created: 2026-11-23
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [project, tracker]
 ---
 # Open Items
+
+Verification 2026-12-11 23:00 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Checked: Decisions Log, Eran Decisions by Topic, GitHub PRs (none since #427, main 9e868ca), deals@ (read only; Acorn thread 1a265220c67c7ad1, no Nolan/Club Valley mail), deals calendar (no events 10-25 Dec), /home/box/shared outputs (analyses/2026-12-11, handoff 2026-12-11, db-backups). Closed: none. Staled: none. New: OI-STACIE-1112, OI-ALDERGATE-1112, OI-CLEARVIEW-COMPS-1112. Notes added to all 6 open items; OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-10 22:53 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) exposed to this run, for Grok Bot or any of the 8 teammate ids. Checked: Decisions Log, Eran Decisions by Topic, GitHub PRs #421-#427 (all merged; main == 9e868ca), deals@ (read only), deals calendar (no events 9-24 Dec), /home/box/shared outputs. Only OI-BIGGERPOCKETS was open (untouched). Closed: none. Staled: none. New: OI-ACORN-1012, OI-CLUBVALLEY-1012, OI-NOLAN30-ALMOST-1012, OI-WIDERERA-RECHECK-1012, OI-SUPABASE-CLEANUP-1012, OI-HALFBATH-INDY-1012.
 
@@ -148,51 +150,80 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 ### OI-ACORN-1012 — 807 Acorn Woods Dr: offer or pass (deadline 12/16)
 - Owner agent: Deal Analysis / Grok Bot
 - Status: waiting-owner
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Next action: Eran decides whether to offer at or below our MAO (flip $118,700 / BRRRR $101,400) vs $159,900 ask, or pass; walkthrough 12/15, offers due 12/16.
 - Needs owner approval: yes
 - Source: [[807 Acorn Woods Dr]], [[2026-12-10]]
+- Note 2026-12-11: Tal sent Steele our underwriting 17:38 (flip MAO ~$119K base / ~$134K roof+HVAC OK / ~$149K light scope); Steele agreed 21:47 these are the right ceilings, walkthrough 12/15 decides (deals@ 1a265c16fbd800b7, 1a266a53a92c62ee). No offer sent; still Eran's call.
 
 ### OI-CLUBVALLEY-1012 — 530 Club Valley Dr, Stockbridge GA: analysis not found
 - Owner agent: Deal Analysis
 - Status: open
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Next action: confirm whether it was analyzed (no folder in analyses/2026-12-10); if not, run it from the Deal Inbox handoff.
 - Needs owner approval: no
 - Source: [[530 Club Valley Dr]], `deal-outcomes/deal-analysis-handoff-2026-12-10.md`
+- Note 2026-12-11: still no analysis folder (analyses/2026-12-11 has Stacie, Clearview, Pennsylvania only). Open.
 
 ### OI-NOLAN30-ALMOST-1012 — Nolan-30 almost-pass deals: next step
 - Owner agent: Grok Bot
 - Status: waiting-owner
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Next action: Eran decides on 730 E Morris (13% off), 1626 Palmer (10.9% off), 2437 N Dearborn (trial at ask, grade D) — offer / ask Nolan / drop. No reply to Nolan yet.
 - Needs owner approval: yes
 - Source: [[2026-12-10 Nolan list (30)]]
+- Note 2026-12-11: no deals@ mail to/from Nolan since 10 Dec; no decision logged. Open.
 
 ### OI-WIDERERA-RECHECK-1012 — Re-check 16:16-rule posts under the 18:44 widening rule
 - Owner agent: Deal Analysis
 - Status: open
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Next action: 4026 W 141st ($650,200), 3350 N Gladstone, 2860 S Rybolt were posted 16:31-16:55 under the 16:16 "out-of-window may enter the median" rule, superseded 18:44 (never in the median; cap C/D). Check whether their ARVs/grades change; verdicts are all DOESN'T PASS so likely no page change. [hypothesis]
 - Needs owner approval: no (posting changes follow the usual approval)
 - Source: agent-rules 9bb72c9; [[2026-12-10]]
+- Note 2026-12-11: no recheck output in deal-outcomes. Open.
 
 ### OI-SUPABASE-CLEANUP-1012 — Verify the approved Supabase cleanup ran
 - Owner agent: Grok Bot
 - Status: waiting-verification
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Next action: confirm the backup + delete of 224,919 excluded funnel_comps rows, cache clear and VACUUM FULL happened, and the new DB size. No evidence on the box this sync.
 - Needs owner approval: no (approved 16:04)
 - Source: [[Decisions Log]] 2026-12-10 16:04
+- Note 2026-12-11: `/home/box/shared/db-backups/2026-12-10/` holds only the two almost-pass-removal backups (19:06); no funnel_comps backup or size report found. Unclear whether the cleanup ran. Open.
 
 ### OI-HALFBATH-INDY-1012 — Skill Hunter review of the Indy half-bath value
 - Owner agent: Skill Hunter
 - Status: open
-- Updated: 2026-12-10
+- Updated: 2026-12-11
 - Next action: review Indy half bath ($3K/$4.5K) vs the new Atlanta $10K convention and the paired-sales study (`research/indy-bath-paired-sales-2026-12`).
 - Needs owner approval: per Skill Hunter rules
 - Source: [[Decisions Log]] 2026-12-10 16:48
+- Note 2026-12-11: no agent-rules commit since 9bb72c9; review not done. Open.
 
+### OI-STACIE-1112 — 12163 Stacie Cir: offer or pass (deadline 12/16)
+- Owner agent: Deal Analysis / Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-11
+- Next action: Eran decides offer (flip MAO $147,900 vs $144,900 ask; thin PASS flip only) or pass; walkthrough 12/15, offers due 12/16, EMD $5,000 non-refundable. Not posted to site.
+- Needs owner approval: yes
+- Source: [[12163 Stacie Cir]], [[2026-12-11]]
+
+### OI-ALDERGATE-1112 — 4378 Aldergate Dr, Decatur: analysis pending
+- Owner agent: Deal Analysis
+- Status: open
+- Updated: 2026-12-11
+- Next action: run the full analysis from `deal-outcomes/deal-analysis-handoff-2026-12-11.md` (site d3df734e) and return a max offer; no wholesaler reply until then.
+- Needs owner approval: no
+- Source: [[4378 Aldergate Dr]], [[2026-12-11]]
+
+### OI-CLEARVIEW-COMPS-1112 — Cross-township same-plat comps (3319 Clearview)
+- Owner agent: Skill Hunter (calculation question, per 10 Dec 16:32 rule)
+- Status: open
+- Updated: 2026-12-11
+- Next action: rule whether same-plat sales across a township/school line (Candlelite Village, Pike vs Washington) may be primary comps (would lift grade from D). Verdict DOESN'T PASS either way at 27.6% off.
+- Needs owner approval: per Skill Hunter rules
+- Source: [[3319 Clearview Dr]] §19
 
 ## History (closed, keep)
 

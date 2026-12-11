@@ -2,7 +2,7 @@
 type: agent-log
 agent: "Deal Inbox"
 created: 2026-11-11
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [agent]
 ---
 # Deal Inbox — work log
@@ -73,3 +73,6 @@ Gmail connected at deals@hs-hold.com. Stage 1 buy-box intake; hands buy-box deal
 
 ## 2026-12-10 (from sync 22:53)
 - 08:00 handoff: 807 Acorn Woods Dr (IWB, analyzed: doesn't pass) and 530 Club Valley Dr, Stockbridge (Olympian, not analyzed yet).
+
+## 2026-12-11 (from sync 23:00)
+- 08:00 scan: 35 msgs; [[4378 Aldergate Dr]] to site + DA handoff; repeats skipped; Elia buy-box draft (sent 11:43 by Eran). Output `/workspace/inbox-2026-12-11/inbox-scan-2026-12-11.md`. Status: daily 08:00 scan running.

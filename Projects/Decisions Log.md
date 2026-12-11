@@ -304,3 +304,5 @@ Append-only. Do not edit or delete older entries. If a decision changes, add a n
 - 2026-12-10 20:57 — [decision] Eran (chat): add Indy zips 46250, 46202, 46259, 46256, 46260 unless vetted as bad areas. Result ~21:06: 46250 and 46260 added (flips only; 46260 with caution), 36 Indy zips; 46256, 46259, 46202 left out. Source: `indy-trip/new-zips-vetting-2026-12-10.md`.
 - 2026-12-10 21:05 — [decision] Eran (card, "כן, למזג את שלושתם"): merge PRs #424, #425, #427. Merged 21:06-21:07 (4c3a8de, e8f0aa8, 9e868ca; main identical to 9e868ca).
 - 2026-12-10 21:16 — [decision] Eran: full analysis of 6831 Caroline Ave 46220 (result DOESN'T PASS).
+- 2026-12-11 11:43 — [decision] Eran (card, via Grok Bot): send the Indy buy-box block (signed Tal) to Elia Santiago (Hoosier Flippers). Sent 11:43, msg 1a2647ce7ca1f289. Source: `deal-outcomes/wholesaler-sent-log.md`.
+- 2026-12-11 16:57 — [decision] Eran (via Grok Bot): full analysis of 12163 Stacie Cir (priority 1 of the Steele Kruzel batch; 3319 Clearview and 2151 S Pennsylvania also analyzed). Result: Stacie PASS flip only (thin), others DOESN'T PASS. Source: `deal-outcomes/analyses/2026-12-11/`. [reported]

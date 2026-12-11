@@ -10,7 +10,7 @@ website: ""
 areas: "46222, 46224, 46241, 46221, 46203, 46225, 46107, 46201, 46219, 46226, 46208, 46205, 46227, 46229, 46254, 46268, 46214, 46231, 46235, 46237, 46217, 46113, 46239, 46234, 46228, 46220, 46236"
 status: in-conversation
 created: 2026-11-16
-updated: 2026-12-10
+updated: 2026-12-11
 tags: [contact]
 ---
 # Invest With Ben
@@ -69,3 +69,4 @@ See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
 - 2026-12-07 23:01 Israel: [[9206 Blue Pine Dr]], Indianapolis 46231 (cash $164,900, claimed ARV $240,000; offers due 12/10). Gmail 1a2524f735b6df9f. Deal Analysis 8 Dec: doesn't pass (BRRRR MAO $76,000).
 
 - [verified file] 2026-12-10: [[807 Acorn Woods Dr]] ($159,900) doesn't pass (flip MAO $118,700). New IWB emails 10 Dec: 12163 Stacie Cir, 3111 Hale Hill Rd (Spencer), 6404 Bayside S Dr condo (reduced) — not analyzed.
+- [verified file] 2026-12-11: [[12163 Stacie Cir]] ($144,900) analyzed via Steele — PASS flip only (thin), flip MAO $147,900. Offers due 12/16.
