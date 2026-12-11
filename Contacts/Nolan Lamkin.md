@@ -44,3 +44,5 @@ Market: [[Indianapolis]] · Category: [[Indy Brokers]] · Project: [[Indy Trip N
 - [verified email] 2026-12-09: sent the 2402 E 16th address (~06:00 Israel); 17:29 detailed reply (agrees $240k ARV, parkway split, disclosure "unknown", owner/listing one group, will walk it); 18:16 offered more listings; 18:32 sent his ranked flip list xlsx (42 listings). Tal replied 16:45 (analysis + 6 questions), 18:06 (soft pass on 2402), 18:24 (send the list), 21:35 (analysis running). See [[2402 E 16th St]], [[2026-12-09 Zac-Nolan lists (12)]], [[2026-12-09]].
 
 - [verified file] 2026-12-10: his 30-listing ranked list fully analyzed ([[2026-12-10 Nolan list (30)]]); 3 almost pass, none sent back to him yet.
+
+- [verified chat] 2026-12-11: his ARV for [[1613 Draper St]] is ~$210K, below the flip break-even ARV $222,500 (our ARV $229,496 site / $232,600 engine). Eran asked which of his deals are close (Palmer, Morris, Dearborn almost pass); nothing sent to him.

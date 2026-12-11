@@ -171,3 +171,6 @@ Durable facts from this period were written into the shared vault (daily notes, 
 
 ### 2026-12-11 (from sync 23:00)
 - Relayed Eran's 16:57 approval for the Steele batch analyses (Stacie priority 1); Elia buy-box card sent 11:43; Acorn underwriting reply to Steele went out from deals@ 17:38 (signed Tal). No PR activity, no site posts logged.
+
+### 2026-12-11 (follow-up 2, Grok Bot chat v2 dump #5847-5930)
+- 08:00 funnel hit a Supabase/Cloudflare 500 outage (46201 done, 4 deals queued; 46208 stuck); waiting for Eran's OK to resume (OI-FUNNEL-46208-1112). Answered Eran on Draper numbers (site vs 9 Dec engine), Nolan almost-pass, Acorn source/rehab, Stacie BRRRR. Built Steele reply cards under Eran's rules (signed Tal, no IWB, no visit hint); Acorn sent 17:38, Clearview/Pennsylvania pending. Dec 10 ~21:10: searched new zips 46250/46260 (106 scanned, 0 pass).

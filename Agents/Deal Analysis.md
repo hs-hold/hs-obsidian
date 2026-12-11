@@ -137,3 +137,6 @@ Key durable output from this period lives in `Deals/` and `/home/box/shared/deal
 
 ### 2026-12-11 (from sync 23:00)
 - Full analyses (research only, nothing posted): [[12163 Stacie Cir]] PASS flip only (thin), [[3319 Clearview Dr]] DOESN'T PASS (grade D, cross-township question), [[2151 S Pennsylvania St]] DOESN'T PASS. Pending: [[4378 Aldergate Dr]] (handoff 2026-12-11), [[530 Club Valley Dr]]. Status: uploads per-deal owner approval only; open OI-STACIE-1112, OI-ALDERGATE-1112, OI-CLEARVIEW-COMPS-1112, OI-WIDERERA-RECHECK-1012, OI-CLUBVALLEY-1012.
+
+### 2026-12-11 (follow-up 2)
+- [[12163 Stacie Cir]] result detail: goodPotential only on homestead tax (rental 2% tax → BRRRR MAO $92,000); walkthrough checklist; zip-intel 46236 missing. [[6831 Caroline Ave]] detail (septic, spread flag 27%). Draper site vs 9 Dec engine comparison prepared for Eran.

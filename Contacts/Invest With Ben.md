@@ -70,3 +70,4 @@ See also [[broker-search-prompt]] and [[Indy Trip Nov 2026]].
 
 - [verified file] 2026-12-10: [[807 Acorn Woods Dr]] ($159,900) doesn't pass (flip MAO $118,700). New IWB emails 10 Dec: 12163 Stacie Cir, 3111 Hale Hill Rd (Spencer), 6404 Bayside S Dr condo (reduced) — not analyzed.
 - [verified file] 2026-12-11: [[12163 Stacie Cir]] ($144,900) analyzed via Steele — PASS flip only (thin), flip MAO $147,900. Offers due 12/16.
+- [verified chat] 2026-12-11: [[807 Acorn Woods Dr]] reached deals@ directly from IWB (Shannon & Claire, sales@investwithben.com, List With Ben LLC / Grise Home and Property Group LLC) on 9 Dec; Steele forwarded the same blast. Per Eran, don't tell Steele we also got it from IWB. [[12163 Stacie Cir]] seller is Grise Home and Property Group LLC by contract assignment (owners Koropoulis family); [[6831 Caroline Ave]] owner Grise Home & Property Group LLC.

@@ -7,6 +7,8 @@ tags: [project, tracker]
 ---
 # Open Items
 
+Verification 2026-12-11 ~23:00 Israel (follow-up 2, Grok Bot chat v2 dump #5847-5930; deals@ Sent read-only). New: OI-STEELE-REPLIES-1112, OI-FUNNEL-46208-1112, OI-UPLOAD-DNP-1112, OI-DRAPER-NUMBERS-1112. Notes: OI-STACIE-1112, OI-ACORN-1012, OI-NOLAN30-ALMOST-1012, OI-SUPABASE-CLEANUP-1012. Closed: none. Staled: none.
+
 Verification 2026-12-11 23:00 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) exposed to this executor run, for Grok Bot or any of the 8 teammate ids. Checked: Decisions Log, Eran Decisions by Topic, GitHub PRs (none since #427, main 9e868ca), deals@ (read only; Acorn thread 1a265220c67c7ad1, no Nolan/Club Valley mail), deals calendar (no events 10-25 Dec), /home/box/shared outputs (analyses/2026-12-11, handoff 2026-12-11, db-backups). Closed: none. Staled: none. New: OI-STACIE-1112, OI-ALDERGATE-1112, OI-CLEARVIEW-COMPS-1112. Notes added to all 6 open items; OI-BIGGERPOCKETS untouched.
 
 Verification 2026-12-10 22:53 Israel (daily brain sync). Transcripts not read: no transcript tool (searchTranscripts / readTranscript) exposed to this run, for Grok Bot or any of the 8 teammate ids. Checked: Decisions Log, Eran Decisions by Topic, GitHub PRs #421-#427 (all merged; main == 9e868ca), deals@ (read only), deals calendar (no events 9-24 Dec), /home/box/shared outputs. Only OI-BIGGERPOCKETS was open (untouched). Closed: none. Staled: none. New: OI-ACORN-1012, OI-CLUBVALLEY-1012, OI-NOLAN30-ALMOST-1012, OI-WIDERERA-RECHECK-1012, OI-SUPABASE-CLEANUP-1012, OI-HALFBATH-INDY-1012.
@@ -155,6 +157,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: yes
 - Source: [[807 Acorn Woods Dr]], [[2026-12-10]]
 - Note 2026-12-11: Tal sent Steele our underwriting 17:38 (flip MAO ~$119K base / ~$134K roof+HVAC OK / ~$149K light scope); Steele agreed 21:47 these are the right ceilings, walkthrough 12/15 decides (deals@ 1a265c16fbd800b7, 1a266a53a92c62ee). No offer sent; still Eran's call.
+- Note 2026-12-11 (follow-up 2, chat #5906-5912): Eran thinks the property looks good from photos and questioned the $41,800 rehab; breakdown = $15,567 roof/HVAC reserve (Big 5+1, ages unverified) + $26,221 cosmetic. Even at $10K rehab the flip profit at ask is ~$18K (< $30K). The 17:38 reply was sent on his instruction.
 
 ### OI-CLUBVALLEY-1012 — 530 Club Valley Dr, Stockbridge GA: analysis not found
 - Owner agent: Deal Analysis
@@ -173,6 +176,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: yes
 - Source: [[2026-12-10 Nolan list (30)]]
 - Note 2026-12-11: no deals@ mail to/from Nolan since 10 Dec; no decision logged. Open.
+- Note 2026-12-11 (follow-up 2, chat #5872-5874): Eran asked which Nolan deals are close; Grok Bot listed the same 3 (Palmer 10.9%, Morris 13.0%, Dearborn trial at ask). Offered to prepare an offer or a question to Nolan; no answer.
 
 ### OI-WIDERERA-RECHECK-1012 — Re-check 16:16-rule posts under the 18:44 widening rule
 - Owner agent: Deal Analysis
@@ -191,6 +195,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Needs owner approval: no (approved 16:04)
 - Source: [[Decisions Log]] 2026-12-10 16:04
 - Note 2026-12-11: `/home/box/shared/db-backups/2026-12-10/` holds only the two almost-pass-removal backups (19:06); no funnel_comps backup or size report found. Unclear whether the cleanup ran. Open.
+- Note 2026-12-11 (follow-up 2, chat #5871) [reported]: after an 08:00 Cloudflare-500 outage Supabase came back with DB size 461 MB (was 491 MB on 10 Dec), which suggests some cleanup happened; still no backup file or row count on the box. Open.
 
 ### OI-HALFBATH-INDY-1012 — Skill Hunter review of the Indy half-bath value
 - Owner agent: Skill Hunter
@@ -208,6 +213,7 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: Eran decides offer (flip MAO $147,900 vs $144,900 ask; thin PASS flip only) or pass; walkthrough 12/15, offers due 12/16, EMD $5,000 non-refundable. Not posted to site.
 - Needs owner approval: yes
 - Source: [[12163 Stacie Cir]], [[2026-12-11]]
+- Note 2026-12-11 (follow-up 2, chat #5894/#5928-5930): Eran said to hold the reply to Steele on Stacie. BRRRR fails because all-in ~$240K vs rent $1,855 needs ~$81.5K left in (cap $60K), and the $1,710 tax is homestead; at 2% rental tax (~$4,826) BRRRR MAO drops to $92,000. Walkthrough checks: HVAC/roof age (OK → flip MAO ~$157.6K), crawlspace/carpet, assignment chain, HOA, Lawrence rental registration. zip-intel for 46236 missing (Zip Intel could build it). Grok Bot offered a Steele email on Stacie (#5927); no answer.
 
 ### OI-ALDERGATE-1112 — 4378 Aldergate Dr, Decatur: analysis pending
 - Owner agent: Deal Analysis
@@ -224,6 +230,38 @@ Verification 2026-12-06 17:57: closed OI-V3-RECHECK (Bacon removal not needed) a
 - Next action: rule whether same-plat sales across a township/school line (Candlelite Village, Pike vs Washington) may be primary comps (would lift grade from D). Verdict DOESN'T PASS either way at 27.6% off.
 - Needs owner approval: per Skill Hunter rules
 - Source: [[3319 Clearview Dr]] §19
+
+### OI-STEELE-REPLIES-1112 — Clearview + Pennsylvania replies to Steele (cards ready)
+- Owner agent: Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-11
+- Next action: Eran reviews and sends the two Acorn-depth reply cards to kblpropertygroup1@gmail.com from deals@ (signed Tal, no IWB mention, no walkthrough hint; Clearview: $74K rehab = $14.8K systems + $59K cosmetic, his $25K scenario ≈ $20K profit on his ARV not $46K; Pennsylvania: $72K rehab and the light-rental $25K + seller-financing hold scenario, -$106 to +$18/mo). Stacie reply on hold per Eran.
+- Needs owner approval: yes (send)
+- Source: [[2026-12-11]] (chat #5894, #5900, #5921-5925); deals@ Sent shows only the Acorn reply.
+
+### OI-FUNNEL-46208-1112 — Resume 46208 scan + hand off 4 queued 46201 deals
+- Owner agent: Grok Bot
+- Status: waiting-owner
+- Updated: 2026-12-11
+- Next action: on Eran's OK, resume the stuck 46208 screen (4/149, "Screen batch failed") and send the 4 deals in `deal_queue` from 46201 (plus any 46208 passes) to Deal Analysis.
+- Needs owner approval: yes (Grok Bot asked, #5871)
+- Source: [[2026-12-11]] (chat #5870-5871) [reported]
+
+### OI-UPLOAD-DNP-1112 — Post Caroline, Clearview, Pennsylvania as "doesn't pass"?
+- Owner agent: Grok Bot / Deal Analysis
+- Status: waiting-owner
+- Updated: 2026-12-11
+- Next action: Eran says yes/no to posting [[6831 Caroline Ave]], [[3319 Clearview Dr]], [[2151 S Pennsylvania St]] to the deals site as Doesn't pass.
+- Needs owner approval: yes
+- Source: [[2026-12-11]] (chat #5869, #5887)
+
+### OI-DRAPER-NUMBERS-1112 — 1613 Draper: site numbers vs 9 Dec engine run
+- Owner agent: Grok Bot / Deal Analysis
+- Status: waiting-owner
+- Updated: 2026-12-11
+- Next action: Eran asked if the Draper numbers are right. Site (Nov 11 v3 restored) vs 9 Dec engine differ mainly on rent ($1,950 vs $1,400) and tax ($6,568 vs $4,636): BRRRR MAO $65,100 vs $26,100; flip passes in both. Flags: Nolan ARV $210K < break-even $222,500, 285 DOM, schools 2.7, private water, cost basis missing 2.5% buyer commission/$600 DD/insurance. Grok Bot asked which number looks off; no answer. Any site change needs approval.
+- Needs owner approval: yes
+- Source: [[1613 Draper St]], [[2026-12-11]] (chat #5880-5885)
 
 ## History (closed, keep)
 
